@@ -1,0 +1,10 @@
+{
+  "host": "fastjichang.blog",
+  "siteUrl": "https://fastjichang.blog",
+  "key": "8f3c9d1e4a7b2056c8d3e9f1a4b7c205",
+  "keyLocation": "https://fastjichang.blog/8f3c9d1e4a7b2056c8d3e9f1a4b7c205.txt",
+  "endpoint": "https://api.indexnow.org/indexnow",
+  "manifestPath": ".indexnow-manifest.json",
+  "maxRetries": 3,
+  "retryDelayMs": 1500
+}

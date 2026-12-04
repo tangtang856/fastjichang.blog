@@ -1,0 +1,36 @@
+Keyword,Intent,Target URL,Page Type,Priority,Title,H1
+机场推荐,Commercial Investigation,https://fastjichang.blog/,Home,P0,2026 机场推荐与 VPN 节点指南：性价比梯子对比与使用教程 | FastJichang,机场推荐与 VPN 节点指南：理性对比、实测规则与避坑选择
+梯子推荐,Commercial Investigation,https://fastjichang.blog/,Home,P0,2026 机场推荐与 VPN 节点指南：性价比梯子对比与使用教程 | FastJichang,机场推荐与 VPN 节点指南：理性对比、实测规则与避坑选择
+vpn推荐,Commercial Investigation,https://fastjichang.blog/,Home,P0,2026 机场推荐与 VPN 节点指南：性价比梯子对比与使用教程 | FastJichang,机场推荐与 VPN 节点指南：理性对比、实测规则与避坑选择
+vpn机场,Informational / Commercial,https://fastjichang.blog/blog/airport-vs-vpn/,Blog,P1,机场和 VPN 有什么区别？协议原理、节点结构与适用场景对比 | FastJichang,机场和 VPN 有什么区别？原理、节点结构与选型对比
+vpn,Informational / Commercial,https://fastjichang.blog/ranking/overall/,Ranking,P0,2026 VPN 与跨境网络服务综合排行榜：公开透明度与协议评估 | FastJichang,VPN 与网络代理服务综合排行榜（公开资料评估）
+性价比机场,Commercial Investigation,https://fastjichang.blog/ranking/value/,Ranking,P0,性价比机场与 VPN 排行榜：每 GB 成本核算与月付年付对比 | FastJichang,性价比机场与 VPN 排行榜：成本折算与套餐评估
+机场节点,Informational / Navigational,https://fastjichang.blog/recommend/stable/,Recommend,P0,稳定机场节点与抗干扰协议指南：线路架构与连接策略 | FastJichang,稳定机场节点与抗干扰传输协议指南
+vpn节点,Informational / Commercial,https://fastjichang.blog/recommend/,Recommend,P1,按使用场景选机场与 VPN 节点：低预算、稳定、AI 与流媒体专题 | FastJichang,按需求选择机场与 VPN 节点：六大场景专题导航
+低预算机场推荐,Commercial Investigation,https://fastjichang.blog/recommend/budget/,Recommend,P1,低预算梯子与入门 VPN 推荐：控制试错成本的选型思路 | FastJichang,低预算梯子与入门 VPN 选择指南
+高端专线机场,Commercial Investigation,https://fastjichang.blog/recommend/premium/,Recommend,P1,高规格隐私与专线型 VPN 节点推荐：安全审计与架构说明 | FastJichang,高规格隐私与稳定型网络服务选择指南
+新手梯子推荐,Informational / Commercial,https://fastjichang.blog/recommend/beginner/,Recommend,P1,新手入门梯子与 VPN 推荐：从注册到连接的三步起步指南 | FastJichang,新手入门机场与 VPN 推荐：零基础避坑起步
+AI可用节点,Informational,https://fastjichang.blog/recommend/ai/,Recommend,P1,AI 服务访问节点指南：IP 纯净度、风控与地区支持说明 | FastJichang,AI 工具访问节点指南：地区支持与 IP 环境要求
+流媒体解锁节点,Informational,https://fastjichang.blog/recommend/streaming/,Recommend,P1,流媒体解锁机场节点指南：原生 IP 识别与常见限制说明 | FastJichang,流媒体与原生 IP 节点使用指南
+低预算vpn排行,Commercial Investigation,https://fastjichang.blog/ranking/budget/,Ranking,P1,低预算 VPN 与免费层服务对比排行榜：真实门槛与限制清单 | FastJichang,低预算与免费层 VPN 对比排行榜
+稳定机场排行,Commercial Investigation,https://fastjichang.blog/ranking/stable/,Ranking,P1,稳定性与协议抗干扰能力对比榜：开源审计与架构透明度 | FastJichang,稳定性与传输协议对比排行榜
+机场横向对比,Comparison,https://fastjichang.blog/compare/,Tool,P0,机场与 VPN 服务横向对比工具：价格、流量、协议与设备数对比 | FastJichang,机场与 VPN 服务横向比较工具
+Windows梯子教程,Tutorial,https://fastjichang.blog/guides/windows/,Guide,P1,Windows 电脑端 VPN 与代理客户端安装配置教程（2026） | FastJichang,Windows 端 VPN 与机场客户端配置教程
+Android vpn教程,Tutorial,https://fastjichang.blog/guides/android/,Guide,P1,Android 安卓手机端 VPN 与代理订阅配置完整教程 | FastJichang,Android 手机端 VPN 与节点客户端配置教程
+iOS机场教程,Tutorial,https://fastjichang.blog/guides/ios/,Guide,P1,iOS（iPhone / iPad）VPN 与代理客户端配置使用教程 | FastJichang,iOS 设备 VPN 与代理客户端使用教程
+macOS代理教程,Tutorial,https://fastjichang.blog/guides/macos/,Guide,P1,macOS 苹果电脑 VPN 与代理分流配置教程 | FastJichang,macOS 苹果电脑 VPN 与代理分流配置教程
+机场订阅怎么用,Tutorial,https://fastjichang.blog/guides/subscription-setup/,Guide,P1,机场订阅链接怎么用？配置导入、规则分流与节点测速说明 | FastJichang,机场订阅链接使用与分流规则配置教程
+怎么选机场,Informational,https://fastjichang.blog/blog/how-to-choose-airport/,Blog,P1,新手怎么选机场和 VPN？购买前必查的五项核验清单 | FastJichang,新手怎么选机场与 VPN？购买前必查的五项核心指标
+机场流量倍率,Informational,https://fastjichang.blog/blog/traffic-multiplier-explained/,Blog,P2,机场节点流量倍率是什么意思？如何计算真实每 GB 成本 | FastJichang,机场流量倍率解析：如何计算真实每 GB 流量成本
+IEPL和BGP线路区别,Informational,https://fastjichang.blog/blog/iepl-iplc-vs-bgp/,Blog,P2,机场中转、BGP 线路与 IPLC / IEPL 专线有什么区别 | FastJichang,机场中转、BGP 线路与 IPLC / IEPL 专线原理解析
+ChatGPT节点要求,Informational,https://fastjichang.blog/blog/chatgpt-claude-node-guide/,Blog,P2,使用 ChatGPT 与 Claude 对网络节点有什么要求？风控原因解析 | FastJichang,AI 工具对网络节点的要求：IP 风控与地区限制解析
+SS Trojan VLESS区别,Informational,https://fastjichang.blog/glossary/ss-trojan-vless/,Glossary,P2,Shadowsocks、Trojan 与 VLESS 协议有什么区别？知识百科 | FastJichang,Shadowsocks、Trojan 与 VLESS 传输协议对比
+WireGuard是什么,Informational,https://fastjichang.blog/glossary/wireguard/,Glossary,P2,WireGuard 是什么？现代轻量级 VPN 协议原理与特点 | FastJichang,WireGuard 协议百科：原理、性能与适用限制
+机场订阅链接是什么,Informational,https://fastjichang.blog/glossary/subscription-link/,Glossary,P2,什么是机场订阅链接与 Clash 配置文件？格式与安全须知 | FastJichang,机场订阅链接与配置文件基础百科
+DNS泄露是什么,Informational,https://fastjichang.blog/glossary/dns-leak/,Glossary,P2,什么是 DNS 泄露与 WebRTC 泄露？检测与防护基础 | FastJichang,DNS 泄露与 WebRTC 泄露原理解析
+原生IP是什么,Informational,https://fastjichang.blog/glossary/native-ip-streaming/,Glossary,P2,什么是原生 IP 与广播 IP？与流媒体解锁有什么关系 | FastJichang,原生 IP、广播 IP 与流媒体解锁原理
+Mullvad VPN评测,Review,https://fastjichang.blog/review/mullvad-vpn/,Review,P1,Mullvad VPN 独立评测与官方资费核验（2026） | FastJichang,Mullvad VPN 独立评测：固定月费与极简隐私架构分析
+Proton VPN评测,Review,https://fastjichang.blog/review/proton-vpn/,Review,P1,Proton VPN 独立评测：免费无限流量层与 Plus 方案核验 | FastJichang,Proton VPN 独立评测：免费方案限制与 Plus 核心能力分析
+IVPN评测,Review,https://fastjichang.blog/review/ivpn/,Review,P1,IVPN 独立评测：开源审计、多跳路由与周付方案核验 | FastJichang,IVPN 独立评测：隐私审计透明度与资费结构分析
+Windscribe评测,Review,https://fastjichang.blog/review/windscribe/,Review,P1,Windscribe VPN 独立评测：10GB 免费层与 Build-A-Plan 方案核验 | FastJichang,Windscribe VPN 独立评测：定制选区与不限设备数分析
+Surfshark评测,Review,https://fastjichang.blog/review/surfshark/,Review,P1,Surfshark VPN 独立评测：不限设备数与长周期定价机制核验 | FastJichang,Surfshark VPN 独立评测：多设备性价比与续费注意事项

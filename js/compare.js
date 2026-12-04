@@ -1,0 +1,233 @@
+(function () {
+  "use strict";
+
+  var data = window.FASTJICHANG_AIRPORTS || [];
+  var selectEl = document.getElementById("compare-add-select");
+  var chipsEl = document.getElementById("compare-selected-chips");
+  var resetBtn = document.getElementById("compare-reset-btn");
+  var emptyStateEl = document.getElementById("compare-empty-state");
+  var tableWrapEl = document.getElementById("compare-table-wrap");
+  var theadEl = document.getElementById("compare-thead");
+  var tbodyEl = document.getElementById("compare-tbody");
+
+  if (!data.length || !selectEl || !theadEl || !tbodyEl) return;
+
+  var selectedSlugs = data.slice(0, 3).map(function (item) {
+    return item.slug;
+  });
+
+  function currencySym(c) {
+    if (c === "EUR") return "€";
+    if (c === "CNY") return "¥";
+    return "$";
+  }
+
+  function formatCostPerGB(a) {
+    var first = a.plans && a.plans[0];
+    if (!first) return "尚未核实";
+    if (first.trafficGB === null) return "不限流量（按月均成本对比）";
+    var mult = first.multiplier && first.multiplier > 0 ? first.multiplier : 1;
+    var usable = first.trafficGB / mult;
+    if (!usable) return "尚未核实";
+    var unit = (first.effectiveMonthlyPrice / usable).toFixed(4);
+    return currencySym(first.currency) + Number(unit) + "/GB";
+  }
+
+  function formatStarting(a) {
+    if (a.startingPrice === undefined || a.startingPrice === null) return "尚未核实";
+    if (a.startingPrice === 0) return "免费起步 ($0)";
+    return currencySym(a.currency) + a.startingPrice + "/月起";
+  }
+
+  function formatPlansSummary(a) {
+    if (!a.plans || !a.plans.length) return "尚未核实";
+    return a.plans
+      .slice(0, 3)
+      .map(function (p) {
+        var t = p.trafficGB === null ? "不限流量" : p.trafficGB + "GB";
+        return p.name + "：" + currencySym(p.currency) + p.price + "（" + t + "）";
+      })
+      .join("<br>");
+  }
+
+  function refreshSelect() {
+    var html = '<option value="">-- 选择要添加的服务商 --</option>';
+    data.forEach(function (item) {
+      if (selectedSlugs.indexOf(item.slug) === -1) {
+        html += '<option value="' + item.slug + '">' + item.name + "</option>";
+      }
+    });
+    selectEl.innerHTML = html;
+    selectEl.disabled = selectedSlugs.length >= 4 || selectedSlugs.length >= data.length;
+  }
+
+  function renderChips() {
+    chipsEl.innerHTML = selectedSlugs
+      .map(function (slug) {
+        var item = data.find(function (d) {
+          return d.slug === slug;
+        });
+        if (!item) return "";
+        return (
+          '<span class="compare-chip">' +
+          item.name +
+          '<button type="button" data-remove-slug="' +
+          slug +
+          '" aria-label="移除 ' +
+          item.name +
+          '">×</button></span>'
+        );
+      })
+      .join("");
+
+    chipsEl.querySelectorAll("[data-remove-slug]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var target = btn.getAttribute("data-remove-slug");
+        selectedSlugs = selectedSlugs.filter(function (s) {
+          return s !== target;
+        });
+        render();
+      });
+    });
+  }
+
+  function renderTable() {
+    var selected = selectedSlugs
+      .map(function (slug) {
+        return data.find(function (d) {
+          return d.slug === slug;
+        });
+      })
+      .filter(Boolean);
+
+    if (selected.length < 2) {
+      emptyStateEl.style.display = "block";
+      tableWrapEl.style.display = "none";
+      return;
+    }
+
+    emptyStateEl.style.display = "none";
+    tableWrapEl.style.display = "block";
+
+    theadEl.innerHTML =
+      "<tr><th>对比维度</th>" +
+      selected
+        .map(function (a) {
+          return (
+            '<th><a href="../review/' +
+            a.slug +
+            '/index.html">' +
+            a.name +
+            "</a></th>"
+          );
+        })
+        .join("") +
+      "</tr>";
+
+    var rows = [
+      {
+        label: "资料核验状态",
+        fn: function (a) {
+          return a.testStatus === "official-data"
+            ? "官方公开资料"
+            : a.testStatus === "tested"
+            ? "实测核验"
+            : "尚未核实";
+        }
+      },
+      { label: "起步价格", fn: formatStarting },
+      { label: "主要套餐与流量", fn: formatPlansSummary },
+      { label: "每 GB 成本", fn: formatCostPerGB },
+      {
+        label: "节点地区",
+        fn: function (a) {
+          return (a.regions || ["尚未核实"]).join("；");
+        }
+      },
+      {
+        label: "支持协议",
+        fn: function (a) {
+          return (a.protocols || ["尚未核实"]).join("、");
+        }
+      },
+      {
+        label: "设备数量限制",
+        fn: function (a) {
+          return a.deviceLimit || "尚未核实";
+        }
+      },
+      {
+        label: "AI 服务支持",
+        fn: function (a) {
+          return (a.aiSupport || ["尚未核实"]).join("；");
+        }
+      },
+      {
+        label: "流媒体支持",
+        fn: function (a) {
+          return (a.streamingSupport || ["尚未核实"]).join("；");
+        }
+      },
+      {
+        label: "核心优点",
+        fn: function (a) {
+          return "<ul>" + a.advantages.map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ul>";
+        }
+      },
+      {
+        label: "主要缺点与注意",
+        fn: function (a) {
+          return "<ul>" + a.disadvantages.map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ul>";
+        }
+      },
+      {
+        label: "最后核验日期",
+        fn: function (a) {
+          return a.lastVerified || "尚未核实";
+        }
+      }
+    ];
+
+    tbodyEl.innerHTML = rows
+      .map(function (row) {
+        return (
+          "<tr><th>" +
+          row.label +
+          "</th>" +
+          selected
+            .map(function (a) {
+              return "<td>" + row.fn(a) + "</td>";
+            })
+            .join("") +
+          "</tr>"
+        );
+      })
+      .join("");
+  }
+
+  function render() {
+    refreshSelect();
+    renderChips();
+    renderTable();
+  }
+
+  selectEl.addEventListener("change", function () {
+    var val = selectEl.value;
+    if (!val || selectedSlugs.length >= 4) return;
+    if (selectedSlugs.indexOf(val) === -1) {
+      selectedSlugs.push(val);
+      render();
+    }
+  });
+
+  if (resetBtn) {
+    resetBtn.addEventListener("click", function () {
+      selectedSlugs = data.slice(0, 3).map(function (item) {
+        return item.slug;
+      });
+      render();
+    });
+  }
+
+  render();
+})();

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Android 安卓手机端 VPN 与代理订阅配置完整教程 | FastJichang</title>
+  <meta name="description" content="介绍 Android 设备安装官方 VPN 应用或代理客户端的 APK 校验、分应用代理、电池优化保活等关键设置。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://fastjichang.blog/guides/android/">
+  <link rel="icon" type="image/svg+xml" href="../../images/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FastJichang.blog">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="Android 安卓手机端 VPN 与代理订阅配置完整教程 | FastJichang">
+  <meta property="og:description" content="介绍 Android 设备安装官方 VPN 应用或代理客户端的 APK 校验、分应用代理、电池优化保活等关键设置。">
+  <meta property="og:url" content="https://fastjichang.blog/guides/android/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Android 安卓手机端 VPN 与代理订阅配置完整教程 | FastJichang">
+  <meta name="twitter:description" content="介绍 Android 设备安装官方 VPN 应用或代理客户端的 APK 校验、分应用代理、电池优化保活等关键设置。">
+  <link rel="stylesheet" href="../../css/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Android 手机端 VPN 与节点客户端配置教程",
+  "description": "介绍 Android 设备安装官方 VPN 应用或代理客户端的 APK 校验、分应用代理、电池优化保活等关键设置。",
+  "datePublished": "2026-12-04",
+  "dateModified": "2026-12-04",
+  "author": {
+    "@type": "Organization",
+    "name": "FastJichang.blog"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "FastJichang.blog"
+  },
+  "mainEntityOfPage": "https://fastjichang.blog/guides/android/"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首页",
+      "item": "https://fastjichang.blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "使用教程",
+      "item": "https://fastjichang.blog/guides/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Android 手机端 VPN 与节点客户端配置教程",
+      "item": "https://fastjichang.blog/guides/android/"
+    }
+  ]
+}
+  </script>
+</head>
+<body data-base-prefix="../../">
+  <a class="skip-link" href="#main-content">跳至主要内容</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-logo" href="../../index.html">
+        <span class="logo-mark" aria-hidden="true">FJ</span>
+        <span>FastJichang.blog</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="主导航">
+        <a href="../../index.html">首页</a>
+          <a href="../../recommend/index.html">机场推荐</a>
+          <a href="../../ranking/overall/index.html">机场排行</a>
+          <a href="../../review/index.html">机场评测</a>
+          <a href="../../compare/index.html">机场对比</a>
+          <a href="../../guides/index.html" class="is-active" aria-current="page">使用教程</a>
+          <a href="../../blog/index.html">博客文章</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-icon" id="search-open-btn" aria-label="站内搜索">
+          搜索
+        </button>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="展开菜单">
+          菜单
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container" style="padding-top: 1.25rem;"><nav class="breadcrumb" aria-label="面包屑导航">
+      <a href="../../index.html">首页</a> <span aria-hidden="true">/</span>
+      <a href="../../guides/index.html">使用教程</a> <span aria-hidden="true">/</span>
+      <span aria-current="page">Android 手机端 VPN 与节点客户端配置教程</span>
+    </nav></div>
+    
+        <section class="page-banner"><div class="container">
+          <h1>Android 手机端 VPN 与节点客户端配置教程</h1>
+          <p>Android 系统原生支持 VpnService 接口，但国内定制 ROM（如 MIUI/HyperOS、ColorOS、HarmonyOS）普遍存在激进的后台杀进程策略。本教程重点解决安装校验、分应用代理与断流保活问题。</p>
+          <p style="font-size:0.86rem; color:var(--text-muted); margin-bottom:0;">发布日期：2026-12-04 · 最后更新：2026-12-04</p>
+        </div></section>
+        <div class="container article-layout">
+          <article class="article-body">
+            <h2 id="step1">一、安全获取与校验安装包</h2>
+<p>商业 VPN（如 <a href="../../review/proton-vpn/index.html">Proton VPN</a>、<a href="../../review/windscribe/index.html">Windscribe</a>）均在 Google Play 与官网提供直装 APK。若无法访问 Play 商店，请直接从官方网站下载 APK，避免从第三方应用市场下载被篡改的软件包。</p>
+
+<h2 id="step2">二、配置分应用代理（Split Tunneling）</h2>
+<p>将国内银行、网约车、外卖及本地支付 App 排除在代理隧道之外，既能防止本地应用触发风控或加载变慢，又能减少不必要的流量消耗。在客户端设置中找到“分应用代理 / Split Tunneling”，选择仅代理指定海外应用或绕过国内列表即可。</p>
+
+<h2 id="step3">三、解决切后台就断连的问题</h2>
+<ol>
+                 <li>进入手机“设置 → 应用管理 → 电池”，将客户端设为<strong>无限制 / 不受后台省电限制</strong>。</li>
+                 <li>在系统多任务视图中下拉锁定该应用，防止一键清理内存时被杀死。</li>
+                 <li>若需要全局自动恢复，可在系统“网络与互联网 → VPN”中检查“始终开启的 VPN”选项（注意：仅支持原生 VPN 模式时开启）。</li>
+               </ol>
+            
+            <h2 id="references">延伸阅读与内部关联</h2>
+            <ul>
+              <li><a href="../ios/index.html">iOS 设备 VPN 与代理配置教程</a></li>
+              <li><a href="../../recommend/beginner/index.html">新手零基础入门推荐</a></li>
+              <li><a href="../../glossary/ss-trojan-vless/index.html">SS / Trojan / VLESS 协议对比</a></li>
+            </ul>
+          </article>
+          <aside class="article-sidebar">
+            <div class="sidebar-box">
+              <h3>文章目录</h3>
+              <ul class="sidebar-list">
+                <li><a href="#step1">一、安全获取与校验安装包</a></li>
+                <li><a href="#step2">二、配置分应用代理（Split Tunneling）</a></li>
+                <li><a href="#step3">三、解决切后台就断连的问题</a></li>
+                
+              </ul>
+            </div>
+            <div class="sidebar-box">
+              <h3>相关专题与工具</h3>
+              <ul class="sidebar-list">
+                <li><a href="../../recommend/beginner/index.html">新手入门推荐</a></li>
+                <li><a href="../../ranking/value/index.html">性价比排行榜</a></li>
+                <li><a href="../../compare/index.html">横向比较工具</a></li>
+                <li><a href="../../glossary/index.html">网络知识百科</a></li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>FastJichang.blog</h4>
+          <p style="font-size: 0.9rem; color: #94a3b8;">
+            专注中文机场节点、VPN 资费核验、传输协议科普与客户端使用教程的独立信息门户。严格区分官方公开资料与尚未核实项，不虚构测速与评分。
+          </p>
+        </div>
+        <div>
+          <h4>核心导航</h4>
+          <ul class="footer-links">
+            <li><a href="../../index.html">首页总览</a></li>
+            <li><a href="../../recommend/index.html">机场推荐专题</a></li>
+            <li><a href="../../ranking/overall/index.html">综合排行榜</a></li>
+            <li><a href="../../ranking/value/index.html">性价比排行榜</a></li>
+            <li><a href="../../compare/index.html">横向比较工具</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>教程与百科</h4>
+          <ul class="footer-links">
+            <li><a href="../../guides/windows/index.html">Windows 教程</a></li>
+            <li><a href="../../guides/android/index.html">Android 教程</a></li>
+            <li><a href="../../guides/ios/index.html">iOS 教程</a></li>
+            <li><a href="../../guides/macos/index.html">macOS 教程</a></li>
+            <li><a href="../../glossary/index.html">网络知识百科</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>站点信息与合规</h4>
+          <ul class="footer-links">
+            <li><a href="../../editorial-policy/index.html">编辑政策与核验标准</a></li>
+            <li><a href="../../about/index.html">关于我们</a></li>
+            <li><a href="../../contact/index.html">联系方式</a></li>
+            <li><a href="../../privacy-policy/index.html">隐私政策</a></li>
+            <li><a href="../../disclaimer/index.html">免责声明</a></li>
+            <li><a href="../../sitemap-index.xml">Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 FastJichang.blog · 仅提供网络技术与公开资费资料参考</span>
+        <span>域名：fastjichang.blog</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="search-modal" id="search-modal" role="dialog" aria-modal="true" aria-labelledby="search-dialog-title">
+    <div class="search-dialog">
+      <div class="search-input-row">
+        <span id="search-dialog-title" style="font-weight: 700; font-size: 0.9rem;">站内搜索</span>
+        <input class="search-input" id="search-input" type="search" placeholder="输入关键词，如：机场推荐、性价比、WireGuard、教程..." autocomplete="off">
+        <button type="button" class="btn btn-secondary btn-sm" id="search-close-btn">关闭</button>
+      </div>
+      <div class="search-results" id="search-results"></div>
+    </div>
+  </div>
+
+  <script src="../../js/search-index.js"></script>
+  <script src="../../js/main.js"></script>
+</body>
+</html>

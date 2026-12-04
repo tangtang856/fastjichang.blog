@@ -1,0 +1,17 @@
+{
+  "name": "fastjichang-blog",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FastJichang.blog - 纯静态 HTML/CSS 中文机场推荐与 VPN 节点资讯门户（Bing SEO 架构）",
+  "scripts": {
+    "build": "npx tsx scripts/build-site.ts",
+    "indexnow": "node scripts/indexnow.mjs",
+    "audit:seo": "npx tsx scripts/audit-seo.ts",
+    "audit:links": "npx tsx scripts/check-links.ts",
+    "audit:content": "npx tsx scripts/validate-content.ts",
+    "qa": "npm run build && npm run audit:seo && npm run audit:links && npm run audit:content"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2"
+  }
+}
