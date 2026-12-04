@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>新手教程中心（30 篇全平台客户端与排错教程） | FastJichang</title>
   <meta name="description" content="汇聚 30 篇系统性客户端教程，覆盖 Windows、macOS、iOS、Android、OpenWrt 软路由、开发者命令行代理与常见问题排错。">
-  <meta name="keywords" content="机场推荐,机场节点,性价比机场,梯子推荐,vpn,vpn机场,vpn节点,vpn推荐">
+  <meta name="keywords" content="VPN教程,机场配置教程,Clash教程,Shadowrocket教程,OpenWrt软路由">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://fastjichang.blog/guides/">
   <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
@@ -99,197 +99,197 @@
     
       <section class="page-banner"><div class="container">
         <h1>新手客户端与组网教程中心（共 30 篇）</h1>
-        <p>全面覆盖桌面端、移动端、软路由、开发者 CLI 工具与 DNS/分流排错实操。</p>
+        <p>全面覆盖桌面端、移动端、软路由、开发者 CLI 工具与 DNS/分流排错实操，每篇支持底部连贯切换下一篇教程。</p>
       </div></section>
       <section class="section"><div class="container">
         <div class="compare-controls" id="guide-filter-bar" style="margin-bottom:1.5rem;">
           <span style="font-weight:700;">按类别筛选：</span>
-          <button type="button" class="btn btn-primary btn-sm" data-cat="全部">全部</button>
-          <button type="button" class="btn btn-secondary btn-sm" data-cat="基础入门">基础入门</button>
-          <button type="button" class="btn btn-secondary btn-sm" data-cat="桌面客户端">桌面客户端</button>
-          <button type="button" class="btn btn-secondary btn-sm" data-cat="移动客户端">移动客户端</button>
-          <button type="button" class="btn btn-secondary btn-sm" data-cat="路由器与旁路由">路由器与旁路由</button>
-          <button type="button" class="btn btn-secondary btn-sm" data-cat="开发者与设备">开发者与设备</button>
-          <button type="button" class="btn btn-secondary btn-sm" data-cat="规则与排错">规则与排错</button>
+          <button type="button" class="btn btn-primary btn-sm" data-cat="全部">全部 (30)</button>
+          <button type="button" class="btn btn-secondary btn-sm" data-cat="基础入门">基础入门 (5)</button>
+          <button type="button" class="btn btn-secondary btn-sm" data-cat="桌面客户端">桌面客户端 (4)</button>
+          <button type="button" class="btn btn-secondary btn-sm" data-cat="移动客户端">移动客户端 (4)</button>
+          <button type="button" class="btn btn-secondary btn-sm" data-cat="路由器与旁路由">路由器与旁路由 (3)</button>
+          <button type="button" class="btn btn-secondary btn-sm" data-cat="开发者与设备">开发者与设备 (7)</button>
+          <button type="button" class="btn btn-secondary btn-sm" data-cat="规则与排错">规则与排错 (7)</button>
         </div>
 
         <div class="grid grid-3" id="guides-grid">
           <a class="card" href="windows/index.html" data-cat="基础入门">
-            <div class="card-meta"><span class="badge badge-official">基础入门</span></div>
+            <div class="card-meta"><span class="badge badge-official">基础入门</span><span>#01</span></div>
             <h2 style="font-size:1.08rem; margin:0;">Windows 端 VPN 与机场客户端配置教程</h2>
             <p style="font-size:0.9rem; margin:0;">详解 Windows 10/11 安装代理客户端、系统代理与 TUN 虚拟网卡模式区别及常见连接报错排查。</p>
             <span class="section-link" style="margin-top:auto;">查看教程 →</span>
           </a>
           <a class="card" href="android/index.html" data-cat="基础入门">
-            <div class="card-meta"><span class="badge badge-official">基础入门</span></div>
+            <div class="card-meta"><span class="badge badge-official">基础入门</span><span>#02</span></div>
             <h2 style="font-size:1.08rem; margin:0;">Android 手机端 VPN 与节点客户端配置教程</h2>
             <p style="font-size:0.9rem; margin:0;">介绍 Android 设备安装代理客户端的 APK 校验、分应用代理、电池优化保活等关键设置。</p>
             <span class="section-link" style="margin-top:auto;">查看教程 →</span>
           </a>
           <a class="card" href="ios/index.html" data-cat="基础入门">
-            <div class="card-meta"><span class="badge badge-official">基础入门</span></div>
+            <div class="card-meta"><span class="badge badge-official">基础入门</span><span>#03</span></div>
             <h2 style="font-size:1.08rem; margin:0;">iOS 设备 VPN 与代理客户端使用教程</h2>
             <p style="font-size:0.9rem; margin:0;">详解 iPhone 与 iPad 使用外区 App Store 下载客户端、授权系统 VPN 描述文件以及规则模式切换方法。</p>
             <span class="section-link" style="margin-top:auto;">查看教程 →</span>
           </a>
           <a class="card" href="macos/index.html" data-cat="基础入门">
-            <div class="card-meta"><span class="badge badge-official">基础入门</span></div>
+            <div class="card-meta"><span class="badge badge-official">基础入门</span><span>#04</span></div>
             <h2 style="font-size:1.08rem; margin:0;">macOS 苹果电脑 VPN 与代理分流配置教程</h2>
             <p style="font-size:0.9rem; margin:0;">面向 Apple Silicon（M1-M4）与 Intel Mac 用户的客户端安装、增强模式（TUN）与终端命令行代理设置说明。</p>
             <span class="section-link" style="margin-top:auto;">查看教程 →</span>
           </a>
           <a class="card" href="subscription-setup/index.html" data-cat="基础入门">
-            <div class="card-meta"><span class="badge badge-official">基础入门</span></div>
+            <div class="card-meta"><span class="badge badge-official">基础入门</span><span>#05</span></div>
             <h2 style="font-size:1.08rem; margin:0;">机场订阅链接使用与分流规则配置教程</h2>
             <p style="font-size:0.9rem; margin:0;">手把手讲解机场订阅链接的导入步骤、更新周期设置、规则模式（Rule）与全球直连的区别。</p>
             <span class="section-link" style="margin-top:auto;">查看教程 →</span>
           </a>
           <a class="card" href="clash-verge-rev-guide/index.html" data-cat="桌面客户端">
-            <div class="card-meta"><span class="badge badge-official">桌面客户端</span></div>
+            <div class="card-meta"><span class="badge badge-official">桌面客户端</span><span>#06</span></div>
             <h2 style="font-size:1.08rem; margin:0;">Clash Verge Rev 桌面端安装、订阅导入与 TUN 开启教程</h2>
             <p style="font-size:0.9rem; margin:0;">详解开源桌面客户端 Clash Verge Rev（基于 Mihomo 内核）在 Windows/macOS 的安装、订阅更新与 TUN 虚拟网卡开启。</p>
             <span class="section-link" style="margin-top:auto;">查看教程 →</span>
           </a>
           <a class="card" href="v2rayn-windows-guide/index.html" data-cat="桌面客户端">
-            <div class="card-meta"><span class="badge badge-official">桌面客户端</span></div>
+            <div class="card-meta"><span class="badge badge-official">桌面客户端</span><span>#07</span></div>
             <h2 style="font-size:1.08rem; margin:0;">v2rayN Windows 客户端配置、路由规则与内核切换教程</h2>
             <p style="font-size:0.9rem; margin:0;">图文思路讲解 v2rayN 在 Windows 下的订阅分组添加、Xray/sing-box 核心切换以及绕过大陆路由配置。</p>
             <span class="section-link" style="margin-top:auto;">查看教程 →</span>
           </a>
           <a class="card" href="v2rayng-android-guide/index.html" data-cat="移动客户端">
-            <div class="card-meta"><span class="badge badge-official">移动客户端</span></div>
+            <div class="card-meta"><span class="badge badge-official">移动客户端</span><span>#08</span></div>
             <h2 style="font-size:1.08rem; margin:0;">v2rayNG 安卓端订阅导入、分应用代理与保活设置教程</h2>
             <p style="font-size:0.9rem; margin:0;">详解 Android 手机安装 v2rayNG、添加订阅、配置绕过局域网与大陆地址以及锁屏不断流设置。</p>
             <span class="section-link" style="margin-top:auto;">查看教程 →</span>
           </a>
           <a class="card" href="clash-meta-android-guide/index.html" data-cat="移动客户端">
-            <div class="card-meta"><span class="badge badge-official">移动客户端</span></div>
+            <div class="card-meta"><span class="badge badge-official">移动客户端</span><span>#09</span></div>
             <h2 style="font-size:1.08rem; margin:0;">Clash Meta for Android 安装、覆写规则与省电优化教程</h2>
             <p style="font-size:0.9rem; margin:0;">介绍安卓版 Clash Meta（Mihomo）的订阅导入、规则覆写与降低移动设备耗电量的实用技巧。</p>
             <span class="section-link" style="margin-top:auto;">查看教程 →</span>
           </a>
           <a class="card" href="shadowrocket-ios-guide/index.html" data-cat="移动客户端">
-            <div class="card-meta"><span class="badge badge-official">移动客户端</span></div>
+            <div class="card-meta"><span class="badge badge-official">移动客户端</span><span>#10</span></div>
             <h2 style="font-size:1.08rem; margin:0;">Shadowrocket（小火箭）iOS 基础设置、按需连接与分流教程</h2>
             <p style="font-size:0.9rem; margin:0;">详细介绍 iOS 上 Shadowrocket 的订阅添加、连通性测试、配置规则切换与 Wi-Fi/蜂窝切换按需重连设置。</p>
             <span class="section-link" style="margin-top:auto;">查看教程 →</span>
           </a>
           <a class="card" href="stash-ios-macos-guide/index.html" data-cat="移动客户端">
-            <div class="card-meta"><span class="badge badge-official">移动客户端</span></div>
+            <div class="card-meta"><span class="badge badge-official">移动客户端</span><span>#11</span></div>
             <h2 style="font-size:1.08rem; margin:0;">Stash 客户端配置文件导入、Rule-Set 与策略组教程</h2>
             <p style="font-size:0.9rem; margin:0;">讲解在 iPhone、iPad 与 Mac 上使用 Stash 完整加载 Clash YAML 订阅、配置策略组与苹果生态 iCloud 同步。</p>
             <span class="section-link" style="margin-top:auto;">查看教程 →</span>
           </a>
           <a class="card" href="sing-box-client-guide/index.html" data-cat="桌面客户端">
-            <div class="card-meta"><span class="badge badge-official">桌面客户端</span></div>
+            <div class="card-meta"><span class="badge badge-official">桌面客户端</span><span>#12</span></div>
             <h2 style="font-size:1.08rem; margin:0;">sing-box 全平台客户端结构、JSON 配置与协议兼容性教程</h2>
             <p style="font-size:0.9rem; margin:0;">解析新一代通用代理平台 sing-box 的架构特点、各平台客户端选择以及如何转换或导入服务商订阅。</p>
             <span class="section-link" style="margin-top:auto;">查看教程 →</span>
           </a>
           <a class="card" href="nekoray-linux-guide/index.html" data-cat="桌面客户端">
-            <div class="card-meta"><span class="badge badge-official">桌面客户端</span></div>
+            <div class="card-meta"><span class="badge badge-official">桌面客户端</span><span>#13</span></div>
             <h2 style="font-size:1.08rem; margin:0;">Linux 桌面端（Ubuntu/Debian/Arch）代理客户端与系统代理配置教程</h2>
             <p style="font-size:0.9rem; margin:0;">讲解 Ubuntu、Debian 与 Arch Linux 桌面环境下配置 GUI 代理客户端、GNOME/KDE 系统代理与 TUN 模式授权。</p>
             <span class="section-link" style="margin-top:auto;">查看教程 →</span>
           </a>
           <a class="card" href="openwrt-passwall-guide/index.html" data-cat="路由器与旁路由">
-            <div class="card-meta"><span class="badge badge-official">路由器与旁路由</span></div>
+            <div class="card-meta"><span class="badge badge-official">路由器与旁路由</span><span>#14</span></div>
             <h2 style="font-size:1.08rem; margin:0;">OpenWrt 软路由 PassWall 订阅接入、分流模式与 DNS 设置教程</h2>
             <p style="font-size:0.9rem; margin:0;">讲解在 OpenWrt 固件中配置 PassWall 节点订阅、中国列表分流模式、UDP 转发以及 DNS 防污染参数。</p>
             <span class="section-link" style="margin-top:auto;">查看教程 →</span>
           </a>
           <a class="card" href="openwrt-openclash-guide/index.html" data-cat="路由器与旁路由">
-            <div class="card-meta"><span class="badge badge-official">路由器与旁路由</span></div>
+            <div class="card-meta"><span class="badge badge-official">路由器与旁路由</span><span>#15</span></div>
             <h2 style="font-size:1.08rem; margin:0;">OpenWrt OpenClash Fake-IP 与 Redir-Host 模式选择及排错教程</h2>
             <p style="font-size:0.9rem; margin:0;">剖析 OpenClash 运行模式差异（Fake-IP vs Redir-Host）、Meta 内核更新与家庭网络常见端口冲突排查。</p>
             <span class="section-link" style="margin-top:auto;">查看教程 →</span>
           </a>
           <a class="card" href="router-bypass-lan-guide/index.html" data-cat="路由器与旁路由">
-            <div class="card-meta"><span class="badge badge-official">路由器与旁路由</span></div>
+            <div class="card-meta"><span class="badge badge-official">路由器与旁路由</span><span>#16</span></div>
             <h2 style="font-size:1.08rem; margin:0;">路由器旁路由（单臂路由）网关与 DNS 指向配置完整教程</h2>
             <p style="font-size:0.9rem; margin:0;">图解思路说明家庭主路由保留拨号、旁路由专责代理分流时的静态 IP、网关与 DHCP 指向设置，避免影响家人正常上网。</p>
             <span class="section-link" style="margin-top:auto;">查看教程 →</span>
           </a>
           <a class="card" href="git-github-proxy-guide/index.html" data-cat="开发者与设备">
-            <div class="card-meta"><span class="badge badge-official">开发者与设备</span></div>
+            <div class="card-meta"><span class="badge badge-official">开发者与设备</span><span>#17</span></div>
             <h2 style="font-size:1.08rem; margin:0;">开发者 Git / GitHub SSH 与 HTTPS 代理加速配置教程</h2>
             <p style="font-size:0.9rem; margin:0;">解决国内环境 git clone / push 超时报错，给出 HTTPS 仅针对 github.com 代理及 SSH 走 443 端口与 ProxyCommand 配置方案。</p>
             <span class="section-link" style="margin-top:auto;">查看教程 →</span>
           </a>
           <a class="card" href="npm-pip-docker-proxy-guide/index.html" data-cat="开发者与设备">
-            <div class="card-meta"><span class="badge badge-official">开发者与设备</span></div>
+            <div class="card-meta"><span class="badge badge-official">开发者与设备</span><span>#18</span></div>
             <h2 style="font-size:1.08rem; margin:0;">Node.js（npm）、Python（pip）与 Docker 终端代理设置教程</h2>
             <p style="font-size:0.9rem; margin:0;">汇总前端 npm/pnpm、Python pip 以及 Docker Desktop/Daemon 拉取海外包和镜像时正确设置 HTTP 代理的方法。</p>
             <span class="section-link" style="margin-top:auto;">查看教程 →</span>
           </a>
           <a class="card" href="wsl2-proxy-bridge-guide/index.html" data-cat="开发者与设备">
-            <div class="card-meta"><span class="badge badge-official">开发者与设备</span></div>
+            <div class="card-meta"><span class="badge badge-official">开发者与设备</span><span>#19</span></div>
             <h2 style="font-size:1.08rem; margin:0;">Windows WSL2 子系统复用宿主机代理端口（Mirrored 模式）教程</h2>
             <p style="font-size:0.9rem; margin:0;">解决 Windows 11/10 下 WSL2 Ubuntu 无法直接连接宿主机本地环回代理端口的问题，重点介绍新特性 Mirrored 网络模式。</p>
             <span class="section-link" style="margin-top:auto;">查看教程 →</span>
           </a>
           <a class="card" href="steam-console-proxy-guide/index.html" data-cat="开发者与设备">
-            <div class="card-meta"><span class="badge badge-official">开发者与设备</span></div>
+            <div class="card-meta"><span class="badge badge-official">开发者与设备</span><span>#20</span></div>
             <h2 style="font-size:1.08rem; margin:0;">Steam 商店加速、PlayStation / Switch 局域网共享代理配置教程</h2>
             <p style="font-size:0.9rem; margin:0;">讲解如何利用电脑客户端的“允许局域网连接（Allow LAN）”功能，让 Switch、PS5 等主机临时通过局域网 HTTP 代理下载更新。</p>
             <span class="section-link" style="margin-top:auto;">查看教程 →</span>
           </a>
           <a class="card" href="apple-tv-proxy-guide/index.html" data-cat="开发者与设备">
-            <div class="card-meta"><span class="badge badge-official">开发者与设备</span></div>
+            <div class="card-meta"><span class="badge badge-official">开发者与设备</span><span>#21</span></div>
             <h2 style="font-size:1.08rem; margin:0;">Apple TV（tvOS）代理客户端接入与家庭局域网网关分流教程</h2>
             <p style="font-size:0.9rem; margin:0;">对比 Apple TV 安装原生 tvOS 客户端（Stash/Surge/Shadowrocket tvOS 版）与旁路由网关方案的优缺点与配置方法。</p>
             <span class="section-link" style="margin-top:auto;">查看教程 →</span>
           </a>
           <a class="card" href="android-tv-box-guide/index.html" data-cat="开发者与设备">
-            <div class="card-meta"><span class="badge badge-official">开发者与设备</span></div>
+            <div class="card-meta"><span class="badge badge-official">开发者与设备</span><span>#22</span></div>
             <h2 style="font-size:1.08rem; margin:0;">Android TV 电视盒子大屏端代理安装与遥控适配教程</h2>
             <p style="font-size:0.9rem; margin:0;">介绍小米盒子、Shield TV 等 Android TV 设备安装适配遥控器的代理客户端方法及常见问题解决。</p>
             <span class="section-link" style="margin-top:auto;">查看教程 →</span>
           </a>
           <a class="card" href="browser-switchyomega-guide/index.html" data-cat="开发者与设备">
-            <div class="card-meta"><span class="badge badge-official">开发者与设备</span></div>
+            <div class="card-meta"><span class="badge badge-official">开发者与设备</span><span>#23</span></div>
             <h2 style="font-size:1.08rem; margin:0;">Chrome / Edge 浏览器按域名分流与独立代理配置文件教程</h2>
             <p style="font-size:0.9rem; margin:0;">说明何时需要配合浏览器扩展（SwitchyOmega / ZeroOmega）或浏览器多配置文件实现本地代理精细控制。</p>
             <span class="section-link" style="margin-top:auto;">查看教程 →</span>
           </a>
           <a class="card" href="system-time-sync-tls-guide/index.html" data-cat="规则与排错">
-            <div class="card-meta"><span class="badge badge-official">规则与排错</span></div>
+            <div class="card-meta"><span class="badge badge-official">规则与排错</span><span>#24</span></div>
             <h2 style="font-size:1.08rem; margin:0;">解决 Trojan / VLESS 无法握手：Windows/macOS 系统时间同步校准教程</h2>
             <p style="font-size:0.9rem; margin:0;">解释为什么本地系统时间偏差超过 90 秒会导致 VLESS/Trojan/VMess 全部节点超时，并给出双系统一键校准步骤。</p>
             <span class="section-link" style="margin-top:auto;">查看教程 →</span>
           </a>
           <a class="card" href="dns-doh-dot-clean-guide/index.html" data-cat="规则与排错">
-            <div class="card-meta"><span class="badge badge-official">规则与排错</span></div>
+            <div class="card-meta"><span class="badge badge-official">规则与排错</span><span>#25</span></div>
             <h2 style="font-size:1.08rem; margin:0;">客户端内置加密 DNS（DoH/DoT）防污染与防泄露设置教程</h2>
             <p style="font-size:0.9rem; margin:0;">详解如何在代理客户端中合理配置直连 DNS 与海外加密 DNS（DoH/DoT），避免解析错误和 ISP 污染。</p>
             <span class="section-link" style="margin-top:auto;">查看教程 →</span>
           </a>
           <a class="card" href="fake-ip-vs-redir-host/index.html" data-cat="规则与排错">
-            <div class="card-meta"><span class="badge badge-official">规则与排错</span></div>
+            <div class="card-meta"><span class="badge badge-official">规则与排错</span><span>#26</span></div>
             <h2 style="font-size:1.08rem; margin:0;">代理分流中 Fake-IP 与 Redir-Host 模式切换与兼容排错教程</h2>
             <p style="font-size:0.9rem; margin:0;">用通俗易懂的语言对比 Fake-IP 与 Redir-Host 的工作流程，说明什么时候必须切换模式以及切换后的缓存清理方法。</p>
             <span class="section-link" style="margin-top:auto;">查看教程 →</span>
           </a>
           <a class="card" href="hysteria2-client-setup/index.html" data-cat="规则与排错">
-            <div class="card-meta"><span class="badge badge-official">规则与排错</span></div>
+            <div class="card-meta"><span class="badge badge-official">规则与排错</span><span>#27</span></div>
             <h2 style="font-size:1.08rem; margin:0;">Hysteria2 协议客户端参数检查、端口跳跃与弱网优化教程</h2>
             <p style="font-size:0.9rem; margin:0;">讲解使用支持 Hysteria2 协议的机场（如隐形人）时，客户端内核版本、UDP 防断流与上下行带宽设置的注意事项。</p>
             <span class="section-link" style="margin-top:auto;">查看教程 →</span>
           </a>
           <a class="card" href="rule-providers-custom-guide/index.html" data-cat="规则与排错">
-            <div class="card-meta"><span class="badge badge-official">规则与排错</span></div>
+            <div class="card-meta"><span class="badge badge-official">规则与排错</span><span>#28</span></div>
             <h2 style="font-size:1.08rem; margin:0;">自定义直连/代理域名列表：添加公司内网或 AI 独立规则教程</h2>
             <p style="font-size:0.9rem; margin:0;">手把手教你在不破坏机场原始订阅的前提下，通过客户端“覆写（Override）”安全追加自定义直连或指定地区节点规则。</p>
             <span class="section-link" style="margin-top:auto;">查看教程 →</span>
           </a>
           <a class="card" href="multi-airport-failover-guide/index.html" data-cat="规则与排错">
-            <div class="card-meta"><span class="badge badge-official">规则与排错</span></div>
+            <div class="card-meta"><span class="badge badge-official">规则与排错</span><span>#29</span></div>
             <h2 style="font-size:1.08rem; margin:0;">多机场订阅聚合与 Fallback 自动故障转移策略组配置教程</h2>
             <p style="font-size:0.9rem; margin:0;">介绍如何通过 Proxy-Providers 在客户端合并主力机场与备用不限时机场，并设置 Fallback 自动切换防断网。</p>
             <span class="section-link" style="margin-top:auto;">查看教程 →</span>
           </a>
           <a class="card" href="airport-speed-test-method/index.html" data-cat="规则与排错">
-            <div class="card-meta"><span class="badge badge-official">规则与排错</span></div>
+            <div class="card-meta"><span class="badge badge-official">规则与排错</span><span>#30</span></div>
             <h2 style="font-size:1.08rem; margin:0;">如何科学测试自己节点的真实延迟、丢包与晚高峰稳定性教程</h2>
             <p style="font-size:0.9rem; margin:0;">教你在自己本地宽带下进行有效测试：区分 ICMP Ping 与真连接测试、单线程下载与晚高峰 21:00 抽样方法。</p>
             <span class="section-link" style="margin-top:auto;">查看教程 →</span>

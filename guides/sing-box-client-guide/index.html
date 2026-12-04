@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>sing-box 全平台客户端结构、JSON 配置与协议兼容性教程 | FastJichang</title>
   <meta name="description" content="解析新一代通用代理平台 sing-box 的架构特点、各平台客户端选择以及如何转换或导入服务商订阅。">
-  <meta name="keywords" content="机场推荐,机场节点,性价比机场,梯子推荐,vpn,vpn机场,vpn节点,vpn推荐">
+  <meta name="keywords" content="桌面客户端,sing-box 全平台客户端结构、JSON 配置与协议兼容性教程,机场教程,客户端配置">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://fastjichang.blog/guides/sing-box-client-guide/">
   <link rel="icon" type="image/svg+xml" href="../../images/favicon.svg">
@@ -124,7 +124,10 @@
     </nav></div>
     
         <section class="page-banner"><div class="container">
-          <div style="margin-bottom:0.5rem;"><span class="badge badge-official">桌面客户端</span></div>
+          <div style="display:flex; flex-wrap:wrap; align-items:center; gap:0.5rem; margin-bottom:0.5rem;">
+            <span class="badge badge-official">桌面客户端</span>
+            <span class="badge badge-neutral">教程 #12 / 30</span>
+          </div>
           <h1>sing-box 全平台客户端结构、JSON 配置与协议兼容性教程</h1>
           <p>sing-box 以单核支持几乎全部现代协议（VLESS、Trojan、Hysteria2、ShadowTLS、WireGuard）和低内存占用闻名，正成为众多跨平台客户端的底层核心。</p>
           <p style="font-size:0.86rem; color:var(--text-muted); margin-bottom:0;">发布日期：2026-12-04 · 最后更新：2026-12-04</p>
@@ -139,6 +142,7 @@
                 <li><a href="#verify">三、验证配置生效</a></li>
                 <li><a href="#pitfalls">四、常见踩坑提醒</a></li>
                 <li><a href="#faq">常见问题 FAQ</a></li>
+                <li><a href="#related-guides">同类别更多教程</a></li>
               </ul>
             </div>
           </aside>
@@ -176,14 +180,57 @@
               <li><a href="../../glossary/ss-trojan-vless/index.html">SS / Trojan / VLESS 协议解析</a></li>
               <li><a href="../../blog/geoip-geosite-database-explained/index.html">GeoIP 与 GeoSite 数据库文章</a></li>
             </ul>
+
+            <div class="related-box" id="related-guides">
+              <strong style="font-size:0.96rem;">同分类精选教程（桌面客户端）</strong>
+              <div class="related-grid">
+                <a class="related-item" href="../clash-verge-rev-guide/index.html">
+                  <span style="font-size:0.75rem; color:var(--accent); font-weight:700;">桌面客户端</span>
+                  <strong style="font-size:0.88rem; color:var(--text-primary);">Clash Verge Rev 桌面端安装、订阅导入与 TUN 开启教程</strong>
+                </a>
+                <a class="related-item" href="../v2rayn-windows-guide/index.html">
+                  <span style="font-size:0.75rem; color:var(--accent); font-weight:700;">桌面客户端</span>
+                  <strong style="font-size:0.88rem; color:var(--text-primary);">v2rayN Windows 客户端配置、路由规则与内核切换教程</strong>
+                </a>
+                <a class="related-item" href="../nekoray-linux-guide/index.html">
+                  <span style="font-size:0.75rem; color:var(--accent); font-weight:700;">桌面客户端</span>
+                  <strong style="font-size:0.88rem; color:var(--text-primary);">Linux 桌面端（Ubuntu/Debian/Arch）代理客户端与系统代理配置教程</strong>
+                </a>
+              </div>
+            </div>
+
+            <nav class="prev-next-nav" aria-label="教程翻页导航">
+              <a class="prev-next-card is-prev" href="../stash-ios-macos-guide/index.html">
+                <span class="prev-next-label">← 上一篇教程</span>
+                <span class="prev-next-title">Stash 客户端配置文件导入、Rule-Set 与策略组教程</span>
+              </a>
+              <a class="prev-next-card is-next" href="../nekoray-linux-guide/index.html">
+                <span class="prev-next-label">下一篇教程 →</span>
+                <span class="prev-next-title">Linux 桌面端（Ubuntu/Debian/Arch）代理客户端与系统代理配置教程</span>
+              </a>
+            </nav>
           </article>
           <aside class="article-sidebar">
+            <div class="sidebar-box">
+              <h3>继续下一篇教程</h3>
+              <p style="font-size:0.85rem; margin-bottom:0.5rem;">[桌面客户端] Linux 桌面端（Ubuntu/Debian/Arch）代理客户端与系统代理配置教程</p>
+              <a class="btn btn-primary btn-sm" style="width:100%;" href="../nekoray-linux-guide/index.html">下一篇教程 →</a>
+            </div>
+            <div class="sidebar-box">
+              <h3>配套机场推荐</h3>
+              <ul class="sidebar-list">
+                <li><a href="../../review/breezenet/index.html">#1 微风网络 (三协议支持)</a></li>
+                <li><a href="../../review/feimaoyun/index.html">#3 飞猫云 (一键配置支持)</a></li>
+                <li><a href="../../review/yinxingren/index.html">#9 隐形人 (Hysteria2 支持)</a></li>
+              </ul>
+            </div>
             <div class="sidebar-box">
               <h3>选型与工具</h3>
               <ul class="sidebar-list">
                 <li><a href="../../recommend/beginner/index.html">新手入门推荐</a></li>
                 <li><a href="../../ranking/value/index.html">性价比排行榜</a></li>
                 <li><a href="../../compare/index.html">横向比较工具</a></li>
+                <li><a href="../../blog/index.html">100 篇避坑文章</a></li>
                 <li><a href="../../guides/index.html">返回 30 篇教程目录</a></li>
               </ul>
             </div>

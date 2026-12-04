@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>GeoIP 与 GeoSite 地理数据库是什么？为什么建议定期更新路由规则库 | FastJichang</title>
   <meta name="description" content="介绍代理客户端用来判断“某个网站或 IP 属于中国大陆还是海外”的两大核心本地数据库及其更新时机。">
-  <meta name="keywords" content="机场推荐,机场节点,性价比机场,梯子推荐,vpn,vpn机场,vpn节点,vpn推荐">
+  <meta name="keywords" content="故障排查,GeoIP 与 GeoSite 地理数据库是什么？为什么建议定期更新路由规则库,机场推荐,梯子推荐,vpn节点">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://fastjichang.blog/blog/geoip-geosite-database-explained/">
   <link rel="icon" type="image/svg+xml" href="../../images/favicon.svg">
@@ -124,7 +124,10 @@
     </nav></div>
     
         <section class="page-banner"><div class="container">
-          <div style="margin-bottom:0.5rem;"><span class="badge badge-official">故障排查</span></div>
+          <div style="display:flex; flex-wrap:wrap; align-items:center; gap:0.5rem; margin-bottom:0.5rem;">
+            <span class="badge badge-official">故障排查</span>
+            <span class="badge badge-neutral">文章 #099 / 100</span>
+          </div>
           <h1>GeoIP 与 GeoSite 地理数据库是什么？为什么建议定期更新路由规则库</h1>
           <p>在客户端设置和日志文件里经常看到 <code>GEOIP,CN,DIRECT</code> 或 <code>GEOSITE,cn,DIRECT</code>。这两者决定了你的分流是否精准。</p>
           <p style="font-size:0.86rem; color:var(--text-muted); margin-bottom:0;">发布日期：2026-12-04 · 最后更新：2026-12-04</p>
@@ -136,6 +139,7 @@
               <ul class="sidebar-list">
                 <li><a href="#s1">一、GeoIP 与 GeoSite 各自负责什么？</a></li>
                 <li><a href="#faq">常见问题 FAQ</a></li>
+                <li><a href="#related-cat">同栏目更多文章</a></li>
               </ul>
             </div>
           </aside>
@@ -151,16 +155,62 @@
               <li><a href="../clash-rule-providers-update/index.html">Clash 规则集更新排查</a></li>
               <li><a href="../../guides/sing-box-client-guide/index.html">sing-box 配置结构教程</a></li>
             </ul>
+
+            <div class="related-box" id="related-cat">
+              <strong style="font-size:0.96rem;">同栏目推荐阅读（故障排查）</strong>
+              <div class="related-grid">
+                <a class="related-item" href="../subscription-update-failed-fixes/index.html">
+                  <span style="font-size:0.75rem; color:var(--accent); font-weight:700;">故障排查</span>
+                  <strong style="font-size:0.88rem; color:var(--text-primary);">机场订阅更新失败（Timeout / 403 / SSL Error）的六步排查法</strong>
+                </a>
+                <a class="related-item" href="../connected-no-internet-diagnosis/index.html">
+                  <span style="font-size:0.75rem; color:var(--accent); font-weight:700;">故障排查</span>
+                  <strong style="font-size:0.88rem; color:var(--text-primary);">显示已连接节点但所有网页都打不开？DNS、系统代理与端口占用排查</strong>
+                </a>
+                <a class="related-item" href="../macos-windows-port-conflict/index.html">
+                  <span style="font-size:0.75rem; color:var(--accent); font-weight:700;">故障排查</span>
+                  <strong style="font-size:0.88rem; color:var(--text-primary);">本地 7890/10808 端口被占用导致客户端启动失败的解决方法</strong>
+                </a>
+                <a class="related-item" href="../wechat-alipay-slow-on-proxy/index.html">
+                  <span style="font-size:0.75rem; color:var(--accent); font-weight:700;">故障排查</span>
+                  <strong style="font-size:0.88rem; color:var(--text-primary);">连上机场后微信、淘宝、国内银行 App 变慢怎么办？分流规则检查</strong>
+                </a>
+              </div>
+            </div>
+
+            <nav class="prev-next-nav" aria-label="文章翻页导航">
+              <a class="prev-next-card is-prev" href="../ios-network-switch-disconnect/index.html">
+                <span class="prev-next-label">← 上一篇文章</span>
+                <span class="prev-next-title">iPhone 从 Wi-Fi 切换到 5G 时代理假死怎么解决？On-Demand 设置说明</span>
+              </a>
+              <a class="prev-next-card is-next" href="../speedtest-cli-vs-browser-test/index.html">
+                <span class="prev-next-label">下一篇文章 →</span>
+                <span class="prev-next-title">用浏览器测速和命令行测速结果差异巨大？测试节点真实可用性的正确姿势</span>
+              </a>
+            </nav>
           </article>
           <aside class="article-sidebar">
             <div class="sidebar-box">
-              <h3>相关专题与工具</h3>
+              <h3>连读下一篇</h3>
+              <p style="font-size:0.85rem; margin-bottom:0.5rem;">[故障排查] 用浏览器测速和命令行测速结果差异巨大？测试节点真实可用性的正确姿势</p>
+              <a class="btn btn-primary btn-sm" style="width:100%;" href="../speedtest-cli-vs-browser-test/index.html">阅读下一篇 →</a>
+            </div>
+            <div class="sidebar-box">
+              <h3>本主题参考机场</h3>
               <ul class="sidebar-list">
-                <li><a href="../../recommend/index.html">场景推荐专题</a></li>
+                <li><a href="../../review/breezenet/index.html">微风网络 (三协议可切换)</a></li>
+                <li><a href="../../review/laddercloud/index.html">梯子云 (SS/Trojan/V2Ray)</a></li>
+                <li><a href="../../review/lingdongcloud/index.html">灵动云 (Trojan 均衡)</a></li>
+              </ul>
+            </div>
+            <div class="sidebar-box">
+              <h3>全站快捷入口</h3>
+              <ul class="sidebar-list">
+                <li><a href="../../recommend/index.html">六大场景推荐</a></li>
                 <li><a href="../../ranking/value/index.html">性价比排行榜</a></li>
-                <li><a href="../../compare/index.html">横向比较工具</a></li>
+                <li><a href="../../compare/index.html">14 家横向对比</a></li>
                 <li><a href="../../guides/index.html">30 篇客户端教程</a></li>
-                <li><a href="../../blog/index.html">返回 100 篇文章列表</a></li>
+                <li><a href="../../blog/index.html">返回 100 篇文章库</a></li>
               </ul>
             </div>
           </aside>

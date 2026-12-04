@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>分流模式（Rule）与全局模式（Global）在速度和隐私上的权衡 | FastJichang</title>
   <meta name="description" content="梳理日常应该开 Rule 分流还是 Global 全局，避免用 Global 看国内视频浪费昂贵机场流量。">
-  <meta name="keywords" content="机场推荐,机场节点,性价比机场,梯子推荐,vpn,vpn机场,vpn节点,vpn推荐">
+  <meta name="keywords" content="协议与安全,分流模式（Rule）与全局模式（Global）在速度和隐私上的权衡,机场推荐,梯子推荐,vpn节点">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://fastjichang.blog/blog/split-tunneling-privacy-tradeoff/">
   <link rel="icon" type="image/svg+xml" href="../../images/favicon.svg">
@@ -124,7 +124,10 @@
     </nav></div>
     
         <section class="page-banner"><div class="container">
-          <div style="margin-bottom:0.5rem;"><span class="badge badge-official">协议与安全</span></div>
+          <div style="display:flex; flex-wrap:wrap; align-items:center; gap:0.5rem; margin-bottom:0.5rem;">
+            <span class="badge badge-official">协议与安全</span>
+            <span class="badge badge-neutral">文章 #065 / 100</span>
+          </div>
           <h1>分流模式（Rule）与全局模式（Global）在速度和隐私上的权衡</h1>
           <p>客户端面板最显眼的开关永远是 Rule（规则）和 Global（全局）。什么时候该切模式，很多人其实一直没有用对。</p>
           <p style="font-size:0.86rem; color:var(--text-muted); margin-bottom:0;">发布日期：2026-12-04 · 最后更新：2026-12-04</p>
@@ -137,6 +140,7 @@
                 <li><a href="#s1">一、95% 日常场景坚持 Rule 规则模式</a></li>
                 <li><a href="#s2">二、仅在两种特殊时刻临时用 Global</a></li>
                 <li><a href="#faq">常见问题 FAQ</a></li>
+                <li><a href="#related-cat">同栏目更多文章</a></li>
               </ul>
             </div>
           </aside>
@@ -155,16 +159,62 @@
               <li><a href="../../guides/rule-providers-custom-guide/index.html">自定义规则添加直连/AI教程</a></li>
               <li><a href="../../guides/subscription-setup/index.html">订阅导入基础教程</a></li>
             </ul>
+
+            <div class="related-box" id="related-cat">
+              <strong style="font-size:0.96rem;">同栏目推荐阅读（协议与安全）</strong>
+              <div class="related-grid">
+                <a class="related-item" href="../hysteria2-quic-protocol-deepdive/index.html">
+                  <span style="font-size:0.75rem; color:var(--accent); font-weight:700;">协议与安全</span>
+                  <strong style="font-size:0.88rem; color:var(--text-primary);">Hysteria2 协议为什么在丢包环境下更快？QUIC 拥塞控制解析</strong>
+                </a>
+                <a class="related-item" href="../vless-reality-xtls-explained/index.html">
+                  <span style="font-size:0.75rem; color:var(--accent); font-weight:700;">协议与安全</span>
+                  <strong style="font-size:0.88rem; color:var(--text-primary);">VLESS Reality 无域名伪装原理与传统 TLS 方案对比</strong>
+                </a>
+                <a class="related-item" href="../trojan-vs-vless-security/index.html">
+                  <span style="font-size:0.75rem; color:var(--accent); font-weight:700;">协议与安全</span>
+                  <strong style="font-size:0.88rem; color:var(--text-primary);">Trojan 与 VLESS 在加密安全性与服务器指纹伪装上怎么选</strong>
+                </a>
+                <a class="related-item" href="../vmess-vs-vless-evolution/index.html">
+                  <span style="font-size:0.75rem; color:var(--accent); font-weight:700;">协议与安全</span>
+                  <strong style="font-size:0.88rem; color:var(--text-primary);">从 VMess 到 VLESS：为什么新一代机场逐步淘汰 VMess</strong>
+                </a>
+              </div>
+            </div>
+
+            <nav class="prev-next-nav" aria-label="文章翻页导航">
+              <a class="prev-next-card is-prev" href="../webrtc-local-ip-leak-guide/index.html">
+                <span class="prev-next-label">← 上一篇文章</span>
+                <span class="prev-next-title">浏览器 WebRTC 泄露本地内网 IP 的原因及主流浏览器限制方法</span>
+              </a>
+              <a class="prev-next-card is-next" href="../chatgpt-app-and-web-proxy/index.html">
+                <span class="prev-next-label">下一篇文章 →</span>
+                <span class="prev-next-title">ChatGPT 网页端与桌面/手机 App 对节点出口的不同检测严格度</span>
+              </a>
+            </nav>
           </article>
           <aside class="article-sidebar">
             <div class="sidebar-box">
-              <h3>相关专题与工具</h3>
+              <h3>连读下一篇</h3>
+              <p style="font-size:0.85rem; margin-bottom:0.5rem;">[AI与开发] ChatGPT 网页端与桌面/手机 App 对节点出口的不同检测严格度</p>
+              <a class="btn btn-primary btn-sm" style="width:100%;" href="../chatgpt-app-and-web-proxy/index.html">阅读下一篇 →</a>
+            </div>
+            <div class="sidebar-box">
+              <h3>本主题参考机场</h3>
               <ul class="sidebar-list">
-                <li><a href="../../recommend/index.html">场景推荐专题</a></li>
+                <li><a href="../../review/yinxingren/index.html">隐形人 (Hysteria2 / Trojan)</a></li>
+                <li><a href="../../review/breezenet/index.html">微风网络 (VLESS / Trojan / SS)</a></li>
+                <li><a href="../../review/firefly/index.html">萤火虫 (VLESS / Trojan)</a></li>
+              </ul>
+            </div>
+            <div class="sidebar-box">
+              <h3>全站快捷入口</h3>
+              <ul class="sidebar-list">
+                <li><a href="../../recommend/index.html">六大场景推荐</a></li>
                 <li><a href="../../ranking/value/index.html">性价比排行榜</a></li>
-                <li><a href="../../compare/index.html">横向比较工具</a></li>
+                <li><a href="../../compare/index.html">14 家横向对比</a></li>
                 <li><a href="../../guides/index.html">30 篇客户端教程</a></li>
-                <li><a href="../../blog/index.html">返回 100 篇文章列表</a></li>
+                <li><a href="../../blog/index.html">返回 100 篇文章库</a></li>
               </ul>
             </div>
           </aside>

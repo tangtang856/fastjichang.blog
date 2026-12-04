@@ -89,4 +89,24 @@
   document.addEventListener("keydown", function (e) {
     if (e.key === "Escape") closeSearch();
   });
+
+  // Back-to-top button for long browsing sessions
+  var topBtn = document.createElement("button");
+  topBtn.type = "button";
+  topBtn.className = "back-to-top";
+  topBtn.setAttribute("aria-label", "返回顶部");
+  topBtn.textContent = "↑ 返回顶部";
+  document.body.appendChild(topBtn);
+
+  window.addEventListener(
+    "scroll",
+    function () {
+      topBtn.classList.toggle("is-visible", window.scrollY > 420);
+    },
+    { passive: true }
+  );
+
+  topBtn.addEventListener("click", function () {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
 })();

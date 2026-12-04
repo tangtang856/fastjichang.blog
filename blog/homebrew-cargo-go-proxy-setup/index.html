@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>macOS/Linux 下 Homebrew、Rust Cargo 与 Go 模块拉取加速实践 | FastJichang</title>
   <meta name="description" content="解决开发语言包管理器（brew、cargo、go get）在拉取海外源码与二进制依赖时的连接缓慢问题。">
-  <meta name="keywords" content="机场推荐,机场节点,性价比机场,梯子推荐,vpn,vpn机场,vpn节点,vpn推荐">
+  <meta name="keywords" content="AI与开发,macOS/Linux 下 Homebrew、Rust Cargo 与 Go 模块拉取加速实践,机场推荐,梯子推荐,vpn节点">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://fastjichang.blog/blog/homebrew-cargo-go-proxy-setup/">
   <link rel="icon" type="image/svg+xml" href="../../images/favicon.svg">
@@ -124,7 +124,10 @@
     </nav></div>
     
         <section class="page-banner"><div class="container">
-          <div style="margin-bottom:0.5rem;"><span class="badge badge-official">AI与开发</span></div>
+          <div style="display:flex; flex-wrap:wrap; align-items:center; gap:0.5rem; margin-bottom:0.5rem;">
+            <span class="badge badge-official">AI与开发</span>
+            <span class="badge badge-neutral">文章 #078 / 100</span>
+          </div>
           <h1>macOS/Linux 下 Homebrew、Rust Cargo 与 Go 模块拉取加速实践</h1>
           <p>相比国内镜像源偶尔存在的同步延迟或校验缺失，直接通过稳定代理环境变量拉取官方源有时更干净可靠。</p>
           <p style="font-size:0.86rem; color:var(--text-muted); margin-bottom:0;">发布日期：2026-12-04 · 最后更新：2026-12-04</p>
@@ -136,6 +139,7 @@
               <ul class="sidebar-list">
                 <li><a href="#s1">一、三大工具代理要点</a></li>
                 <li><a href="#faq">常见问题 FAQ</a></li>
+                <li><a href="#related-cat">同栏目更多文章</a></li>
               </ul>
             </div>
           </aside>
@@ -151,16 +155,62 @@
               <li><a href="../../guides/macos/index.html">macOS 代理配置教程</a></li>
               <li><a href="../../guides/npm-pip-docker-proxy-guide/index.html">npm / pip / Docker 教程</a></li>
             </ul>
+
+            <div class="related-box" id="related-cat">
+              <strong style="font-size:0.96rem;">同栏目推荐阅读（AI与开发）</strong>
+              <div class="related-grid">
+                <a class="related-item" href="../chatgpt-claude-node-guide/index.html">
+                  <span style="font-size:0.75rem; color:var(--accent); font-weight:700;">AI与开发</span>
+                  <strong style="font-size:0.88rem; color:var(--text-primary);">AI 工具对网络节点的要求：IP 风控与地区限制解析</strong>
+                </a>
+                <a class="related-item" href="../chatgpt-app-and-web-proxy/index.html">
+                  <span style="font-size:0.75rem; color:var(--accent); font-weight:700;">AI与开发</span>
+                  <strong style="font-size:0.88rem; color:var(--text-primary);">ChatGPT 网页端与桌面/手机 App 对节点出口的不同检测严格度</strong>
+                </a>
+                <a class="related-item" href="../claude-account-ban-prevention/index.html">
+                  <span style="font-size:0.75rem; color:var(--accent); font-weight:700;">AI与开发</span>
+                  <strong style="font-size:0.88rem; color:var(--text-primary);">Claude 账号注册与日常使用如何降低被误判风控封号的概率</strong>
+                </a>
+                <a class="related-item" href="../gemini-api-region-settings/index.html">
+                  <span style="font-size:0.75rem; color:var(--accent); font-weight:700;">AI与开发</span>
+                  <strong style="font-size:0.88rem; color:var(--text-primary);">使用 Google Gemini 与 AI Studio 时需要注意的节点地区规则</strong>
+                </a>
+              </div>
+            </div>
+
+            <nav class="prev-next-nav" aria-label="文章翻页导航">
+              <a class="prev-next-card is-prev" href="../linux-server-terminal-proxy/index.html">
+                <span class="prev-next-label">← 上一篇文章</span>
+                <span class="prev-next-title">在无图形界面的 Linux 终端环境优雅切换代理环境变量的方法</span>
+              </a>
+              <a class="prev-next-card is-next" href="../browser-multi-profile-isolation/index.html">
+                <span class="prev-next-label">下一篇文章 →</span>
+                <span class="prev-next-title">用浏览器多配置文件隔离日常访问与 AI/工作环境，减少 Cookie 串区</span>
+              </a>
+            </nav>
           </article>
           <aside class="article-sidebar">
             <div class="sidebar-box">
-              <h3>相关专题与工具</h3>
+              <h3>连读下一篇</h3>
+              <p style="font-size:0.85rem; margin-bottom:0.5rem;">[AI与开发] 用浏览器多配置文件隔离日常访问与 AI/工作环境，减少 Cookie 串区</p>
+              <a class="btn btn-primary btn-sm" style="width:100%;" href="../browser-multi-profile-isolation/index.html">阅读下一篇 →</a>
+            </div>
+            <div class="sidebar-box">
+              <h3>本主题参考机场</h3>
               <ul class="sidebar-list">
-                <li><a href="../../recommend/index.html">场景推荐专题</a></li>
+                <li><a href="../../review/yinxingren/index.html">隐形人 (全量 AI 参考覆盖)</a></li>
+                <li><a href="../../review/breezenet/index.html">微风网络 (ChatGPT/Claude 参考)</a></li>
+                <li><a href="../../review/muguang/index.html">暮光网络 (欧美日新节点)</a></li>
+              </ul>
+            </div>
+            <div class="sidebar-box">
+              <h3>全站快捷入口</h3>
+              <ul class="sidebar-list">
+                <li><a href="../../recommend/index.html">六大场景推荐</a></li>
                 <li><a href="../../ranking/value/index.html">性价比排行榜</a></li>
-                <li><a href="../../compare/index.html">横向比较工具</a></li>
+                <li><a href="../../compare/index.html">14 家横向对比</a></li>
                 <li><a href="../../guides/index.html">30 篇客户端教程</a></li>
-                <li><a href="../../blog/index.html">返回 100 篇文章列表</a></li>
+                <li><a href="../../blog/index.html">返回 100 篇文章库</a></li>
               </ul>
             </div>
           </aside>
