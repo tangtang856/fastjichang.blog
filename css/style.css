@@ -619,9 +619,10 @@ code {
 }
 
 /* Speed Bars */
-.speed-bar-bg {
+.speed-bar-bg,
+.speed-bar-bg-light {
   width: 100%;
-  height: 8px;
+  height: 10px;
   background: #e4e4e7;
   border-radius: 999px;
   overflow: hidden;
@@ -1028,11 +1029,15 @@ tbody tr:hover {
 
 .speed-chart-row {
   display: grid;
-  grid-template-columns: 115px 1fr 125px;
+  grid-template-columns: 105px 1fr 148px;
   gap: 0.75rem;
   align-items: center;
   margin-bottom: 0.65rem;
   font-size: 0.86rem;
+}
+
+.speed-chart-row > span:last-child {
+  white-space: nowrap;
 }
 
 .speed-chart-row:last-child {
