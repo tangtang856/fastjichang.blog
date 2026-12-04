@@ -52,7 +52,8 @@
             : p.billingCycle === "one-time"
             ? p.trafficGB + "GB 不限时"
             : p.trafficGB + "GB/月";
-        return p.name + "：" + currencySym(p.currency) + p.price + "（" + t + "）";
+        var bw = p.bandwidth ? " / " + p.bandwidth : "";
+        return p.name + "：" + currencySym(p.currency) + p.price + "（" + t + bw + "）";
       })
       .join("<br>");
   }
@@ -141,6 +142,14 @@
       { label: "起步价格", fn: formatStarting },
       { label: "主要套餐与流量", fn: formatPlansSummary },
       { label: "入门档每 GB 成本", fn: formatCostPerGB },
+      {
+        label: "参考测速基准（香港 HK）",
+        fn: function (a) {
+          var hk = a.speedtests && a.speedtests[0];
+          if (!hk) return "尚未核实";
+          return "延迟 " + hk.ping + " / 丢包 " + hk.loss + " / 峰值 " + hk.peakMbps;
+        }
+      },
       {
         label: "参考优惠码",
         fn: function (a) {

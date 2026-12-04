@@ -50,6 +50,13 @@ export function runSeoAudit() {
       issues.push(`[Missing Description] ${rel}`);
     }
 
+    // Meta Keywords (TDK completeness)
+    const kwMatch = html.match(/<meta\s+name="keywords"\s+content="([^"]*)"/i);
+    const kw = kwMatch ? kwMatch[1].trim() : "";
+    if (!kw) {
+      issues.push(`[Missing Keywords] ${rel}`);
+    }
+
     // H1 count
     const h1Matches = html.match(/<h1\b[^>]*>[\s\S]*?<\/h1>/gi) || [];
     if (h1Matches.length === 0) {
