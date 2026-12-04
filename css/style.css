@@ -772,8 +772,7 @@ code {
 /* Tables with Charcoal Header */
 .table-wrap {
   width: 100%;
-  overflow-x: auto;
-  -webkit-overflow-scrolling: touch;
+  overflow-x: visible;
   background: #ffffff;
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-md);
@@ -783,23 +782,33 @@ code {
 table {
   width: 100%;
   border-collapse: collapse;
-  min-width: 720px;
-  font-size: 0.89rem;
+  font-size: 0.87rem;
 }
 
 th,
 td {
-  padding: 0.82rem 0.95rem;
+  padding: 0.72rem 0.68rem;
   text-align: left;
   border-bottom: 1px solid var(--border);
   vertical-align: middle;
+  overflow-wrap: break-word;
+  word-break: break-word;
 }
 
 th {
   background: var(--bg-charcoal);
   font-weight: 800;
   color: #ffffff;
-  white-space: nowrap;
+  font-size: 0.82rem;
+}
+
+.article-body table {
+  font-size: 0.81rem;
+}
+
+.article-body th,
+.article-body td {
+  padding: 0.58rem 0.48rem;
 }
 
 tr:last-child td {
@@ -1040,7 +1049,7 @@ tbody tr:hover {
 /* 3-Column Desktop Reading Layout (TOC Left + Article Center + Quick Tools Right) */
 .article-layout {
   display: grid;
-  grid-template-columns: 210px minmax(0, 740px) 1fr;
+  grid-template-columns: 200px minmax(0, 820px) minmax(220px, 1fr);
   gap: 1.5rem;
   align-items: start;
   padding: 2rem 0 3rem;
