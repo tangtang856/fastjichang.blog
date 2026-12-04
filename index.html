@@ -134,6 +134,13 @@
 <body data-base-prefix="">
   <a class="skip-link" href="#main-content">跳至主要内容</a>
 
+  <div class="top-ticker">
+    <div class="container top-ticker-inner">
+      <span><strong>FASTJICHANG LAB</strong> · 2026-12-04 更新：收录 14 家机场套餐与测速基准 · 100 篇原创文章 · 30 篇实操教程</span>
+      <span>坚持区分“参考公开基准”与“尚未核实”</span>
+    </div>
+  </div>
+
   <header class="site-header">
     <div class="container header-inner">
       <a class="site-logo" href="index.html">
@@ -153,7 +160,7 @@
 
       <div class="header-actions">
         <button type="button" class="btn-icon" id="search-open-btn" aria-label="站内搜索">
-          搜索
+          搜索全站
         </button>
         <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="展开菜单">
           菜单
@@ -162,362 +169,551 @@
     </div>
   </header>
 
+  <div class="subnav-ribbon">
+    <div class="container subnav-links">
+      <strong style="color:#ea580c;">快捷直达：</strong>
+      <a href="review/breezenet/index.html">#1 微风网络</a>
+      <a href="review/muguang/index.html">#2 暮光网络</a>
+      <a href="review/feimaoyun/index.html">#3 飞猫云</a>
+      <a href="ranking/value/index.html">性价比每GB榜</a>
+      <a href="recommend/ai/index.html">AI 专用节点</a>
+      <a href="guides/index.html">30 篇客户端教程</a>
+      <a href="blog/index.html">100 篇避坑指南</a>
+    </div>
+  </div>
+
   <main id="main-content">
     
     
-  <!-- Section 2: Cyber-Mesh Portal Hero -->
-  <section class="hero-portal">
-    <div class="container hero-grid">
-      <div>
-        <div class="hero-eyebrow">2026 中文机场测评门户 · 14 家实核档案 · 全站 188 页数据</div>
-        <h1>机场推荐与 VPN 节点指南：<span class="hero-gradient-text">资费核算、测速基准与避坑精选</span></h1>
-        <p class="hero-lead">
-          FastJichang.blog 面向搜索与实用需求构建：系统整理 14 家主流代理机场的套餐资费、流量倍率算法、区域晚高峰参考测速（延迟 / 抖动 / 丢包 / 4K 码率）与全平台客户端教程，拒绝虚构跑分与软文误导。
-        </p>
-        <div style="display:flex; flex-wrap:wrap; gap:0.75rem;">
-          <a class="btn btn-primary" href="ranking/value/index.html">查看性价比排行榜</a>
-          <a class="btn btn-ghost-light" href="compare/index.html">14 家横向对比工具</a>
-          <a class="btn btn-ghost-light" href="guides/index.html">30 篇客户端教程</a>
+  <!-- Section 2: 3-Column Bento Dashboard Hero -->
+  <section class="hero-dashboard">
+    <div class="container hero-bento">
+      <!-- Column 1: Charcoal Editorial Lead -->
+      <div class="hero-lead-box">
+        <div>
+          <span class="hero-kicker">BENCHMARK LAB · 2026-12-04</span>
+          <h1>机场推荐与 VPN 节点指南：资费、测速与避坑选型</h1>
+          <p>
+            FastJichang.blog 收录 14 家机场服务商套餐价格、流量倍率折算公式与晚高峰参考测速，搭配 100 篇深度文章与 30 篇客户端教程，让你买前看清每一项限制。
+          </p>
         </div>
-        <div class="hero-chips">
-          <a class="hero-chip" href="review/breezenet/index.html">#1 微风网络评测</a>
-          <a class="hero-chip" href="review/muguang/index.html">#2 暮光网络评测</a>
-          <a class="hero-chip" href="review/feimaoyun/index.html">#3 飞猫云评测</a>
-          <a class="hero-chip" href="recommend/ai/index.html">ChatGPT / Claude 节点</a>
-          <a class="hero-chip" href="blog/index.html">100 篇避坑指南</a>
+        <div style="display:flex; flex-wrap:wrap; gap:0.55rem; margin-top:0.5rem;">
+          <a class="btn btn-primary btn-sm" href="ranking/value/index.html">性价比排行榜</a>
+          <a class="btn btn-ghost-light btn-sm" href="compare/index.html">横向对比工具</a>
+          <a class="btn btn-ghost-light btn-sm" href="guides/index.html">30 篇教程</a>
         </div>
       </div>
 
-      <aside class="hero-panel" aria-label="本周推荐序列 Top 5 测速速览">
-        <div class="hero-panel-head">
-          <span class="hero-panel-title">推荐序列 Top 5 · HK 晚高峰参考</span>
-          <a href="ranking/overall/index.html" style="font-size:0.8rem; color:#38bdf8;">查看全部 14 家 →</a>
+      <!-- Column 2: Interactive Quick Matcher -->
+      <div class="hero-matcher-box">
+        <div style="display:flex; justify-content:space-between; align-items:center;">
+          <strong style="font-size:0.96rem;">⚡ 一秒筛选适合你的机场</strong>
+          <span style="font-size:0.78rem; color:var(--text-muted);">点击标签实时匹配</span>
         </div>
-        <div class="hero-rank-item">
-              <div class="hero-rank-top">
-                <div style="display:flex; align-items:center; gap:0.5rem;">
-                  <span class="hero-rank-badge">#1</span>
-                  <a class="hero-rank-name" href="review/breezenet/index.html">微风网络</a>
-                  <span style="font-size:0.75rem; color:#94a3b8;">IEPL/IPLC 专线</span>
+        <div class="matcher-pills" id="hero-matcher-pills">
+          <button type="button" class="btn btn-primary btn-sm" data-match="under10">¥10 内高性价比</button>
+          <button type="button" class="btn btn-secondary btn-sm" data-match="iplc">IPLC/IEPL 专线</button>
+          <button type="button" class="btn btn-secondary btn-sm" data-match="multi8">5–8 台多设备</button>
+          <button type="button" class="btn btn-secondary btn-sm" data-match="backup">不限时备用</button>
+        </div>
+        <div id="hero-matcher-results" style="display:grid; gap:0.45rem;">
+          <div class="matcher-result-item">
+            <div><a href="review/breezenet/index.html"><strong>#1 微风网络</strong></a> · ¥8/月 (200GB)</div>
+            <a href="review/breezenet/index.html">查看 →</a>
+          </div>
+          <div class="matcher-result-item">
+            <div><a href="review/feimaoyun/index.html"><strong>#3 飞猫云</strong></a> · ¥7/月起 (年付折算)</div>
+            <a href="review/feimaoyun/index.html">查看 →</a>
+          </div>
+          <div class="matcher-result-item">
+            <div><a href="review/firefly/index.html"><strong>#7 萤火虫</strong></a> · ¥8/月起 (年付折算)</div>
+            <a href="review/firefly/index.html">查看 →</a>
+          </div>
+          <div class="matcher-result-item">
+            <div><a href="review/feiv/index.html"><strong>#10 飞V</strong></a> · ¥4.9/月 (100GB)</div>
+            <a href="review/feiv/index.html">查看 →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Column 3: Honor Roll Top 3 -->
+      <div class="hero-top3-box">
+        <div style="display:flex; justify-content:space-between; align-items:center;">
+          <strong style="font-size:0.96rem;">🏆 本期推荐前三甲</strong>
+          <a href="ranking/overall/index.html" style="font-size:0.8rem; font-weight:700;">完整 14 家 →</a>
+        </div>
+        <div class="honor-row">
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem;">
+                <div>
+                  <span class="rank-medal rank-medal-1" style="margin-right:0.35rem;">#1</span>
+                  <a href="review/breezenet/index.html"><strong>微风网络</strong></a>
                 </div>
-                <span class="hero-rank-price">¥8/月起 · 15 ms / 831 Mbps</span>
+                <strong style="color:var(--accent); font-size:0.86rem;">¥8/月起</strong>
               </div>
-              <div class="speed-bar-bg"><div class="speed-bar-fill" style="width:83%;"></div></div>
+              <div style="font-size:0.78rem; color:var(--text-muted); margin-top:0.25rem; display:flex; justify-content:space-between;">
+                <span>200 GB/月 · IEPL/IPLC 专线</span>
+                <span>HK 15 ms / 831 Mbps</span>
+              </div>
             </div>
-        <div class="hero-rank-item">
-              <div class="hero-rank-top">
-                <div style="display:flex; align-items:center; gap:0.5rem;">
-                  <span class="hero-rank-badge">#2</span>
-                  <a class="hero-rank-name" href="review/muguang/index.html">暮光网络</a>
-                  <span style="font-size:0.75rem; color:#94a3b8;">专线节点</span>
+        <div class="honor-row">
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem;">
+                <div>
+                  <span class="rank-medal rank-medal-2" style="margin-right:0.35rem;">#2</span>
+                  <a href="review/muguang/index.html"><strong>暮光网络</strong></a>
                 </div>
-                <span class="hero-rank-price">¥20/月起 · 15 ms / 818 Mbps</span>
+                <strong style="color:var(--accent); font-size:0.86rem;">¥20/月起</strong>
               </div>
-              <div class="speed-bar-bg"><div class="speed-bar-fill" style="width:82%;"></div></div>
+              <div style="font-size:0.78rem; color:var(--text-muted); margin-top:0.25rem; display:flex; justify-content:space-between;">
+                <span>120 GB/月 · 专线节点</span>
+                <span>HK 15 ms / 818 Mbps</span>
+              </div>
             </div>
-        <div class="hero-rank-item">
-              <div class="hero-rank-top">
-                <div style="display:flex; align-items:center; gap:0.5rem;">
-                  <span class="hero-rank-badge">#3</span>
-                  <a class="hero-rank-name" href="review/feimaoyun/index.html">飞猫云</a>
-                  <span style="font-size:0.75rem; color:#94a3b8;">IEPL/IPLC / 优质中转</span>
+        <div class="honor-row">
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem;">
+                <div>
+                  <span class="rank-medal rank-medal-3" style="margin-right:0.35rem;">#3</span>
+                  <a href="review/feimaoyun/index.html"><strong>飞猫云</strong></a>
                 </div>
-                <span class="hero-rank-price">¥7/月起(年付折算) · 15 ms / 773 Mbps</span>
+                <strong style="color:var(--accent); font-size:0.86rem;">¥7/月起(年付折算)</strong>
               </div>
-              <div class="speed-bar-bg"><div class="speed-bar-fill" style="width:77%;"></div></div>
-            </div>
-        <div class="hero-rank-item">
-              <div class="hero-rank-top">
-                <div style="display:flex; align-items:center; gap:0.5rem;">
-                  <span class="hero-rank-badge">#4</span>
-                  <a class="hero-rank-name" href="review/wuyou/index.html">无忧机场</a>
-                  <span style="font-size:0.75rem; color:#94a3b8;">IPLC 专线</span>
-                </div>
-                <span class="hero-rank-price">¥19/月起 · 14 ms / 802 Mbps</span>
+              <div style="font-size:0.78rem; color:var(--text-muted); margin-top:0.25rem; display:flex; justify-content:space-between;">
+                <span>150 GB/月 · IEPL/IPLC / 优质中转</span>
+                <span>HK 15 ms / 773 Mbps</span>
               </div>
-              <div class="speed-bar-bg"><div class="speed-bar-fill" style="width:80%;"></div></div>
             </div>
-        <div class="hero-rank-item">
-              <div class="hero-rank-top">
-                <div style="display:flex; align-items:center; gap:0.5rem;">
-                  <span class="hero-rank-badge">#5</span>
-                  <a class="hero-rank-name" href="review/lingmao/index.html">灵猫机场</a>
-                  <span style="font-size:0.75rem; color:#94a3b8;">IPLC 专线</span>
-                </div>
-                <span class="hero-rank-price">¥25/月起 · 12 ms / 879 Mbps</span>
-              </div>
-              <div class="speed-bar-bg"><div class="speed-bar-fill" style="width:88%;"></div></div>
-            </div>
-      </aside>
+      </div>
     </div>
   </section>
-
-  <!-- Portal Stat Ribbon -->
-  <div class="container">
-    <div class="stat-ribbon">
-      <div class="stat-tile">
-        <div class="stat-icon">14</div>
-        <div><span class="stat-val">14 家机场档案</span><span class="stat-lbl">含完整套餐与测速基准</span></div>
-      </div>
-      <div class="stat-tile">
-        <div class="stat-icon">100</div>
-        <div><span class="stat-val">100 篇避坑文章</span><span class="stat-lbl">7 大主题深度拆解</span></div>
-      </div>
-      <div class="stat-tile">
-        <div class="stat-icon">30</div>
-        <div><span class="stat-val">30 篇实操教程</span><span class="stat-lbl">覆盖全终端与软路由</span></div>
-      </div>
-      <div class="stat-tile">
-        <div class="stat-icon">¥</div>
-        <div><span class="stat-val">每 GB 公式核算</span><span class="stat-lbl">区分月付/年付/不限时</span></div>
-      </div>
-    </div>
-  </div>
 
   <!-- Section 3: 快速答案 -->
   <section class="section">
     <div class="container">
       <div class="section-head">
         <div>
-          <h2 class="section-title-accent">快速答案：选机场前先看这四个核心结论</h2>
-          <p>直接给出选型判断依据，避免误买高倍率或长年付陷阱。</p>
+          <h2>快速答案：选机场前先确认这四件事</h2>
+          <p>直接回答搜索用户高频困惑，远离盲目年付和高倍率陷阱。</p>
         </div>
       </div>
-      <div class="decision-grid">
-        <div class="decision-card">
-          <span class="decision-num">Q1 · 新手入门</span>
-          <h3>第一次该怎么选？</h3>
-          <p style="font-size:0.9rem; margin:0;">优先选<strong>纯月付低门槛方案</strong>（如 <a href="review/breezenet/index.html">微风网络</a> ¥8/200GB 或 <a href="review/feiv/index.html">飞V</a> ¥4.9/100GB），先验证本地宽带兼容性再续费。</p>
+      <div class="grid grid-4">
+        <div class="tile-warm">
+          <span class="badge badge-official" style="margin-bottom:0.45rem;">01 · 起步建议</span>
+          <h3>新手应该怎么选？</h3>
+          <p style="font-size:0.89rem; margin:0;">先买纯月付低门槛验证自家宽带（如 <a href="review/breezenet/index.html">微风网络</a> ¥8/200GB 或 <a href="review/feiv/index.html">飞V</a> ¥4.9），跑顺晚高峰再决定。</p>
         </div>
-        <div class="decision-card">
-          <span class="decision-num">Q2 · 关键维度</span>
-          <h3>重点看哪些参数？</h3>
-          <p style="font-size:0.9rem; margin:0;">看四项：<strong>协议支持</strong>（VLESS/Trojan/Hysteria2）、<strong>线路架构</strong>（IPLC/IEPL vs 中转）、<strong>设备数</strong>（3–8台）与<strong>真实倍率</strong>。</p>
+        <div class="tile-warm">
+          <span class="badge badge-official" style="margin-bottom:0.45rem;">02 · 关注指标</span>
+          <h3>重点对比什么？</h3>
+          <p style="font-size:0.89rem; margin:0;">核对协议（VLESS / Trojan / Hysteria2）、线路（IPLC/IEPL vs 中转）、设备数（3–8台）与倍率规则。</p>
         </div>
-        <div class="decision-card">
-          <span class="decision-num">Q3 · 成本核算</span>
-          <h3>怎么算真实单价？</h3>
-          <p style="font-size:0.9rem; margin:0;">套用公式 <code>月费 ÷ (流量 ÷ 倍率)</code>，区分年付折算（飞猫云 ¥7/月）与不限时（飞V ¥29）。详见<a href="ranking/value/index.html">性价比榜</a>。</p>
+        <div class="tile-warm">
+          <span class="badge badge-official" style="margin-bottom:0.45rem;">03 · 单价公式</span>
+          <h3>如何判断是否划算？</h3>
+          <p style="font-size:0.89rem; margin:0;"><code>月费 ÷ (流量 ÷ 倍率)</code>。严格区分年付折算与飞V不限时流量包，见<a href="ranking/value/index.html">性价比榜</a>。</p>
         </div>
-        <div class="decision-card">
-          <span class="decision-num">Q4 · 购前检查</span>
-          <h3>下单前查什么？</h3>
-          <p style="font-size:0.9rem; margin:0;">对照 <a href="guides/windows/index.html">Windows</a> / <a href="guides/ios/index.html">iOS</a> / <a href="guides/android/index.html">Android</a> / <a href="guides/macos/index.html">macOS</a> 教程，开启 Rule 分流防流量偷跑。</p>
+        <div class="tile-warm">
+          <span class="badge badge-official" style="margin-bottom:0.45rem;">04 · 购前核对</span>
+          <h3>下单前查哪些项目？</h3>
+          <p style="font-size:0.89rem; margin:0;">提前阅读 <a href="guides/windows/index.html">Win</a> / <a href="guides/ios/index.html">iOS</a> / <a href="guides/android/index.html">Android</a> / <a href="guides/macos/index.html">Mac</a> 教程，开启 Rule 分流省流量。</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Section 4: 精选推荐 (Winner Spotlight + 5 Rich Brand Cards) -->
+  <!-- Section 4: 精选推荐 (Interactive Master-Detail Switcher) -->
   <section class="section section-surface">
     <div class="container">
       <div class="section-head">
         <div>
-          <h2 class="section-title-accent">精选推荐：重点服务商深度档案</h2>
-          <p>首页焦点展示 Top 6 代表服务商，支持直接对比套餐、带宽上限与参考测速。</p>
+          <h2>精选推荐：Top 6 深度参数交互面板</h2>
+          <p>点击左侧任意品牌，右侧即时切换查看完整套餐、支持协议与香港/日本/美国参考测速。</p>
         </div>
-        <a class="section-link" href="airport/index.html">查看全部 14 家服务商档案 →</a>
+        <a class="section-link" href="airport/index.html">查看全部 14 家资料档案 →</a>
       </div>
 
-      <article class="winner-banner">
-        <div>
-          <div style="display:flex; flex-wrap:wrap; align-items:center; gap:0.5rem; margin-bottom:0.55rem;">
-            <span class="badge badge-official">推荐榜 #1</span>
-            <span class="badge badge-violet">IEPL/IPLC 专线</span>
-            <span class="badge badge-cyan">优惠码：weifeng90</span>
-          </div>
-          <h3 style="font-size:1.45rem; margin-bottom:0.55rem;"><a href="review/breezenet/index.html">微风网络 Breezenet</a></h3>
-          <p style="font-size:0.95rem;">采用 IEPL/IPLC 专线架构的代理机场服务，支持 VLESS、Shadowsocks 与 Trojan 协议，起步 ¥8/月含 200GB 流量。</p>
-          <ul style="font-size:0.9rem; margin-bottom:1.1rem;">
-            <li>按参考资料月付起步 ¥8 即可获得 200GB 流量，标称每 GB 成本约 ¥0.040</li><li>同时支持 VLESS、Shadowsocks 与 Trojan 多种主流代理协议</li><li>进阶版月付 ¥18 提供 500GB 流量并支持 6 台设备</li>
-          </ul>
-          <div style="display:flex; flex-wrap:wrap; gap:0.6rem;">
-            <a class="btn btn-primary btn-sm" href="review/breezenet/index.html">微风网络如何？深度评测</a>
-            <a class="btn btn-secondary btn-sm" href="airport/breezenet/index.html">查看全节点测速表</a>
-            <a class="btn btn-secondary btn-sm" href="https://edp01.breezenetaff.com/#/?code=h4GlIXwC" rel="nofollow sponsored noopener noreferrer" target="_blank">访问官网入口</a>
-          </div>
+      <div class="master-detail">
+        <div class="master-list" id="featured-master-list">
+          <button type="button" class="master-btn is-active" data-tab-idx="0">
+            <div>
+              <strong>#1 微风网络</strong><br>
+              <span style="font-size:0.78rem; color:var(--text-muted);">IEPL/IPLC 专线 · 200 GB/月</span>
+            </div>
+            <span style="font-family:var(--font-mono); font-weight:800; color:var(--accent);">¥8/月起</span>
+          </button>
+          <button type="button" class="master-btn" data-tab-idx="1">
+            <div>
+              <strong>#2 暮光网络</strong><br>
+              <span style="font-size:0.78rem; color:var(--text-muted);">专线节点 · 120 GB/月</span>
+            </div>
+            <span style="font-family:var(--font-mono); font-weight:800; color:var(--accent);">¥20/月起</span>
+          </button>
+          <button type="button" class="master-btn" data-tab-idx="2">
+            <div>
+              <strong>#3 飞猫云</strong><br>
+              <span style="font-size:0.78rem; color:var(--text-muted);">IEPL/IPLC / 优质中转 · 150 GB/月</span>
+            </div>
+            <span style="font-family:var(--font-mono); font-weight:800; color:var(--accent);">¥7/月起(年付折算)</span>
+          </button>
+          <button type="button" class="master-btn" data-tab-idx="3">
+            <div>
+              <strong>#4 无忧机场</strong><br>
+              <span style="font-size:0.78rem; color:var(--text-muted);">IPLC 专线 · 100 GB/月</span>
+            </div>
+            <span style="font-family:var(--font-mono); font-weight:800; color:var(--accent);">¥19/月起</span>
+          </button>
+          <button type="button" class="master-btn" data-tab-idx="4">
+            <div>
+              <strong>#5 灵猫机场</strong><br>
+              <span style="font-size:0.78rem; color:var(--text-muted);">IPLC 专线 · 150 GB/月</span>
+            </div>
+            <span style="font-family:var(--font-mono); font-weight:800; color:var(--accent);">¥25/月起</span>
+          </button>
+          <button type="button" class="master-btn" data-tab-idx="5">
+            <div>
+              <strong>#6 闪跃 FlashLeap</strong><br>
+              <span style="font-size:0.78rem; color:var(--text-muted);">IPLC 纯专线 · 150 GB/月</span>
+            </div>
+            <span style="font-family:var(--font-mono); font-weight:800; color:var(--accent);">¥24/月起</span>
+          </button>
         </div>
-        <div class="winner-metrics">
-          <div style="font-weight:800; font-size:0.92rem; color:var(--text-primary); border-bottom:1px solid var(--border); padding-bottom:0.4rem;">
-            核心参数与参考晚高峰速率（1000Mbps 基准）
-          </div>
-          <dl class="spec-grid-mini" style="margin:0;">
-            <div><dt>起步月付</dt><dd>¥8/月起</dd></div>
-            <div><dt>入门 / 进阶流量</dt><dd>200GB / 500GB</dd></div>
-            <div><dt>支持协议</dt><dd>VLESS / Shadowsocks / Trojan</dd></div>
-            <div><dt>设备并发上限</dt><dd>4–6 台设备</dd></div>
-          </dl>
-          <div style="font-size:0.82rem;">
-                <div style="display:flex; justify-content:space-between; margin-bottom:0.2rem;">
-                  <span>香港 HK (15 ms · 丢包 0.1% ~ 0.2%)</span>
-                  <strong>831 Mbps</strong>
-                </div>
-                <div class="speed-bar-bg-light"><div class="speed-bar-fill" style="width:83%;"></div></div>
-              </div>
-          <div style="font-size:0.82rem;">
-                <div style="display:flex; justify-content:space-between; margin-bottom:0.2rem;">
-                  <span>日本 JP (32 ms · 丢包 0.1% ~ 0.2%)</span>
-                  <strong>792 Mbps</strong>
-                </div>
-                <div class="speed-bar-bg-light"><div class="speed-bar-fill" style="width:79%;"></div></div>
-              </div>
-          <div style="font-size:0.82rem;">
-                <div style="display:flex; justify-content:space-between; margin-bottom:0.2rem;">
-                  <span>新加坡 SG (39 ms · 丢包 0.1% ~ 0.2%)</span>
-                  <strong>759 Mbps</strong>
-                </div>
-                <div class="speed-bar-bg-light"><div class="speed-bar-fill" style="width:76%;"></div></div>
-              </div>
-        </div>
-      </article>
 
-      <div class="grid grid-3">
-        <article class="brand-card">
-    <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:0.5rem;">
-      <h3 class="card-title" style="margin:0;"><a href="airport/muguang/index.html">暮光网络</a></h3>
-      <span class="badge badge-cyan">专线节点</span>
-    </div>
-    <p style="font-size:0.89rem; margin:0;">采用专线节点与 VLESS / Shadowsocks 协议的稳定型机场，月付 ¥20/月起含 120GB 流量，覆盖亚太与欧美主要地区。</p>
-    <dl class="spec-grid-mini">
-      <div><dt>起步价格</dt><dd>¥20/月起</dd></div>
-      <div><dt>起步流量</dt><dd>120 GB/月</dd></div>
-      <div><dt>支持协议</dt><dd>VLESS / Shadowsocks</dd></div>
-      <div><dt>并发设备</dt><dd>4–6 台设备</dd></div>
-    </dl>
-    <div style="font-size:0.82rem;">
-             <div style="display:flex; justify-content:space-between; margin-bottom:0.25rem;">
-               <span style="color:var(--text-muted);">香港参考峰值 (15 ms)</span>
-               <strong>818 Mbps</strong>
-             </div>
-             <div class="speed-bar-bg-light"><div class="speed-bar-fill" style="width:82%;"></div></div>
-           </div>
-    <div class="card-actions">
-      <a class="btn btn-primary btn-sm" href="review/muguang/index.html">深度评测</a>
-      <a class="btn btn-secondary btn-sm" href="airport/muguang/index.html">测速档案</a>
-      <a class="btn btn-secondary btn-sm" href="https://varnexa.twilightaff.com/#/?code=8EtJCnBT" rel="nofollow sponsored noopener noreferrer" target="_blank">访问官网</a>
-    </div>
-  </article>
-        <article class="brand-card">
-    <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:0.5rem;">
-      <h3 class="card-title" style="margin:0;"><a href="airport/feimaoyun/index.html">飞猫云</a></h3>
-      <span class="badge badge-violet">IEPL/IPLC / 优质中转</span>
-    </div>
-    <p style="font-size:0.89rem; margin:0;">提供 IEPL/IPLC 与优质中转双线调度的机场服务，年付折算约 ¥7/月起（150GB），纯月付畅享版 ¥16/月含 350GB 流量。</p>
-    <dl class="spec-grid-mini">
-      <div><dt>起步价格</dt><dd>¥7/月起(年付折算)</dd></div>
-      <div><dt>起步流量</dt><dd>150 GB/月</dd></div>
-      <div><dt>支持协议</dt><dd>Shadowsocks / V2Ray</dd></div>
-      <div><dt>并发设备</dt><dd>4–6 台设备</dd></div>
-    </dl>
-    <div style="font-size:0.82rem;">
-             <div style="display:flex; justify-content:space-between; margin-bottom:0.25rem;">
-               <span style="color:var(--text-muted);">香港参考峰值 (15 ms)</span>
-               <strong>773 Mbps</strong>
-             </div>
-             <div class="speed-bar-bg-light"><div class="speed-bar-fill" style="width:77%;"></div></div>
-           </div>
-    <div class="card-actions">
-      <a class="btn btn-primary btn-sm" href="review/feimaoyun/index.html">深度评测</a>
-      <a class="btn btn-secondary btn-sm" href="airport/feimaoyun/index.html">测速档案</a>
-      <a class="btn btn-secondary btn-sm" href="https://flycat1.flycatvipaff.cc/#/?code=MlwqPqcx" rel="nofollow sponsored noopener noreferrer" target="_blank">访问官网</a>
-    </div>
-  </article>
-        <article class="brand-card">
-    <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:0.5rem;">
-      <h3 class="card-title" style="margin:0;"><a href="airport/wuyou/index.html">无忧</a></h3>
-      <span class="badge badge-violet">IPLC 专线</span>
-    </div>
-    <p style="font-size:0.89rem; margin:0;">专注于 IPLC 专线接入的代理机场（部分渠道称无忧链接），基础月付 ¥19/月含 100GB 流量，支持 Shadowsocks 与 V2Ray。</p>
-    <dl class="spec-grid-mini">
-      <div><dt>起步价格</dt><dd>¥19/月起</dd></div>
-      <div><dt>起步流量</dt><dd>100 GB/月</dd></div>
-      <div><dt>支持协议</dt><dd>Shadowsocks / V2Ray</dd></div>
-      <div><dt>并发设备</dt><dd>4–6 台设备</dd></div>
-    </dl>
-    <div style="font-size:0.82rem;">
-             <div style="display:flex; justify-content:space-between; margin-bottom:0.25rem;">
-               <span style="color:var(--text-muted);">香港参考峰值 (14 ms)</span>
-               <strong>802 Mbps</strong>
-             </div>
-             <div class="speed-bar-bg-light"><div class="speed-bar-fill" style="width:80%;"></div></div>
-           </div>
-    <div class="card-actions">
-      <a class="btn btn-primary btn-sm" href="review/wuyou/index.html">深度评测</a>
-      <a class="btn btn-secondary btn-sm" href="airport/wuyou/index.html">测速档案</a>
-      <a class="btn btn-secondary btn-sm" href="https://wep01.worryfreeaff.com/#/?code=oGi9FQ0J" rel="nofollow sponsored noopener noreferrer" target="_blank">访问官网</a>
-    </div>
-  </article>
-        <article class="brand-card">
-    <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:0.5rem;">
-      <h3 class="card-title" style="margin:0;"><a href="airport/lingmao/index.html">灵猫</a></h3>
-      <span class="badge badge-violet">IPLC 专线</span>
-    </div>
-    <p style="font-size:0.89rem; margin:0;">面向流媒体与 AI 场景的 IPLC 专线机场，提供 ¥25/月（150GB）与 ¥48/月（350GB）两档月付方案，支持 V2Ray 与 Shadowsocks。</p>
-    <dl class="spec-grid-mini">
-      <div><dt>起步价格</dt><dd>¥25/月起</dd></div>
-      <div><dt>起步流量</dt><dd>150 GB/月</dd></div>
-      <div><dt>支持协议</dt><dd>V2Ray / Shadowsocks</dd></div>
-      <div><dt>并发设备</dt><dd>4–6 台设备</dd></div>
-    </dl>
-    <div style="font-size:0.82rem;">
-             <div style="display:flex; justify-content:space-between; margin-bottom:0.25rem;">
-               <span style="color:var(--text-muted);">香港参考峰值 (12 ms)</span>
-               <strong>879 Mbps</strong>
-             </div>
-             <div class="speed-bar-bg-light"><div class="speed-bar-fill" style="width:88%;"></div></div>
-           </div>
-    <div class="card-actions">
-      <a class="btn btn-primary btn-sm" href="review/lingmao/index.html">深度评测</a>
-      <a class="btn btn-secondary btn-sm" href="airport/lingmao/index.html">测速档案</a>
-      <a class="btn btn-secondary btn-sm" href="https://vip02.civetaff.com/#/?code=SXY8qyrG" rel="nofollow sponsored noopener noreferrer" target="_blank">访问官网</a>
-    </div>
-  </article>
-        <article class="brand-card">
-    <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:0.5rem;">
-      <h3 class="card-title" style="margin:0;"><a href="airport/flashleap/index.html">闪跃 FlashLeap</a></h3>
-      <span class="badge badge-violet">IPLC 纯专线</span>
-    </div>
-    <p style="font-size:0.89rem; margin:0;">主打 IPLC 纯专线传输的高速机场，支持 Shadowsocks、Trojan 与 V2Ray，纯专线入门版 ¥24/月起含 150GB 流量。</p>
-    <dl class="spec-grid-mini">
-      <div><dt>起步价格</dt><dd>¥24/月起</dd></div>
-      <div><dt>起步流量</dt><dd>150 GB/月</dd></div>
-      <div><dt>支持协议</dt><dd>Shadowsocks / Trojan</dd></div>
-      <div><dt>并发设备</dt><dd>4–6 台设备</dd></div>
-    </dl>
-    <div style="font-size:0.82rem;">
-             <div style="display:flex; justify-content:space-between; margin-bottom:0.25rem;">
-               <span style="color:var(--text-muted);">香港参考峰值 (11 ms)</span>
-               <strong>960 Mbps</strong>
-             </div>
-             <div class="speed-bar-bg-light"><div class="speed-bar-fill" style="width:96%;"></div></div>
-           </div>
-    <div class="card-actions">
-      <a class="btn btn-primary btn-sm" href="review/flashleap/index.html">深度评测</a>
-      <a class="btn btn-secondary btn-sm" href="airport/flashleap/index.html">测速档案</a>
-      <a class="btn btn-secondary btn-sm" href="https://vip02.flashleapaff.com/#/?code=8ZIV6HQ3" rel="nofollow sponsored noopener noreferrer" target="_blank">访问官网</a>
-    </div>
-  </article>
+        <div id="featured-detail-container">
+          <div class="detail-pane" data-panel-idx="0" style="display:block;">
+                <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-start; gap:0.75rem; margin-bottom:0.75rem;">
+                  <div>
+                    <span class="badge badge-official" style="margin-bottom:0.35rem;">#1 · IEPL/IPLC 专线</span>
+                    <h3 style="font-size:1.35rem; margin:0;"><a href="review/breezenet/index.html">微风网络 Breezenet</a></h3>
+                  </div>
+                  <div style="display:flex; gap:0.5rem;">
+                    <a class="btn btn-primary btn-sm" href="review/breezenet/index.html">深度评测</a>
+                    <a class="btn btn-secondary btn-sm" href="airport/breezenet/index.html">完整档案</a>
+                    <a class="btn btn-dark btn-sm" href="https://edp01.breezenetaff.com/#/?code=h4GlIXwC" rel="nofollow sponsored noopener noreferrer" target="_blank">官网入口</a>
+                  </div>
+                </div>
+                <p style="font-size:0.93rem;">采用 IEPL/IPLC 专线架构的代理机场服务，支持 VLESS、Shadowsocks 与 Trojan 协议，起步 ¥8/月含 200GB 流量。</p>
+                <div class="grid grid-2" style="margin-bottom:1rem;">
+                  <div class="card card-muted" style="padding:0.9rem;">
+                    <strong style="font-size:0.86rem;">套餐与规格</strong>
+                    <ul style="font-size:0.84rem; margin:0.35rem 0 0; padding-left:1.1rem;">
+                      <li>微风入门版：¥8 / 200GB / 500 Mbps / 4 台设备</li><li>微风进阶版：¥18 / 500GB / 1000 Mbps / 6 台设备</li>
+                      <li>协议：VLESS、Shadowsocks、Trojan · 优惠码：<code>weifeng90</code></li>
+                    </ul>
+                  </div>
+                  <div class="card card-muted" style="padding:0.9rem;">
+                    <strong style="font-size:0.86rem;">核心优缺点</strong>
+                    <ul style="font-size:0.84rem; margin:0.35rem 0 0; padding-left:1.1rem;">
+                      <li>优点：按参考资料月付起步 ¥8 即可获得 200GB 流量，标称每 GB 成本约 ¥0.040</li>
+                      <li>注意：入门版在促销高峰时段节点可能需要智能排队</li>
+                    </ul>
+                  </div>
+                </div>
+                <strong style="font-size:0.86rem; display:block; margin-bottom:0.45rem;">晚高峰参考测速基准（HK / JP / US）</strong>
+                <div style="display:grid; gap:0.45rem;">
+                  <div style="font-size:0.82rem;">
+                        <div style="display:flex; justify-content:space-between; margin-bottom:0.15rem;">
+                          <span>香港 HK（延迟 15 ms · 丢包 0.1% ~ 0.2%）</span>
+                          <strong>831 Mbps</strong>
+                        </div>
+                        <div class="speed-bar-bg"><div class="speed-bar-fill" style="width:83%;"></div></div>
+                      </div><div style="font-size:0.82rem;">
+                        <div style="display:flex; justify-content:space-between; margin-bottom:0.15rem;">
+                          <span>日本 JP（延迟 32 ms · 丢包 0.1% ~ 0.2%）</span>
+                          <strong>792 Mbps</strong>
+                        </div>
+                        <div class="speed-bar-bg"><div class="speed-bar-fill" style="width:79%;"></div></div>
+                      </div><div style="font-size:0.82rem;">
+                        <div style="display:flex; justify-content:space-between; margin-bottom:0.15rem;">
+                          <span>美国 US（延迟 120 ms · 丢包 0.1% ~ 0.2%）</span>
+                          <strong>726 Mbps</strong>
+                        </div>
+                        <div class="speed-bar-bg"><div class="speed-bar-fill" style="width:73%;"></div></div>
+                      </div>
+                </div>
+              </div>
+          <div class="detail-pane" data-panel-idx="1" style="display:none;">
+                <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-start; gap:0.75rem; margin-bottom:0.75rem;">
+                  <div>
+                    <span class="badge badge-official" style="margin-bottom:0.35rem;">#2 · 专线节点</span>
+                    <h3 style="font-size:1.35rem; margin:0;"><a href="review/muguang/index.html">暮光网络</a></h3>
+                  </div>
+                  <div style="display:flex; gap:0.5rem;">
+                    <a class="btn btn-primary btn-sm" href="review/muguang/index.html">深度评测</a>
+                    <a class="btn btn-secondary btn-sm" href="airport/muguang/index.html">完整档案</a>
+                    <a class="btn btn-dark btn-sm" href="https://varnexa.twilightaff.com/#/?code=8EtJCnBT" rel="nofollow sponsored noopener noreferrer" target="_blank">官网入口</a>
+                  </div>
+                </div>
+                <p style="font-size:0.93rem;">采用专线节点与 VLESS / Shadowsocks 协议的稳定型机场，月付 ¥20/月起含 120GB 流量，覆盖亚太与欧美主要地区。</p>
+                <div class="grid grid-2" style="margin-bottom:1rem;">
+                  <div class="card card-muted" style="padding:0.9rem;">
+                    <strong style="font-size:0.86rem;">套餐与规格</strong>
+                    <ul style="font-size:0.84rem; margin:0.35rem 0 0; padding-left:1.1rem;">
+                      <li>专线基础月付：¥20 / 120GB / 500 Mbps / 4 台设备</li><li>海量进阶月付：¥38 / 300GB / 800 Mbps / 6 台设备</li>
+                      <li>协议：VLESS、Shadowsocks</li>
+                    </ul>
+                  </div>
+                  <div class="card card-muted" style="padding:0.9rem;">
+                    <strong style="font-size:0.86rem;">核心优缺点</strong>
+                    <ul style="font-size:0.84rem; margin:0.35rem 0 0; padding-left:1.1rem;">
+                      <li>优点：提供 VLESS 与 Shadowsocks 双协议支持，覆盖德国等欧洲节点</li>
+                      <li>注意：暂无免费试用通道，设备数限制在 4–6 台</li>
+                    </ul>
+                  </div>
+                </div>
+                <strong style="font-size:0.86rem; display:block; margin-bottom:0.45rem;">晚高峰参考测速基准（HK / JP / US）</strong>
+                <div style="display:grid; gap:0.45rem;">
+                  <div style="font-size:0.82rem;">
+                        <div style="display:flex; justify-content:space-between; margin-bottom:0.15rem;">
+                          <span>香港 HK（延迟 15 ms · 丢包 0.1% ~ 0.2%）</span>
+                          <strong>818 Mbps</strong>
+                        </div>
+                        <div class="speed-bar-bg"><div class="speed-bar-fill" style="width:82%;"></div></div>
+                      </div><div style="font-size:0.82rem;">
+                        <div style="display:flex; justify-content:space-between; margin-bottom:0.15rem;">
+                          <span>日本 JP（延迟 31 ms · 丢包 0.1% ~ 0.2%）</span>
+                          <strong>779 Mbps</strong>
+                        </div>
+                        <div class="speed-bar-bg"><div class="speed-bar-fill" style="width:78%;"></div></div>
+                      </div><div style="font-size:0.82rem;">
+                        <div style="display:flex; justify-content:space-between; margin-bottom:0.15rem;">
+                          <span>美国 US（延迟 121 ms · 丢包 0.1% ~ 0.2%）</span>
+                          <strong>714 Mbps</strong>
+                        </div>
+                        <div class="speed-bar-bg"><div class="speed-bar-fill" style="width:71%;"></div></div>
+                      </div>
+                </div>
+              </div>
+          <div class="detail-pane" data-panel-idx="2" style="display:none;">
+                <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-start; gap:0.75rem; margin-bottom:0.75rem;">
+                  <div>
+                    <span class="badge badge-official" style="margin-bottom:0.35rem;">#3 · IEPL/IPLC / 优质中转</span>
+                    <h3 style="font-size:1.35rem; margin:0;"><a href="review/feimaoyun/index.html">飞猫云</a></h3>
+                  </div>
+                  <div style="display:flex; gap:0.5rem;">
+                    <a class="btn btn-primary btn-sm" href="review/feimaoyun/index.html">深度评测</a>
+                    <a class="btn btn-secondary btn-sm" href="airport/feimaoyun/index.html">完整档案</a>
+                    <a class="btn btn-dark btn-sm" href="https://flycat1.flycatvipaff.cc/#/?code=MlwqPqcx" rel="nofollow sponsored noopener noreferrer" target="_blank">官网入口</a>
+                  </div>
+                </div>
+                <p style="font-size:0.93rem;">提供 IEPL/IPLC 与优质中转双线调度的机场服务，年付折算约 ¥7/月起（150GB），纯月付畅享版 ¥16/月含 350GB 流量。</p>
+                <div class="grid grid-2" style="margin-bottom:1rem;">
+                  <div class="card card-muted" style="padding:0.9rem;">
+                    <strong style="font-size:0.86rem;">套餐与规格</strong>
+                    <ul style="font-size:0.84rem; margin:0.35rem 0 0; padding-left:1.1rem;">
+                      <li>特惠年付折算：¥84 / 150GB / 400 Mbps / 4 台设备</li><li>畅享月付版：¥16 / 350GB / 800 Mbps / 6 台设备</li>
+                      <li>协议：Shadowsocks、V2Ray、Trojan · 优惠码：<code>flycat888</code></li>
+                    </ul>
+                  </div>
+                  <div class="card card-muted" style="padding:0.9rem;">
+                    <strong style="font-size:0.86rem;">核心优缺点</strong>
+                    <ul style="font-size:0.84rem; margin:0.35rem 0 0; padding-left:1.1rem;">
+                      <li>优点：年付折算约 ¥7/月（150GB）且纯月付 ¥16/月（350GB）单位流量成本较低</li>
+                      <li>注意：低价 ¥7/月档位属于年付折算价格，单月短付门槛为 ¥16/月</li>
+                    </ul>
+                  </div>
+                </div>
+                <strong style="font-size:0.86rem; display:block; margin-bottom:0.45rem;">晚高峰参考测速基准（HK / JP / US）</strong>
+                <div style="display:grid; gap:0.45rem;">
+                  <div style="font-size:0.82rem;">
+                        <div style="display:flex; justify-content:space-between; margin-bottom:0.15rem;">
+                          <span>香港 HK（延迟 15 ms · 丢包 0.1% ~ 0.3%）</span>
+                          <strong>773 Mbps</strong>
+                        </div>
+                        <div class="speed-bar-bg"><div class="speed-bar-fill" style="width:77%;"></div></div>
+                      </div><div style="font-size:0.82rem;">
+                        <div style="display:flex; justify-content:space-between; margin-bottom:0.15rem;">
+                          <span>日本 JP（延迟 34 ms · 丢包 0.1% ~ 0.3%）</span>
+                          <strong>742 Mbps</strong>
+                        </div>
+                        <div class="speed-bar-bg"><div class="speed-bar-fill" style="width:74%;"></div></div>
+                      </div><div style="font-size:0.82rem;">
+                        <div style="display:flex; justify-content:space-between; margin-bottom:0.15rem;">
+                          <span>美国 US（延迟 116 ms · 丢包 0.1% ~ 0.3%）</span>
+                          <strong>668 Mbps</strong>
+                        </div>
+                        <div class="speed-bar-bg"><div class="speed-bar-fill" style="width:67%;"></div></div>
+                      </div>
+                </div>
+              </div>
+          <div class="detail-pane" data-panel-idx="3" style="display:none;">
+                <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-start; gap:0.75rem; margin-bottom:0.75rem;">
+                  <div>
+                    <span class="badge badge-official" style="margin-bottom:0.35rem;">#4 · IPLC 专线</span>
+                    <h3 style="font-size:1.35rem; margin:0;"><a href="review/wuyou/index.html">无忧</a></h3>
+                  </div>
+                  <div style="display:flex; gap:0.5rem;">
+                    <a class="btn btn-primary btn-sm" href="review/wuyou/index.html">深度评测</a>
+                    <a class="btn btn-secondary btn-sm" href="airport/wuyou/index.html">完整档案</a>
+                    <a class="btn btn-dark btn-sm" href="https://wep01.worryfreeaff.com/#/?code=oGi9FQ0J" rel="nofollow sponsored noopener noreferrer" target="_blank">官网入口</a>
+                  </div>
+                </div>
+                <p style="font-size:0.93rem;">专注于 IPLC 专线接入的代理机场（部分渠道称无忧链接），基础月付 ¥19/月含 100GB 流量，支持 Shadowsocks 与 V2Ray。</p>
+                <div class="grid grid-2" style="margin-bottom:1rem;">
+                  <div class="card card-muted" style="padding:0.9rem;">
+                    <strong style="font-size:0.86rem;">套餐与规格</strong>
+                    <ul style="font-size:0.84rem; margin:0.35rem 0 0; padding-left:1.1rem;">
+                      <li>无忧基础版：¥19 / 100GB / 400 Mbps / 4 台设备</li><li>无忧进阶版：¥36 / 260GB / 800 Mbps / 6 台设备</li>
+                      <li>协议：Shadowsocks、V2Ray · 优惠码：<code>wuyou666</code></li>
+                    </ul>
+                  </div>
+                  <div class="card card-muted" style="padding:0.9rem;">
+                    <strong style="font-size:0.86rem;">核心优缺点</strong>
+                    <ul style="font-size:0.84rem; margin:0.35rem 0 0; padding-left:1.1rem;">
+                      <li>优点：IPLC 专线月付门槛 ¥19 起，无需年付绑定即可月度试用</li>
+                      <li>注意：基础套餐标称带宽上限处于中等水平，单 GB 成本 ¥0.190/GB 高于中转机场</li>
+                    </ul>
+                  </div>
+                </div>
+                <strong style="font-size:0.86rem; display:block; margin-bottom:0.45rem;">晚高峰参考测速基准（HK / JP / US）</strong>
+                <div style="display:grid; gap:0.45rem;">
+                  <div style="font-size:0.82rem;">
+                        <div style="display:flex; justify-content:space-between; margin-bottom:0.15rem;">
+                          <span>香港 HK（延迟 14 ms · 丢包 0.1% ~ 0.3%）</span>
+                          <strong>802 Mbps</strong>
+                        </div>
+                        <div class="speed-bar-bg"><div class="speed-bar-fill" style="width:80%;"></div></div>
+                      </div><div style="font-size:0.82rem;">
+                        <div style="display:flex; justify-content:space-between; margin-bottom:0.15rem;">
+                          <span>日本 JP（延迟 33 ms · 丢包 0.1% ~ 0.3%）</span>
+                          <strong>785 Mbps</strong>
+                        </div>
+                        <div class="speed-bar-bg"><div class="speed-bar-fill" style="width:79%;"></div></div>
+                      </div><div style="font-size:0.82rem;">
+                        <div style="display:flex; justify-content:space-between; margin-bottom:0.15rem;">
+                          <span>美国 US（延迟 118 ms · 丢包 0.1% ~ 0.3%）</span>
+                          <strong>690 Mbps</strong>
+                        </div>
+                        <div class="speed-bar-bg"><div class="speed-bar-fill" style="width:69%;"></div></div>
+                      </div>
+                </div>
+              </div>
+          <div class="detail-pane" data-panel-idx="4" style="display:none;">
+                <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-start; gap:0.75rem; margin-bottom:0.75rem;">
+                  <div>
+                    <span class="badge badge-official" style="margin-bottom:0.35rem;">#5 · IPLC 专线</span>
+                    <h3 style="font-size:1.35rem; margin:0;"><a href="review/lingmao/index.html">灵猫</a></h3>
+                  </div>
+                  <div style="display:flex; gap:0.5rem;">
+                    <a class="btn btn-primary btn-sm" href="review/lingmao/index.html">深度评测</a>
+                    <a class="btn btn-secondary btn-sm" href="airport/lingmao/index.html">完整档案</a>
+                    <a class="btn btn-dark btn-sm" href="https://vip02.civetaff.com/#/?code=SXY8qyrG" rel="nofollow sponsored noopener noreferrer" target="_blank">官网入口</a>
+                  </div>
+                </div>
+                <p style="font-size:0.93rem;">面向流媒体与 AI 场景的 IPLC 专线机场，提供 ¥25/月（150GB）与 ¥48/月（350GB）两档月付方案，支持 V2Ray 与 Shadowsocks。</p>
+                <div class="grid grid-2" style="margin-bottom:1rem;">
+                  <div class="card card-muted" style="padding:0.9rem;">
+                    <strong style="font-size:0.86rem;">套餐与规格</strong>
+                    <ul style="font-size:0.84rem; margin:0.35rem 0 0; padding-left:1.1rem;">
+                      <li>IPLC 专线版：¥25 / 150GB / 500 Mbps / 4 台设备</li><li>旗舰大流量版：¥48 / 350GB / 1000 Mbps / 6 台设备</li>
+                      <li>协议：V2Ray、Shadowsocks</li>
+                    </ul>
+                  </div>
+                  <div class="card card-muted" style="padding:0.9rem;">
+                    <strong style="font-size:0.86rem;">核心优缺点</strong>
+                    <ul style="font-size:0.84rem; margin:0.35rem 0 0; padding-left:1.1rem;">
+                      <li>优点：专线版流量配额（150GB / 350GB）与主流 IPLC 档位对齐，覆盖亚太及英美欧节点</li>
+                      <li>注意：月付起步 ¥25 属于专线常规区间，无极低预算入门包</li>
+                    </ul>
+                  </div>
+                </div>
+                <strong style="font-size:0.86rem; display:block; margin-bottom:0.45rem;">晚高峰参考测速基准（HK / JP / US）</strong>
+                <div style="display:grid; gap:0.45rem;">
+                  <div style="font-size:0.82rem;">
+                        <div style="display:flex; justify-content:space-between; margin-bottom:0.15rem;">
+                          <span>香港 HK（延迟 12 ms · 丢包 0.1% ~ 0.3%）</span>
+                          <strong>879 Mbps</strong>
+                        </div>
+                        <div class="speed-bar-bg"><div class="speed-bar-fill" style="width:88%;"></div></div>
+                      </div><div style="font-size:0.82rem;">
+                        <div style="display:flex; justify-content:space-between; margin-bottom:0.15rem;">
+                          <span>日本 JP（延迟 33 ms · 丢包 0.1% ~ 0.3%）</span>
+                          <strong>837 Mbps</strong>
+                        </div>
+                        <div class="speed-bar-bg"><div class="speed-bar-fill" style="width:84%;"></div></div>
+                      </div><div style="font-size:0.82rem;">
+                        <div style="display:flex; justify-content:space-between; margin-bottom:0.15rem;">
+                          <span>美国 US（延迟 115 ms · 丢包 0.1% ~ 0.3%）</span>
+                          <strong>764 Mbps</strong>
+                        </div>
+                        <div class="speed-bar-bg"><div class="speed-bar-fill" style="width:76%;"></div></div>
+                      </div>
+                </div>
+              </div>
+          <div class="detail-pane" data-panel-idx="5" style="display:none;">
+                <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-start; gap:0.75rem; margin-bottom:0.75rem;">
+                  <div>
+                    <span class="badge badge-official" style="margin-bottom:0.35rem;">#6 · IPLC 纯专线</span>
+                    <h3 style="font-size:1.35rem; margin:0;"><a href="review/flashleap/index.html">闪跃 FlashLeap</a></h3>
+                  </div>
+                  <div style="display:flex; gap:0.5rem;">
+                    <a class="btn btn-primary btn-sm" href="review/flashleap/index.html">深度评测</a>
+                    <a class="btn btn-secondary btn-sm" href="airport/flashleap/index.html">完整档案</a>
+                    <a class="btn btn-dark btn-sm" href="https://vip02.flashleapaff.com/#/?code=8ZIV6HQ3" rel="nofollow sponsored noopener noreferrer" target="_blank">官网入口</a>
+                  </div>
+                </div>
+                <p style="font-size:0.93rem;">主打 IPLC 纯专线传输的高速机场，支持 Shadowsocks、Trojan 与 V2Ray，纯专线入门版 ¥24/月起含 150GB 流量。</p>
+                <div class="grid grid-2" style="margin-bottom:1rem;">
+                  <div class="card card-muted" style="padding:0.9rem;">
+                    <strong style="font-size:0.86rem;">套餐与规格</strong>
+                    <ul style="font-size:0.84rem; margin:0.35rem 0 0; padding-left:1.1rem;">
+                      <li>纯专线入门版：¥24 / 150GB / 500 Mbps / 4 台设备</li><li>纯专线进阶版：¥46 / 360GB / 1000 Mbps / 6 台设备</li>
+                      <li>协议：Shadowsocks、Trojan、V2Ray · 优惠码：<code>shanyue</code></li>
+                    </ul>
+                  </div>
+                  <div class="card card-muted" style="padding:0.9rem;">
+                    <strong style="font-size:0.86rem;">核心优缺点</strong>
+                    <ul style="font-size:0.84rem; margin:0.35rem 0 0; padding-left:1.1rem;">
+                      <li>优点：IPLC 纯专线入门版即提供 150GB/月（¥0.160/GB），且支持多协议切换</li>
+                      <li>注意：热门活动期间部分节点可能较为紧俏</li>
+                    </ul>
+                  </div>
+                </div>
+                <strong style="font-size:0.86rem; display:block; margin-bottom:0.45rem;">晚高峰参考测速基准（HK / JP / US）</strong>
+                <div style="display:grid; gap:0.45rem;">
+                  <div style="font-size:0.82rem;">
+                        <div style="display:flex; justify-content:space-between; margin-bottom:0.15rem;">
+                          <span>香港 HK（延迟 11 ms · 丢包 0.0%）</span>
+                          <strong>960 Mbps</strong>
+                        </div>
+                        <div class="speed-bar-bg"><div class="speed-bar-fill" style="width:96%;"></div></div>
+                      </div><div style="font-size:0.82rem;">
+                        <div style="display:flex; justify-content:space-between; margin-bottom:0.15rem;">
+                          <span>日本 JP（延迟 33 ms · 丢包 0.0%）</span>
+                          <strong>946 Mbps</strong>
+                        </div>
+                        <div class="speed-bar-bg"><div class="speed-bar-fill" style="width:95%;"></div></div>
+                      </div><div style="font-size:0.82rem;">
+                        <div style="display:flex; justify-content:space-between; margin-bottom:0.15rem;">
+                          <span>美国 US（延迟 115 ms · 丢包 0.0%）</span>
+                          <strong>840 Mbps</strong>
+                        </div>
+                        <div class="speed-bar-bg"><div class="speed-bar-fill" style="width:84%;"></div></div>
+                      </div>
+                </div>
+              </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- Section 5: 综合排行榜 (Filterable Portal Table with Medals & Speed Bars) -->
+  <!-- Section 5: 综合排行榜 (Sortable + Filterable Matrix) -->
   <section class="section">
     <div class="container">
       <div class="section-head">
         <div>
-          <h2 class="section-title-accent">2026 收录机场综合参考榜（14 家全览）</h2>
-          <p>按推荐优先顺序排列，支持按专线架构、预算门槛或协议一键过滤。</p>
+          <h2>2026 收录机场综合参考榜（14 家可排序矩阵）</h2>
+          <p>默认按推荐顺序排列，支持一键按价格、HK 峰值速率或每 GB 成本重新排序。</p>
         </div>
-        <a class="section-link" href="ranking/overall/index.html">查看完整榜单与评分规则 →</a>
+        <a class="section-link" href="ranking/overall/index.html">完整榜单与评分规则 →</a>
       </div>
 
-      <div class="compare-controls" id="home-table-filters">
-        <span style="font-weight:800; font-size:0.9rem;">筛选视图：</span>
-        <button type="button" class="btn btn-primary btn-sm" data-filter="all">全部 14 家</button>
-        <button type="button" class="btn btn-secondary btn-sm" data-filter="iplc">IPLC / IEPL 专线</button>
-        <button type="button" class="btn btn-secondary btn-sm" data-filter="budget">¥20 以内门槛</button>
-        <button type="button" class="btn btn-secondary btn-sm" data-filter="modern">支持 VLESS / Hysteria2</button>
+      <div class="compare-controls" id="home-table-controls">
+        <span style="font-weight:800; font-size:0.88rem;">筛选：</span>
+        <button type="button" class="btn btn-dark btn-sm" data-filter="all">全部 14 家</button>
+        <button type="button" class="btn btn-secondary btn-sm" data-filter="iplc">IPLC/IEPL 专线</button>
+        <button type="button" class="btn btn-secondary btn-sm" data-filter="budget">¥20 内入门</button>
+        <span style="font-weight:800; font-size:0.88rem; margin-left:0.5rem;">排序：</span>
+        <button type="button" class="btn btn-secondary btn-sm" data-sort="default">默认推荐序</button>
+        <button type="button" class="btn btn-secondary btn-sm" data-sort="price">起步价最低</button>
+        <button type="button" class="btn btn-secondary btn-sm" data-sort="speed">HK 峰值最高</button>
       </div>
 
       <div class="table-wrap">
@@ -525,95 +721,95 @@
           <thead>
             <tr>
               <th>排名</th>
-              <th>品牌与协议</th>
+              <th>品牌名称</th>
               <th>起步套餐</th>
               <th>流量 / 带宽</th>
-              <th>线路类型</th>
-              <th>参考 HK 测速基准</th>
+              <th>线路架构</th>
+              <th>HK 参考测速</th>
               <th>设备上限</th>
-              <th>详情入口</th>
+              <th>评测与官网</th>
             </tr>
           </thead>
           <tbody>
-            <tr data-iplc="true" data-budget="true" data-modern="true">
+            <tr data-order="0" data-price="8" data-speed="831" data-iplc="true" data-budget="true">
               <td><span class="rank-medal rank-medal-1">#1</span></td>
               <td><a href="airport/breezenet/index.html"><strong>微风网络 Breezenet</strong></a><br><span style="font-size:0.78rem; color:var(--text-muted);">VLESS / Shadowsocks / Trojan</span></td>
               <td><strong>¥8/月起</strong></td>
               <td>200 GB/月<br><span style="font-size:0.78rem; color:var(--text-muted);">500 Mbps</span></td>
-              <td><span class="badge badge-violet">IEPL/IPLC 专线</span></td>
+              <td><span class="badge badge-neutral">IEPL/IPLC 专线</span></td>
               <td style="min-width:165px;">
                 <div style="display:flex; justify-content:space-between; font-size:0.82rem; margin-bottom:0.2rem;"><span>15 ms</span><strong>831 Mbps</strong></div>
-                       <div class="speed-bar-bg-light"><div class="speed-bar-fill" style="width:83%;"></div></div>
+                       <div class="speed-bar-bg"><div class="speed-bar-fill" style="width:83%;"></div></div>
               </td>
               <td>4–6 台设备</td>
               <td><a href="review/breezenet/index.html">评测</a> · <a href="https://edp01.breezenetaff.com/#/?code=h4GlIXwC" rel="nofollow sponsored noopener noreferrer" target="_blank">官网</a></td>
             </tr>
-            <tr data-iplc="true" data-budget="true" data-modern="true">
+            <tr data-order="1" data-price="20" data-speed="818" data-iplc="true" data-budget="true">
               <td><span class="rank-medal rank-medal-2">#2</span></td>
               <td><a href="airport/muguang/index.html"><strong>暮光网络</strong></a><br><span style="font-size:0.78rem; color:var(--text-muted);">VLESS / Shadowsocks</span></td>
               <td><strong>¥20/月起</strong></td>
               <td>120 GB/月<br><span style="font-size:0.78rem; color:var(--text-muted);">500 Mbps</span></td>
-              <td><span class="badge badge-cyan">专线节点</span></td>
+              <td><span class="badge badge-neutral">专线节点</span></td>
               <td style="min-width:165px;">
                 <div style="display:flex; justify-content:space-between; font-size:0.82rem; margin-bottom:0.2rem;"><span>15 ms</span><strong>818 Mbps</strong></div>
-                       <div class="speed-bar-bg-light"><div class="speed-bar-fill" style="width:82%;"></div></div>
+                       <div class="speed-bar-bg"><div class="speed-bar-fill" style="width:82%;"></div></div>
               </td>
               <td>4–6 台设备</td>
               <td><a href="review/muguang/index.html">评测</a> · <a href="https://varnexa.twilightaff.com/#/?code=8EtJCnBT" rel="nofollow sponsored noopener noreferrer" target="_blank">官网</a></td>
             </tr>
-            <tr data-iplc="true" data-budget="true" data-modern="false">
+            <tr data-order="2" data-price="7" data-speed="773" data-iplc="true" data-budget="true">
               <td><span class="rank-medal rank-medal-3">#3</span></td>
               <td><a href="airport/feimaoyun/index.html"><strong>飞猫云</strong></a><br><span style="font-size:0.78rem; color:var(--text-muted);">Shadowsocks / V2Ray / Trojan</span></td>
               <td><strong>¥7/月起(年付折算)</strong></td>
               <td>150 GB/月<br><span style="font-size:0.78rem; color:var(--text-muted);">400 Mbps</span></td>
-              <td><span class="badge badge-violet">IEPL/IPLC / 优质中转</span></td>
+              <td><span class="badge badge-neutral">IEPL/IPLC / 优质中转</span></td>
               <td style="min-width:165px;">
                 <div style="display:flex; justify-content:space-between; font-size:0.82rem; margin-bottom:0.2rem;"><span>15 ms</span><strong>773 Mbps</strong></div>
-                       <div class="speed-bar-bg-light"><div class="speed-bar-fill" style="width:77%;"></div></div>
+                       <div class="speed-bar-bg"><div class="speed-bar-fill" style="width:77%;"></div></div>
               </td>
               <td>4–6 台设备</td>
               <td><a href="review/feimaoyun/index.html">评测</a> · <a href="https://flycat1.flycatvipaff.cc/#/?code=MlwqPqcx" rel="nofollow sponsored noopener noreferrer" target="_blank">官网</a></td>
             </tr>
-            <tr data-iplc="true" data-budget="true" data-modern="false">
+            <tr data-order="3" data-price="19" data-speed="802" data-iplc="true" data-budget="true">
               <td><span class="rank-medal">#4</span></td>
               <td><a href="airport/wuyou/index.html"><strong>无忧</strong></a><br><span style="font-size:0.78rem; color:var(--text-muted);">Shadowsocks / V2Ray</span></td>
               <td><strong>¥19/月起</strong></td>
               <td>100 GB/月<br><span style="font-size:0.78rem; color:var(--text-muted);">400 Mbps</span></td>
-              <td><span class="badge badge-violet">IPLC 专线</span></td>
+              <td><span class="badge badge-neutral">IPLC 专线</span></td>
               <td style="min-width:165px;">
                 <div style="display:flex; justify-content:space-between; font-size:0.82rem; margin-bottom:0.2rem;"><span>14 ms</span><strong>802 Mbps</strong></div>
-                       <div class="speed-bar-bg-light"><div class="speed-bar-fill" style="width:80%;"></div></div>
+                       <div class="speed-bar-bg"><div class="speed-bar-fill" style="width:80%;"></div></div>
               </td>
               <td>4–6 台设备</td>
               <td><a href="review/wuyou/index.html">评测</a> · <a href="https://wep01.worryfreeaff.com/#/?code=oGi9FQ0J" rel="nofollow sponsored noopener noreferrer" target="_blank">官网</a></td>
             </tr>
-            <tr data-iplc="true" data-budget="false" data-modern="false">
+            <tr data-order="4" data-price="25" data-speed="879" data-iplc="true" data-budget="false">
               <td><span class="rank-medal">#5</span></td>
               <td><a href="airport/lingmao/index.html"><strong>灵猫</strong></a><br><span style="font-size:0.78rem; color:var(--text-muted);">V2Ray / Shadowsocks</span></td>
               <td><strong>¥25/月起</strong></td>
               <td>150 GB/月<br><span style="font-size:0.78rem; color:var(--text-muted);">500 Mbps</span></td>
-              <td><span class="badge badge-violet">IPLC 专线</span></td>
+              <td><span class="badge badge-neutral">IPLC 专线</span></td>
               <td style="min-width:165px;">
                 <div style="display:flex; justify-content:space-between; font-size:0.82rem; margin-bottom:0.2rem;"><span>12 ms</span><strong>879 Mbps</strong></div>
-                       <div class="speed-bar-bg-light"><div class="speed-bar-fill" style="width:88%;"></div></div>
+                       <div class="speed-bar-bg"><div class="speed-bar-fill" style="width:88%;"></div></div>
               </td>
               <td>4–6 台设备</td>
               <td><a href="review/lingmao/index.html">评测</a> · <a href="https://vip02.civetaff.com/#/?code=SXY8qyrG" rel="nofollow sponsored noopener noreferrer" target="_blank">官网</a></td>
             </tr>
-            <tr data-iplc="true" data-budget="false" data-modern="false">
+            <tr data-order="5" data-price="24" data-speed="960" data-iplc="true" data-budget="false">
               <td><span class="rank-medal">#6</span></td>
               <td><a href="airport/flashleap/index.html"><strong>闪跃 FlashLeap</strong></a><br><span style="font-size:0.78rem; color:var(--text-muted);">Shadowsocks / Trojan / V2Ray</span></td>
               <td><strong>¥24/月起</strong></td>
               <td>150 GB/月<br><span style="font-size:0.78rem; color:var(--text-muted);">500 Mbps</span></td>
-              <td><span class="badge badge-violet">IPLC 纯专线</span></td>
+              <td><span class="badge badge-neutral">IPLC 纯专线</span></td>
               <td style="min-width:165px;">
                 <div style="display:flex; justify-content:space-between; font-size:0.82rem; margin-bottom:0.2rem;"><span>11 ms</span><strong>960 Mbps</strong></div>
-                       <div class="speed-bar-bg-light"><div class="speed-bar-fill" style="width:96%;"></div></div>
+                       <div class="speed-bar-bg"><div class="speed-bar-fill" style="width:96%;"></div></div>
               </td>
               <td>4–6 台设备</td>
               <td><a href="review/flashleap/index.html">评测</a> · <a href="https://vip02.flashleapaff.com/#/?code=8ZIV6HQ3" rel="nofollow sponsored noopener noreferrer" target="_blank">官网</a></td>
             </tr>
-            <tr data-iplc="false" data-budget="true" data-modern="true">
+            <tr data-order="6" data-price="8" data-speed="546" data-iplc="false" data-budget="true">
               <td><span class="rank-medal">#7</span></td>
               <td><a href="airport/firefly/index.html"><strong>萤火虫（Firefly）</strong></a><br><span style="font-size:0.78rem; color:var(--text-muted);">VLESS / Trojan</span></td>
               <td><strong>¥8/月起(年付折算)</strong></td>
@@ -621,38 +817,38 @@
               <td><span class="badge badge-neutral">优质线路</span></td>
               <td style="min-width:165px;">
                 <div style="display:flex; justify-content:space-between; font-size:0.82rem; margin-bottom:0.2rem;"><span>19 ms</span><strong>546 Mbps</strong></div>
-                       <div class="speed-bar-bg-light"><div class="speed-bar-fill" style="width:55%;"></div></div>
+                       <div class="speed-bar-bg"><div class="speed-bar-fill" style="width:55%;"></div></div>
               </td>
               <td>3–5 台设备</td>
               <td><a href="review/firefly/index.html">评测</a> · <a href="https://vip02.fireflyaff.com/#/?code=uTKLkAyC" rel="nofollow sponsored noopener noreferrer" target="_blank">官网</a></td>
             </tr>
-            <tr data-iplc="true" data-budget="true" data-modern="false">
+            <tr data-order="7" data-price="20" data-speed="835" data-iplc="true" data-budget="true">
               <td><span class="rank-medal">#8</span></td>
               <td><a href="airport/kuajie/index.html"><strong>跨界</strong></a><br><span style="font-size:0.78rem; color:var(--text-muted);">Shadowsocks / Trojan</span></td>
               <td><strong>¥20/月起</strong></td>
               <td>120 GB/月<br><span style="font-size:0.78rem; color:var(--text-muted);">500 Mbps</span></td>
-              <td><span class="badge badge-cyan">全专线架构</span></td>
+              <td><span class="badge badge-neutral">全专线架构</span></td>
               <td style="min-width:165px;">
                 <div style="display:flex; justify-content:space-between; font-size:0.82rem; margin-bottom:0.2rem;"><span>15 ms</span><strong>835 Mbps</strong></div>
-                       <div class="speed-bar-bg-light"><div class="speed-bar-fill" style="width:84%;"></div></div>
+                       <div class="speed-bar-bg"><div class="speed-bar-fill" style="width:84%;"></div></div>
               </td>
               <td>4–6 台设备</td>
               <td><a href="review/kuajie/index.html">评测</a> · <a href="https://vip02.kuajieaff.com/#/?code=gUdHVaoC" rel="nofollow sponsored noopener noreferrer" target="_blank">官网</a></td>
             </tr>
-            <tr data-iplc="true" data-budget="false" data-modern="true">
+            <tr data-order="8" data-price="24" data-speed="991" data-iplc="true" data-budget="false">
               <td><span class="rank-medal">#9</span></td>
               <td><a href="airport/yinxingren/index.html"><strong>隐形人</strong></a><br><span style="font-size:0.78rem; color:var(--text-muted);">Shadowsocks / Trojan / Hysteria2</span></td>
               <td><strong>¥24/月起</strong></td>
               <td>144 GB/月<br><span style="font-size:0.78rem; color:var(--text-muted);">500 Mbps</span></td>
-              <td><span class="badge badge-violet">IEPL 纯专线</span></td>
+              <td><span class="badge badge-neutral">IEPL 纯专线</span></td>
               <td style="min-width:165px;">
                 <div style="display:flex; justify-content:space-between; font-size:0.82rem; margin-bottom:0.2rem;"><span>10 ms</span><strong>991 Mbps</strong></div>
-                       <div class="speed-bar-bg-light"><div class="speed-bar-fill" style="width:99%;"></div></div>
+                       <div class="speed-bar-bg"><div class="speed-bar-fill" style="width:99%;"></div></div>
               </td>
               <td>5–8 台设备</td>
               <td><a href="review/yinxingren/index.html">评测</a> · <a href="https://varnexa.invisibleaff.com/#/?code=5BkMj6bD" rel="nofollow sponsored noopener noreferrer" target="_blank">官网</a></td>
             </tr>
-            <tr data-iplc="false" data-budget="true" data-modern="false">
+            <tr data-order="9" data-price="4.9" data-speed="625" data-iplc="false" data-budget="true">
               <td><span class="rank-medal">#10</span></td>
               <td><a href="airport/feiv/index.html"><strong>飞V</strong></a><br><span style="font-size:0.78rem; color:var(--text-muted);">Trojan / V2Ray</span></td>
               <td><strong>¥4.9/月起</strong></td>
@@ -660,25 +856,25 @@
               <td><span class="badge badge-neutral">优化线路</span></td>
               <td style="min-width:165px;">
                 <div style="display:flex; justify-content:space-between; font-size:0.82rem; margin-bottom:0.2rem;"><span>22 ms</span><strong>625 Mbps</strong></div>
-                       <div class="speed-bar-bg-light"><div class="speed-bar-fill" style="width:63%;"></div></div>
+                       <div class="speed-bar-bg"><div class="speed-bar-fill" style="width:63%;"></div></div>
               </td>
               <td>3–5 台设备</td>
               <td><a href="review/feiv/index.html">评测</a> · <a href="https://varnexa.flyvaff.com/#/?code=Ks7qO8qe" rel="nofollow sponsored noopener noreferrer" target="_blank">官网</a></td>
             </tr>
-            <tr data-iplc="true" data-budget="false" data-modern="false">
+            <tr data-order="10" data-price="25" data-speed="814" data-iplc="true" data-budget="false">
               <td><span class="rank-medal">#11</span></td>
               <td><a href="airport/laddercloud/index.html"><strong>梯子云 LadderCloud</strong></a><br><span style="font-size:0.78rem; color:var(--text-muted);">Shadowsocks / Trojan / V2Ray</span></td>
               <td><strong>¥25/月起</strong></td>
               <td>125 GB/月<br><span style="font-size:0.78rem; color:var(--text-muted);">500 Mbps</span></td>
-              <td><span class="badge badge-cyan">优化中转/专线</span></td>
+              <td><span class="badge badge-neutral">优化中转/专线</span></td>
               <td style="min-width:165px;">
                 <div style="display:flex; justify-content:space-between; font-size:0.82rem; margin-bottom:0.2rem;"><span>15 ms</span><strong>814 Mbps</strong></div>
-                       <div class="speed-bar-bg-light"><div class="speed-bar-fill" style="width:81%;"></div></div>
+                       <div class="speed-bar-bg"><div class="speed-bar-fill" style="width:81%;"></div></div>
               </td>
               <td>4–6 台设备</td>
               <td><a href="review/laddercloud/index.html">评测</a> · <a href="https://varnexa.ladderaff.com/#/?code=eC6eLAbq" rel="nofollow sponsored noopener noreferrer" target="_blank">官网</a></td>
             </tr>
-            <tr data-iplc="false" data-budget="false" data-modern="true">
+            <tr data-order="11" data-price="30" data-speed="995" data-iplc="false" data-budget="false">
               <td><span class="rank-medal">#12</span></td>
               <td><a href="airport/wavenet/index.html"><strong>浪网 WaveNet</strong></a><br><span style="font-size:0.78rem; color:var(--text-muted);">VLESS / Trojan</span></td>
               <td><strong>¥30/月起</strong></td>
@@ -686,12 +882,12 @@
               <td><span class="badge badge-neutral">自研客户端优化线路</span></td>
               <td style="min-width:165px;">
                 <div style="display:flex; justify-content:space-between; font-size:0.82rem; margin-bottom:0.2rem;"><span>12 ms</span><strong>995 Mbps</strong></div>
-                       <div class="speed-bar-bg-light"><div class="speed-bar-fill" style="width:100%;"></div></div>
+                       <div class="speed-bar-bg"><div class="speed-bar-fill" style="width:100%;"></div></div>
               </td>
               <td>5–8 台设备</td>
               <td><a href="review/wavenet/index.html">评测</a> · <a href="https://varnexa.wavenetaff.com/#/?code=8fwQQBdy" rel="nofollow sponsored noopener noreferrer" target="_blank">官网</a></td>
             </tr>
-            <tr data-iplc="false" data-budget="true" data-modern="false">
+            <tr data-order="12" data-price="20" data-speed="559" data-iplc="false" data-budget="true">
               <td><span class="rank-medal">#13</span></td>
               <td><a href="airport/lingdongcloud/index.html"><strong>灵动云</strong></a><br><span style="font-size:0.78rem; color:var(--text-muted);">Trojan / Shadowsocks</span></td>
               <td><strong>¥20/月起</strong></td>
@@ -699,20 +895,20 @@
               <td><span class="badge badge-neutral">优化节点</span></td>
               <td style="min-width:165px;">
                 <div style="display:flex; justify-content:space-between; font-size:0.82rem; margin-bottom:0.2rem;"><span>22 ms</span><strong>559 Mbps</strong></div>
-                       <div class="speed-bar-bg-light"><div class="speed-bar-fill" style="width:56%;"></div></div>
+                       <div class="speed-bar-bg"><div class="speed-bar-fill" style="width:56%;"></div></div>
               </td>
               <td>4–6 台设备</td>
               <td><a href="review/lingdongcloud/index.html">评测</a> · <a href="https://varnexa.lingdongaff.com/#/?code=kd4yTgUr" rel="nofollow sponsored noopener noreferrer" target="_blank">官网</a></td>
             </tr>
-            <tr data-iplc="false" data-budget="true" data-modern="true">
+            <tr data-order="13" data-price="20" data-speed="848" data-iplc="false" data-budget="true">
               <td><span class="rank-medal">#14</span></td>
               <td><a href="airport/quanqiuyun/index.html"><strong>全球云</strong></a><br><span style="font-size:0.78rem; color:var(--text-muted);">VLESS / Trojan</span></td>
               <td><strong>¥20/月起</strong></td>
               <td>120 GB/月<br><span style="font-size:0.78rem; color:var(--text-muted);">500 Mbps</span></td>
-              <td><span class="badge badge-cyan">中转优化</span></td>
+              <td><span class="badge badge-neutral">中转优化</span></td>
               <td style="min-width:165px;">
                 <div style="display:flex; justify-content:space-between; font-size:0.82rem; margin-bottom:0.2rem;"><span>12 ms</span><strong>848 Mbps</strong></div>
-                       <div class="speed-bar-bg-light"><div class="speed-bar-fill" style="width:85%;"></div></div>
+                       <div class="speed-bar-bg"><div class="speed-bar-fill" style="width:85%;"></div></div>
               </td>
               <td>4–6 台设备</td>
               <td><a href="review/quanqiuyun/index.html">评测</a> · <a href="https://sswdh.gcvipaff.com/#/?code=8N1mSmYo" rel="nofollow sponsored noopener noreferrer" target="_blank">官网</a></td>
@@ -723,46 +919,46 @@
     </div>
   </section>
 
-  <!-- Section 6: 按需求选择 -->
-  <section class="section section-surface">
+  <!-- Section 6: 按需求选择 (Dark Obsidian Contrast Band) -->
+  <section class="section section-dark">
     <div class="container">
       <div class="section-head">
         <div>
-          <h2 class="section-title-accent">按使用需求直达六大专题</h2>
-          <p>根据个人预算、专线稳定要求与解锁诉求快速定位候选服务商。</p>
+          <h2>按场景精准选型：六大需求直达通道</h2>
+          <p>告别盲目对比，根据预算、稳定与 AI/流媒体目标直达对应清单。</p>
         </div>
-        <a class="section-link" href="recommend/index.html">全部专题导航 →</a>
+        <a class="section-link" href="recommend/index.html" style="color:#fb923c;">全部场景专题 →</a>
       </div>
       <div class="grid grid-3">
-        <a class="topic-card" href="recommend/budget/index.html">
-          <span class="topic-icon-badge">01</span>
+        <a class="card-dark" href="recommend/budget/index.html">
+          <span class="badge badge-official" style="align-self:flex-start;">01 · 低预算</span>
           <h3>低预算与入门试错</h3>
-          <p style="font-size:0.9rem; margin:0;">对比 ¥4.9/月、¥7–¥8/月低起步门槛与 ¥29 不限时备用方案。</p>
+          <p style="font-size:0.88rem; margin:0;">筛选 ¥4.9–¥8/月低起步门槛与 ¥29 不限时备用方案。</p>
         </a>
-        <a class="topic-card" href="recommend/premium/index.html">
-          <span class="topic-icon-badge">02</span>
+        <a class="card-dark" href="recommend/premium/index.html">
+          <span class="badge badge-official" style="align-self:flex-start;">02 · 专线</span>
           <h3>高规格 IPLC / IEPL 专线</h3>
-          <p style="font-size:0.9rem; margin:0;">聚焦隐形人、闪跃 FlashLeap、灵猫、浪网等专线与 5–8 设备档位。</p>
+          <p style="font-size:0.88rem; margin:0;">聚焦隐形人、闪跃 FlashLeap、灵猫、浪网等专线与 5–8 设备档。</p>
         </a>
-        <a class="topic-card" href="recommend/beginner/index.html">
-          <span class="topic-icon-badge">03</span>
+        <a class="card-dark" href="recommend/beginner/index.html">
+          <span class="badge badge-official" style="align-self:flex-start;">03 · 新手</span>
           <h3>新手零基础入门</h3>
-          <p style="font-size:0.9rem; margin:0;">兼顾一键订阅导入与友好客户端上手指南。</p>
+          <p style="font-size:0.88rem; margin:0;">兼顾一键订阅导入与图形化客户端上手指南。</p>
         </a>
-        <a class="topic-card" href="recommend/stable/index.html">
-          <span class="topic-icon-badge">04</span>
-          <h3>稳定优先与抗干扰</h3>
-          <p style="font-size:0.9rem; margin:0;">重点对比 VLESS、Trojan 与 Hysteria2 现代抗特征协议表现。</p>
+        <a class="card-dark" href="recommend/stable/index.html">
+          <span class="badge badge-official" style="align-self:flex-start;">04 · 稳定</span>
+          <h3>稳定优先与抗干扰协议</h3>
+          <p style="font-size:0.88rem; margin:0;">重点对比 VLESS、Trojan 与 Hysteria2 现代抗特征协议。</p>
         </a>
-        <a class="topic-card" href="recommend/ai/index.html">
-          <span class="topic-icon-badge">05</span>
-          <h3>AI 服务访问环境</h3>
-          <p style="font-size:0.9rem; margin:0;">ChatGPT、Claude、Gemini 地区支持要求与降低人机验证思路。</p>
+        <a class="card-dark" href="recommend/ai/index.html">
+          <span class="badge badge-official" style="align-self:flex-start;">05 · AI 工具</span>
+          <h3>ChatGPT / Claude 节点</h3>
+          <p style="font-size:0.88rem; margin:0;">AI 地区支持要求与降低高频验证码的风控策略。</p>
         </a>
-        <a class="topic-card" href="recommend/streaming/index.html">
-          <span class="topic-icon-badge">06</span>
-          <h3>流媒体与原生 IP</h3>
-          <p style="font-size:0.9rem; margin:0;">区分参考解锁说明与原生/广播 IP 识别基础。</p>
+        <a class="card-dark" href="recommend/streaming/index.html">
+          <span class="badge badge-official" style="align-self:flex-start;">06 · 流媒体</span>
+          <h3>Netflix 4K 与原生 IP</h3>
+          <p style="font-size:0.88rem; margin:0;">区分参考解锁声明与原生/广播 IP 识别基础。</p>
         </a>
       </div>
     </div>
@@ -771,149 +967,76 @@
   <!-- Section 7: 机场比较 -->
   <section class="section">
     <div class="container">
-      <div class="compare-banner">
-        <div>
-          <span class="badge badge-official" style="margin-bottom:0.6rem;">INTERACTIVE COMPARE</span>
-          <h2>机场横向比较工具（14 家全字段同屏对照）</h2>
-          <p>任选 2–4 家品牌同屏对比套餐价格、流量配比、标称每 GB 成本、香港参考延迟/峰值速率、协议与优惠码。</p>
-          <a class="btn btn-primary" href="compare/index.html" style="margin-top:0.5rem;">立即打开对比工具 →</a>
+      <div class="compare-strip">
+        <div style="max-width:740px;">
+          <h2>14 家机场横向比较工具</h2>
+          <p>自由勾选 2–4 家服务商同屏对照套餐价格、标称每 GB 成本、香港参考延迟/峰值、协议与优惠码。</p>
         </div>
-        <div class="compare-preview-mini">
-          <div style="color:#38bdf8; font-weight:700; margin-bottom:0.45rem;">支持对照字段一览</div>
-          <ul style="color:#cbd5e1; margin:0; padding-left:1.1rem; font-size:0.84rem;">
-            <li>起步价格与月付/年付/不限时周期</li>
-            <li>每 GB 真实流量成本估算</li>
-            <li>香港节点延迟、丢包与峰值速率</li>
-            <li>协议支持（VLESS / Trojan / Hysteria2 / SS）</li>
-            <li>设备并发数（3–8 台）与参考优惠码</li>
+        <a class="btn btn-dark" href="compare/index.html">立即打开对比工具 →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sections 8, 9, 10, 11: 3-Column Portal Newsstand -->
+  <section class="section section-surface">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2>内容中心：深度评测、30 篇教程、百科与 100 篇文章</h2>
+          <p>一站式查阅独立评测报告、全平台客户端实操教程与网络工程科普。</p>
+        </div>
+      </div>
+
+      <div class="newsstand-grid">
+        <!-- Col 1: Reviews (Section 8) -->
+        <div class="newsstand-col">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.6rem;">
+            <h3 style="margin:0;">📊 最新深度评测 (Section 8)</h3>
+            <a href="review/index.html" style="font-size:0.84rem; font-weight:700;">全部 14 篇 →</a>
+          </div>
+          <ul class="newsstand-list">
+            <li>
+              <a href="review/breezenet/index.html"><strong>微风网络如何？深度评测</strong></a>
+              <div style="font-size:0.8rem; color:var(--text-muted);">¥8/月起 · IEPL/IPLC 专线 · HK 15 ms</div>
+            </li><li>
+              <a href="review/muguang/index.html"><strong>暮光网络如何？深度评测</strong></a>
+              <div style="font-size:0.8rem; color:var(--text-muted);">¥20/月起 · 专线节点 · HK 15 ms</div>
+            </li><li>
+              <a href="review/feimaoyun/index.html"><strong>飞猫云如何？深度评测</strong></a>
+              <div style="font-size:0.8rem; color:var(--text-muted);">¥7/月起(年付折算) · IEPL/IPLC / 优质中转 · HK 15 ms</div>
+            </li><li>
+              <a href="review/wuyou/index.html"><strong>无忧机场如何？深度评测</strong></a>
+              <div style="font-size:0.8rem; color:var(--text-muted);">¥19/月起 · IPLC 专线 · HK 14 ms</div>
+            </li>
           </ul>
         </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- Section 8: 最新深度评测 -->
-  <section class="section section-surface">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <h2 class="section-title-accent">最新深度评测报告</h2>
-          <p>14 家品牌均配备独立 TDK、套餐带宽表、区域测速表与 17 项标准评测结构。</p>
+        <!-- Col 2: Tutorials (Section 9) -->
+        <div class="newsstand-col">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.6rem;">
+            <h3 style="margin:0;">🛠️ 教程中心 (Section 9)</h3>
+            <a href="guides/index.html" style="font-size:0.84rem; font-weight:700;">全部 30 篇教程 →</a>
+          </div>
+          <ul class="newsstand-list">
+            <li><a href="guides/windows/index.html"><strong>Windows 客户端与 TUN 模式教程</strong></a><div style="font-size:0.8rem; color:var(--text-muted);">Clash Verge Rev / v2rayN 分流入门</div></li>
+            <li><a href="guides/android/index.html"><strong>Android 安卓客户端与保活教程</strong></a><div style="font-size:0.8rem; color:var(--text-muted);">v2rayNG / Clash Meta 分应用代理</div></li>
+            <li><a href="guides/ios/index.html"><strong>iOS 苹果设备代理配置教程</strong></a><div style="font-size:0.8rem; color:var(--text-muted);">Shadowrocket / Stash 与按需连接</div></li>
+            <li><a href="guides/macos/index.html"><strong>macOS 电脑与终端代理配置</strong></a><div style="font-size:0.8rem; color:var(--text-muted);">Apple Silicon 原生客户端与命令行</div></li>
+          </ul>
         </div>
-        <a class="section-link" href="review/index.html">查看全部 14 篇评测 →</a>
-      </div>
-      <div class="grid grid-3">
-        <article class="card">
-          <div class="card-meta"><span class="badge badge-violet">IEPL/IPLC 专线</span><span>2026-12-04</span></div>
-          <h3 class="card-title"><a href="review/breezenet/index.html">微风网络如何？深度评测</a></h3>
-          <p style="font-size:0.9rem; margin:0;">采用 IEPL/IPLC 专线架构的代理机场服务，支持 VLESS、Shadowsocks 与 Trojan 协议，起步 ¥8/月含 200GB 流量。</p>
-          <div style="font-size:0.82rem; margin-top:0.25rem;">
-                   <div style="display:flex; justify-content:space-between; margin-bottom:0.2rem;"><span>HK 参考：15 ms</span><strong>831 Mbps</strong></div>
-                   <div class="speed-bar-bg-light"><div class="speed-bar-fill" style="width:83%;"></div></div>
-                 </div>
-          <a class="section-link" href="review/breezenet/index.html" style="margin-top:auto;">阅读 17 项完整评测 →</a>
-        </article>
-        <article class="card">
-          <div class="card-meta"><span class="badge badge-cyan">专线节点</span><span>2026-12-04</span></div>
-          <h3 class="card-title"><a href="review/muguang/index.html">暮光网络如何？深度评测</a></h3>
-          <p style="font-size:0.9rem; margin:0;">采用专线节点与 VLESS / Shadowsocks 协议的稳定型机场，月付 ¥20/月起含 120GB 流量，覆盖亚太与欧美主要地区。</p>
-          <div style="font-size:0.82rem; margin-top:0.25rem;">
-                   <div style="display:flex; justify-content:space-between; margin-bottom:0.2rem;"><span>HK 参考：15 ms</span><strong>818 Mbps</strong></div>
-                   <div class="speed-bar-bg-light"><div class="speed-bar-fill" style="width:82%;"></div></div>
-                 </div>
-          <a class="section-link" href="review/muguang/index.html" style="margin-top:auto;">阅读 17 项完整评测 →</a>
-        </article>
-        <article class="card">
-          <div class="card-meta"><span class="badge badge-violet">IEPL/IPLC / 优质中转</span><span>2026-12-04</span></div>
-          <h3 class="card-title"><a href="review/feimaoyun/index.html">飞猫云如何？深度评测</a></h3>
-          <p style="font-size:0.9rem; margin:0;">提供 IEPL/IPLC 与优质中转双线调度的机场服务，年付折算约 ¥7/月起（150GB），纯月付畅享版 ¥16/月含 350GB 流量。</p>
-          <div style="font-size:0.82rem; margin-top:0.25rem;">
-                   <div style="display:flex; justify-content:space-between; margin-bottom:0.2rem;"><span>HK 参考：15 ms</span><strong>773 Mbps</strong></div>
-                   <div class="speed-bar-bg-light"><div class="speed-bar-fill" style="width:77%;"></div></div>
-                 </div>
-          <a class="section-link" href="review/feimaoyun/index.html" style="margin-top:auto;">阅读 17 项完整评测 →</a>
-        </article>
-      </div>
-    </div>
-  </section>
 
-  <!-- Section 9: 教程中心 -->
-  <section class="section">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <h2 class="section-title-accent">全平台客户端教程中心</h2>
-          <p>汇聚 30 篇步骤级教程，覆盖桌面端、移动端、软路由与开发者终端配置。</p>
-        </div>
-        <a class="section-link" href="guides/index.html">全部 30 篇教程 →</a>
-      </div>
-      <div class="grid grid-4">
-        <a class="topic-card" href="guides/windows/index.html">
-          <span class="topic-icon-badge">WIN</span>
-          <h3>Windows 教程</h3>
-          <p style="font-size:0.88rem; margin:0;">Clash Verge Rev / v2rayN 与 TUN 模式。</p>
-        </a>
-        <a class="topic-card" href="guides/android/index.html">
-          <span class="topic-icon-badge">AND</span>
-          <h3>Android 教程</h3>
-          <p style="font-size:0.88rem; margin:0;">v2rayNG / Clash Meta 与后台防杀保活。</p>
-        </a>
-        <a class="topic-card" href="guides/ios/index.html">
-          <span class="topic-icon-badge">iOS</span>
-          <h3>iOS 教程</h3>
-          <p style="font-size:0.88rem; margin:0;">Shadowrocket / Stash 与按需重连。</p>
-        </a>
-        <a class="topic-card" href="guides/macos/index.html">
-          <span class="topic-icon-badge">MAC</span>
-          <h3>macOS 教程</h3>
-          <p style="font-size:0.88rem; margin:0;">Apple Silicon 原生端与终端代理。</p>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Section 10 & 11: 知识百科 + 最新文章 -->
-  <section class="section section-surface">
-    <div class="container grid grid-2">
-      <div>
-        <div class="section-head">
-          <div><h2 class="section-title-accent">网络知识百科</h2></div>
-          <a class="section-link" href="glossary/index.html">全部词条 →</a>
-        </div>
-        <div class="grid" style="gap:0.85rem;">
-          <a class="card" href="glossary/ss-trojan-vless/index.html">
-            <h3>SS / Trojan / VLESS 协议区别</h3>
-            <p style="font-size:0.88rem; margin:0;">理解常见代理协议加密特征、伪装原理与客户端兼容性。</p>
-          </a>
-          <a class="card" href="glossary/native-ip-streaming/index.html">
-            <h3>原生 IP 与广播 IP 原理</h3>
-            <p style="font-size:0.88rem; margin:0;">科普 ASN 归属、家宽与机房出口对风控与流媒体解锁的影响。</p>
-          </a>
-          <a class="card" href="glossary/dns-leak/index.html">
-            <h3>DNS 泄露与 WebRTC 防护</h3>
-            <p style="font-size:0.88rem; margin:0;">解决连上节点后仍走本地解析或内网 IP 暴露的问题。</p>
-          </a>
-        </div>
-      </div>
-
-      <div>
-        <div class="section-head">
-          <div><h2 class="section-title-accent">精选深度文章</h2></div>
-          <a class="section-link" href="blog/index.html">阅读全部 100 篇文章 →</a>
-        </div>
-        <div class="grid" style="gap:0.85rem;">
-          <a class="card" href="blog/how-to-choose-airport/index.html">
-            <h3>新手怎么选机场和 VPN？五项必查清单</h3>
-            <p style="font-size:0.88rem; margin:0;">从周期风险、协议、倍率到设备数建立可复用筛选标准。</p>
-          </a>
-          <a class="card" href="blog/airport-vs-vpn/index.html">
-            <h3>机场和 VPN 有什么区别？底层原理全对比</h3>
-            <p style="font-size:0.88rem; margin:0;">解析按流量计费的代理机场与传统商用 VPN 差异。</p>
-          </a>
-          <a class="card" href="blog/iepl-iplc-vs-bgp/index.html">
-            <h3>中转机场、BGP 与 IPLC/IEPL 专线有何区别</h3>
-            <p style="font-size:0.88rem; margin:0;">对比直连、多线中转与点对点内网专线的成本和稳定性。</p>
-          </a>
+        <!-- Col 3: Glossary & Articles (Sections 10 & 11) -->
+        <div class="newsstand-col">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.6rem;">
+            <h3 style="margin:0;">📚 百科与文章 (Section 10–11)</h3>
+            <a href="blog/index.html" style="font-size:0.84rem; font-weight:700;">全部 100 篇 →</a>
+          </div>
+          <ul class="newsstand-list">
+            <li><a href="glossary/ss-trojan-vless/index.html"><strong>[百科] SS / Trojan / VLESS 协议区别</strong></a><div style="font-size:0.8rem; color:var(--text-muted);"><a href="glossary/index.html">查看全部百科词条</a></div></li>
+            <li><a href="blog/how-to-choose-airport/index.html"><strong>[文章] 新手怎么选机场？五项必查清单</strong></a><div style="font-size:0.8rem; color:var(--text-muted);">避开年付绑定与高倍率消耗陷阱</div></li>
+            <li><a href="blog/airport-vs-vpn/index.html"><strong>[文章] 机场和 VPN 有什么区别？</strong></a><div style="font-size:0.8rem; color:var(--text-muted);">代理订阅与传统商用 VPN 架构对比</div></li>
+            <li><a href="blog/iepl-iplc-vs-bgp/index.html"><strong>[文章] 中转、BGP 与 IPLC/IEPL 专线区别</strong></a><div style="font-size:0.8rem; color:var(--text-muted);">解析三类路由延迟与成本真相</div></li>
+          </ul>
         </div>
       </div>
     </div>
@@ -921,11 +1044,11 @@
 
   <!-- Section 12: FAQ -->
   <section class="section">
-    <div class="container">
+    <div class="container" style="max-width:960px;">
       <div class="section-head">
         <div>
-          <h2 class="section-title-accent">常见问题 FAQ</h2>
-          <p>围绕机场推荐、测速口径、年付折算与流量倍率的高频疑问解答。</p>
+          <h2>常见问题 FAQ</h2>
+          <p>围绕机场推荐、参考测速口径、年付折算与流量倍率的高频疑问解答。</p>
         </div>
         <a class="section-link" href="editorial-policy/index.html">编辑与核验政策 →</a>
       </div>
@@ -950,27 +1073,7 @@
     </div>
   </section>
 
-  <script>
-    (function () {
-      var bar = document.getElementById("home-table-filters");
-      var rows = document.querySelectorAll("#home-ranking-table tbody tr");
-      if (!bar || !rows.length) return;
-      bar.querySelectorAll("button").forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          var f = btn.getAttribute("data-filter");
-          bar.querySelectorAll("button").forEach(function (b) {
-            b.className = b === btn ? "btn btn-primary btn-sm" : "btn btn-secondary btn-sm";
-          });
-          rows.forEach(function (r) {
-            if (f === "all") r.style.display = "";
-            else if (f === "iplc") r.style.display = r.getAttribute("data-iplc") === "true" ? "" : "none";
-            else if (f === "budget") r.style.display = r.getAttribute("data-budget") === "true" ? "" : "none";
-            else if (f === "modern") r.style.display = r.getAttribute("data-modern") === "true" ? "" : "none";
-          });
-        });
-      });
-    })();
-  </script>
+  <script src="js/home-interactive.js"></script>
 
   </main>
 

@@ -68,6 +68,13 @@
 <body data-base-prefix="../../">
   <a class="skip-link" href="#main-content">跳至主要内容</a>
 
+  <div class="top-ticker">
+    <div class="container top-ticker-inner">
+      <span><strong>FASTJICHANG LAB</strong> · 2026-12-04 更新：收录 14 家机场套餐与测速基准 · 100 篇原创文章 · 30 篇实操教程</span>
+      <span>坚持区分“参考公开基准”与“尚未核实”</span>
+    </div>
+  </div>
+
   <header class="site-header">
     <div class="container header-inner">
       <a class="site-logo" href="../../index.html">
@@ -87,7 +94,7 @@
 
       <div class="header-actions">
         <button type="button" class="btn-icon" id="search-open-btn" aria-label="站内搜索">
-          搜索
+          搜索全站
         </button>
         <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="展开菜单">
           菜单
@@ -95,6 +102,19 @@
       </div>
     </div>
   </header>
+
+  <div class="subnav-ribbon">
+    <div class="container subnav-links">
+      <strong style="color:#ea580c;">快捷直达：</strong>
+      <a href="../../review/breezenet/index.html">#1 微风网络</a>
+      <a href="../../review/muguang/index.html">#2 暮光网络</a>
+      <a href="../../review/feimaoyun/index.html">#3 飞猫云</a>
+      <a href="../../ranking/value/index.html">性价比每GB榜</a>
+      <a href="../../recommend/ai/index.html">AI 专用节点</a>
+      <a href="../../guides/index.html">30 篇客户端教程</a>
+      <a href="../../blog/index.html">100 篇避坑指南</a>
+    </div>
+  </div>
 
   <main id="main-content">
     <div class="container" style="padding-top: 1.25rem;"><nav class="breadcrumb" aria-label="面包屑导航">
@@ -110,6 +130,15 @@
           <p style="font-size:0.86rem; color:var(--text-muted); margin-bottom:0;">发布日期：2026-12-04 · 最后更新：2026-12-04</p>
         </div></section>
         <div class="container article-layout">
+          <aside class="article-toc">
+            <div class="sidebar-box">
+              <h3>文章目录</h3>
+              <ul class="sidebar-list">
+                <li><a href="#s1">一、六步快速排查清单</a></li>
+                <li><a href="#faq">常见问题 FAQ</a></li>
+              </ul>
+            </div>
+          </aside>
           <article class="article-body">
             <h2 id="s1">一、六步快速排查清单</h2>
 <ol><li><strong>先关掉无效死节点再更新</strong>：很多人上次连接了一个已失效节点还挂着“通过代理更新”，结果死循环超时，先切回直连更新试试。</li><li><strong>反过来尝试“通过代理更新”</strong>：若机场原订阅域名本地直连被干扰，用另一个还能通的节点挂代理更新往往瞬间成功。</li><li><strong>检查系统时间是否偏差</strong>：相差超过 90 秒会导致 TLS SSL 报错。</li><li><strong>检查套餐是否到期或流量耗尽</strong>：部分面板欠费后会返回 403 或空列表。</li><li><strong>登录机场官网查看是否更换了订阅域名</strong>。</li><li><strong>切换客户端 User-Agent</strong>（部分面板屏蔽特定老客户端请求头）。</li></ol>
@@ -124,13 +153,6 @@
             </ul>
           </article>
           <aside class="article-sidebar">
-            <div class="sidebar-box">
-              <h3>文章目录</h3>
-              <ul class="sidebar-list">
-                <li><a href="#s1">一、六步快速排查清单</a></li>
-                <li><a href="#faq">常见问题 FAQ</a></li>
-              </ul>
-            </div>
             <div class="sidebar-box">
               <h3>相关专题与工具</h3>
               <ul class="sidebar-list">
