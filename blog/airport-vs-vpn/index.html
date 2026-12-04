@@ -110,8 +110,8 @@
         <div class="container article-layout">
           <article class="article-body">
             <h2 id="diff1">一、底层协议与抗检测思路不同</h2>
-<p><strong>传统商业 VPN</strong>（如 Mullvad、Proton VPN、IVPN）工作在系统虚拟网卡层，主打 <a href="../../glossary/wireguard/index.html">WireGuard</a> 与 OpenVPN，特点是全局加密、安全性经过公开审计、不需自己配规则。</p>
-               <p><strong>代理机场</strong>主要使用 <a href="../../glossary/ss-trojan-vless/index.html">Shadowsocks、Trojan、VLESS</a> 等轻量级代理协议，结合国内中转或专线入口，在复杂跨境链路上通常更容易做域名分流与协议伪装。</p>
+<p><strong>传统商业 VPN</strong>工作在系统虚拟网卡层，常见协议为 <a href="../../glossary/wireguard/index.html">WireGuard</a> 与 OpenVPN，特点是全局加密、不需自己配规则。</p>
+               <p><strong>代理机场</strong>主要使用 <a href="../../glossary/ss-trojan-vless/index.html">Shadowsocks、Trojan、VLESS、Hysteria2</a> 等轻量级代理协议，结合国内中转或 IPLC/IEPL 专线入口，在复杂跨境链路上通常更容易做域名分流与协议伪装。</p>
 
 <h2 id="diff2">二、计费模式与商业透明度差异</h2>
 <p>商业 VPN 几乎全员按月/年订阅且不限流量（少数免费版限 10GB），限制维度是“同时在线设备数”；机场则普遍按月度 GB 流量与节点倍率计费，同时限制在线 IP 数或带宽峰值。</p>

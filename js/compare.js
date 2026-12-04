@@ -25,26 +25,33 @@
   function formatCostPerGB(a) {
     var first = a.plans && a.plans[0];
     if (!first) return "尚未核实";
-    if (first.trafficGB === null) return "不限流量（按月均成本对比）";
+    if (first.trafficGB === null) return "不限流量";
+    var basePrice = first.effectiveMonthlyPrice !== null ? first.effectiveMonthlyPrice : first.price;
     var mult = first.multiplier && first.multiplier > 0 ? first.multiplier : 1;
     var usable = first.trafficGB / mult;
     if (!usable) return "尚未核实";
-    var unit = (first.effectiveMonthlyPrice / usable).toFixed(4);
-    return currencySym(first.currency) + Number(unit) + "/GB";
+    var unit = (basePrice / usable).toFixed(3);
+    var suffix = first.billingCycle === "yearly" ? "（年付折算·按1x估算）" : "（按1x估算）";
+    return currencySym(first.currency) + unit + "/GB " + suffix;
   }
 
   function formatStarting(a) {
     if (a.startingPrice === undefined || a.startingPrice === null) return "尚未核实";
-    if (a.startingPrice === 0) return "免费起步 ($0)";
-    return currencySym(a.currency) + a.startingPrice + "/月起";
+    var first = a.plans && a.plans[0];
+    var suffix = first && first.billingCycle === "yearly" ? "/月起（年付折算）" : "/月起";
+    return currencySym(a.currency) + a.startingPrice + suffix;
   }
 
   function formatPlansSummary(a) {
     if (!a.plans || !a.plans.length) return "尚未核实";
     return a.plans
-      .slice(0, 3)
       .map(function (p) {
-        var t = p.trafficGB === null ? "不限流量" : p.trafficGB + "GB";
+        var t =
+          p.trafficGB === null
+            ? "不限流量"
+            : p.billingCycle === "one-time"
+            ? p.trafficGB + "GB 不限时"
+            : p.trafficGB + "GB/月";
         return p.name + "：" + currencySym(p.currency) + p.price + "（" + t + "）";
       })
       .join("<br>");
@@ -126,22 +133,24 @@
 
     var rows = [
       {
-        label: "资料核验状态",
+        label: "线路类型",
         fn: function (a) {
-          return a.testStatus === "official-data"
-            ? "官方公开资料"
-            : a.testStatus === "tested"
-            ? "实测核验"
-            : "尚未核实";
+          return a.lineType || "尚未核实";
         }
       },
       { label: "起步价格", fn: formatStarting },
       { label: "主要套餐与流量", fn: formatPlansSummary },
-      { label: "每 GB 成本", fn: formatCostPerGB },
+      { label: "入门档每 GB 成本", fn: formatCostPerGB },
+      {
+        label: "参考优惠码",
+        fn: function (a) {
+          return a.couponCode ? "<code>" + a.couponCode + "</code>" : "无";
+        }
+      },
       {
         label: "节点地区",
         fn: function (a) {
-          return (a.regions || ["尚未核实"]).join("；");
+          return (a.regions || ["尚未核实"]).join("、");
         }
       },
       {
@@ -178,6 +187,16 @@
         label: "主要缺点与注意",
         fn: function (a) {
           return "<ul>" + a.disadvantages.map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ul>";
+        }
+      },
+      {
+        label: "官网推广入口",
+        fn: function (a) {
+          return a.affiliateUrl
+            ? '<a class="btn btn-primary btn-sm" href="' +
+                a.affiliateUrl +
+                '" rel="nofollow sponsored noopener noreferrer" target="_blank">访问官网</a>'
+            : "尚未核实";
         }
       },
       {

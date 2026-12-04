@@ -7,39 +7,93 @@ window.FASTJICHANG_SEARCH_INDEX = [
     "category": "站点信息"
   },
   {
-    "title": "服务商资料库：已核实官方资费、协议与限制档案",
-    "desc": "统一维护的服务商资料档案，集中展示套餐价格、流量限制、支持协议、设备上限与官方来源。",
+    "title": "微风网络 Breezenet 资料档案：套餐价格、流量规格与协议参数",
+    "desc": "微风网络 Breezenet 统一资料档案，汇总套餐价格、月度/不限时流量、折算每 GB 成本、支持协议、设备限制、优惠码及尚未核实事项。",
+    "url": "airport/breezenet/index.html",
+    "category": "服务商资料"
+  },
+  {
+    "title": "飞猫云 资料档案：套餐价格、流量规格与协议参数",
+    "desc": "飞猫云 统一资料档案，汇总套餐价格、月度/不限时流量、折算每 GB 成本、支持协议、设备限制、优惠码及尚未核实事项。",
+    "url": "airport/feimaoyun/index.html",
+    "category": "服务商资料"
+  },
+  {
+    "title": "飞V 资料档案：套餐价格、流量规格与协议参数",
+    "desc": "飞V 统一资料档案，汇总套餐价格、月度/不限时流量、折算每 GB 成本、支持协议、设备限制、优惠码及尚未核实事项。",
+    "url": "airport/feiv/index.html",
+    "category": "服务商资料"
+  },
+  {
+    "title": "萤火虫（Firefly） 资料档案：套餐价格、流量规格与协议参数",
+    "desc": "萤火虫（Firefly） 统一资料档案，汇总套餐价格、月度/不限时流量、折算每 GB 成本、支持协议、设备限制、优惠码及尚未核实事项。",
+    "url": "airport/firefly/index.html",
+    "category": "服务商资料"
+  },
+  {
+    "title": "闪跃 FlashLeap 资料档案：套餐价格、流量规格与协议参数",
+    "desc": "闪跃 FlashLeap 统一资料档案，汇总套餐价格、月度/不限时流量、折算每 GB 成本、支持协议、设备限制、优惠码及尚未核实事项。",
+    "url": "airport/flashleap/index.html",
+    "category": "服务商资料"
+  },
+  {
+    "title": "机场资料库：14 家服务商套餐价格、流量与协议档案",
+    "desc": "统一维护的 14 家机场节点资料档案，集中展示套餐价格、流量限制、支持协议、设备上限、优惠码与官网推广入口。",
     "url": "airport/index.html",
     "category": "服务商资料"
   },
   {
-    "title": "IVPN 资料档案：官方套餐价格、支持协议与限制说明",
-    "desc": "IVPN 统一资料档案，汇总官方最新资费方案、支持协议、设备数限制、优缺点及尚未核实事项。",
-    "url": "airport/ivpn/index.html",
+    "title": "跨界 资料档案：套餐价格、流量规格与协议参数",
+    "desc": "跨界 统一资料档案，汇总套餐价格、月度/不限时流量、折算每 GB 成本、支持协议、设备限制、优惠码及尚未核实事项。",
+    "url": "airport/kuajie/index.html",
     "category": "服务商资料"
   },
   {
-    "title": "Mullvad VPN 资料档案：官方套餐价格、支持协议与限制说明",
-    "desc": "Mullvad VPN 统一资料档案，汇总官方最新资费方案、支持协议、设备数限制、优缺点及尚未核实事项。",
-    "url": "airport/mullvad-vpn/index.html",
+    "title": "梯子云 LadderCloud 资料档案：套餐价格、流量规格与协议参数",
+    "desc": "梯子云 LadderCloud 统一资料档案，汇总套餐价格、月度/不限时流量、折算每 GB 成本、支持协议、设备限制、优惠码及尚未核实事项。",
+    "url": "airport/laddercloud/index.html",
     "category": "服务商资料"
   },
   {
-    "title": "Proton VPN 资料档案：官方套餐价格、支持协议与限制说明",
-    "desc": "Proton VPN 统一资料档案，汇总官方最新资费方案、支持协议、设备数限制、优缺点及尚未核实事项。",
-    "url": "airport/proton-vpn/index.html",
+    "title": "灵动云 资料档案：套餐价格、流量规格与协议参数",
+    "desc": "灵动云 统一资料档案，汇总套餐价格、月度/不限时流量、折算每 GB 成本、支持协议、设备限制、优惠码及尚未核实事项。",
+    "url": "airport/lingdongcloud/index.html",
     "category": "服务商资料"
   },
   {
-    "title": "Surfshark 资料档案：官方套餐价格、支持协议与限制说明",
-    "desc": "Surfshark 统一资料档案，汇总官方最新资费方案、支持协议、设备数限制、优缺点及尚未核实事项。",
-    "url": "airport/surfshark/index.html",
+    "title": "灵猫 资料档案：套餐价格、流量规格与协议参数",
+    "desc": "灵猫 统一资料档案，汇总套餐价格、月度/不限时流量、折算每 GB 成本、支持协议、设备限制、优惠码及尚未核实事项。",
+    "url": "airport/lingmao/index.html",
     "category": "服务商资料"
   },
   {
-    "title": "Windscribe 资料档案：官方套餐价格、支持协议与限制说明",
-    "desc": "Windscribe 统一资料档案，汇总官方最新资费方案、支持协议、设备数限制、优缺点及尚未核实事项。",
-    "url": "airport/windscribe/index.html",
+    "title": "暮光网络 资料档案：套餐价格、流量规格与协议参数",
+    "desc": "暮光网络 统一资料档案，汇总套餐价格、月度/不限时流量、折算每 GB 成本、支持协议、设备限制、优惠码及尚未核实事项。",
+    "url": "airport/muguang/index.html",
+    "category": "服务商资料"
+  },
+  {
+    "title": "全球云 资料档案：套餐价格、流量规格与协议参数",
+    "desc": "全球云 统一资料档案，汇总套餐价格、月度/不限时流量、折算每 GB 成本、支持协议、设备限制、优惠码及尚未核实事项。",
+    "url": "airport/quanqiuyun/index.html",
+    "category": "服务商资料"
+  },
+  {
+    "title": "浪网 WaveNet 资料档案：套餐价格、流量规格与协议参数",
+    "desc": "浪网 WaveNet 统一资料档案，汇总套餐价格、月度/不限时流量、折算每 GB 成本、支持协议、设备限制、优惠码及尚未核实事项。",
+    "url": "airport/wavenet/index.html",
+    "category": "服务商资料"
+  },
+  {
+    "title": "无忧 资料档案：套餐价格、流量规格与协议参数",
+    "desc": "无忧 统一资料档案，汇总套餐价格、月度/不限时流量、折算每 GB 成本、支持协议、设备限制、优惠码及尚未核实事项。",
+    "url": "airport/wuyou/index.html",
+    "category": "服务商资料"
+  },
+  {
+    "title": "隐形人 资料档案：套餐价格、流量规格与协议参数",
+    "desc": "隐形人 统一资料档案，汇总套餐价格、月度/不限时流量、折算每 GB 成本、支持协议、设备限制、优惠码及尚未核实事项。",
+    "url": "airport/yinxingren/index.html",
     "category": "服务商资料"
   },
   {
@@ -79,8 +133,8 @@ window.FASTJICHANG_SEARCH_INDEX = [
     "category": "选择指南"
   },
   {
-    "title": "机场与 VPN 服务横向对比工具：价格、流量、协议与设备数对比",
-    "desc": "选择 2 至 4 家机场或 VPN 服务商同屏横向对比价格、流量、每 GB 成本、节点地区、协议、设备限制、AI 支持与优缺点。",
+    "title": "机场横向对比工具：14 家价格、流量、每 GB 成本与协议对比",
+    "desc": "从 14 家机场中任选 2 至 4 家同屏横向对比套餐价格、流量额度、每 GB 成本、节点地区、协议、设备限制、AI 支持与优缺点。",
     "url": "compare/index.html",
     "category": "对比工具"
   },
@@ -134,7 +188,7 @@ window.FASTJICHANG_SEARCH_INDEX = [
   },
   {
     "title": "WireGuard 是什么？现代轻量级 VPN 协议原理与特点",
-    "desc": "解释为什么 Mullvad、Proton VPN、IVPN 等主流商业 VPN 普遍首选 WireGuard 协议，以及它的局限性。",
+    "desc": "解释现代轻量级 VPN 协议 WireGuard 的工作特点，以及它与 Shadowsocks/Trojan/VLESS 代理协议的区别。",
     "url": "glossary/wireguard/index.html",
     "category": "知识百科"
   },
@@ -175,8 +229,8 @@ window.FASTJICHANG_SEARCH_INDEX = [
     "category": "使用教程"
   },
   {
-    "title": "2026 机场推荐与 VPN 节点指南：性价比梯子对比与使用教程",
-    "desc": "FastJichang.blog 提供中文机场推荐、VPN 节点资费核验、性价比排行榜、横向对比工具与 Windows/iOS/Android/macOS 客户端使用教程，严格区分官方公开资料与尚未核实项。",
+    "title": "2026 机场推荐与 VPN 节点指南：14 家性价比梯子对比与教程",
+    "desc": "FastJichang.blog 收录微风网络、飞猫云、隐形人、闪跃、飞V 等 14 家机场节点资费与协议资料，提供性价比每 GB 成本核算、横向对比工具与全平台客户端教程。",
     "url": "index.html",
     "category": "首页"
   },
@@ -187,111 +241,165 @@ window.FASTJICHANG_SEARCH_INDEX = [
     "category": "站点信息"
   },
   {
-    "title": "低预算 VPN 与免费层服务对比排行榜：真实门槛与限制清单",
-    "desc": "按首次掏钱门槛排序的低预算 VPN 榜单，重点列明免费版的设备与选区限制以及短期周付选项。",
+    "title": "低预算机场排行榜：按最低入门门槛从低到高排序",
+    "desc": "从 ¥4.9/月到 ¥30/月梳理 14 家机场入门门槛，标明纯月付实际支付金额与年付折算前提。",
     "url": "ranking/budget/index.html",
     "category": "排行榜"
   },
   {
-    "title": "2026 机场与 VPN 多维度排行榜总览",
+    "title": "2026 机场与节点多维度排行榜总览（14 家全收录）",
     "desc": "查看综合排行榜、性价比排行榜、低预算排行榜与稳定性协议对比榜，所有排序规则公开可查。",
     "url": "ranking/index.html",
     "category": "排行榜"
   },
   {
-    "title": "2026 VPN 与跨境网络服务综合排行榜：公开透明度与协议评估",
-    "desc": "综合评估 Mullvad、Proton VPN、IVPN、Windscribe 与 Surfshark 的官方定价透明度、审计记录、协议与设备额度。",
+    "title": "2026 机场综合排行榜：14 家服务商公开参数与协议评估",
+    "desc": "综合评估微风网络、飞猫云、隐形人、闪跃 FlashLeap、飞V 等 14 家机场的起步门槛、协议组合、流量配比与设备上限。",
     "url": "ranking/overall/index.html",
     "category": "排行榜"
   },
   {
-    "title": "稳定性与协议抗干扰能力对比榜：开源审计与架构透明度",
-    "desc": "从协议抗干扰特性（Stealth、WStunnel、Obfuscation）、多跳冗余与客户端开源状态评估稳定性基础能力。",
+    "title": "稳定性与协议抗干扰排行：IPLC/IEPL 专线与现代协议对比",
+    "desc": "从专线架构（IEPL/IPLC）与现代协议支持（Hysteria2、VLESS、Trojan）评估 14 家机场的抗干扰与并发能力。",
     "url": "ranking/stable/index.html",
     "category": "排行榜"
   },
   {
-    "title": "性价比机场与 VPN 排行榜：每 GB 成本核算与月付年付对比",
-    "desc": "严格区分月付与年付折算、流量倍率计算与不限流量套餐的性价比评估榜单，避免被虚假低价误导。",
+    "title": "性价比机场排行榜：14 家机场每 GB 成本核算与月付年付对比",
+    "desc": "严格按每 GB 单价公式排序，明确区分纯月付、年付折算与飞V不限时一次性套餐，杜绝虚假性价比对比。",
     "url": "ranking/value/index.html",
     "category": "排行榜"
   },
   {
-    "title": "AI 服务访问节点指南：IP 纯净度、风控与地区支持说明",
-    "desc": "解析访问 ChatGPT、Claude、Gemini 等 AI 工具时的地区支持、共享出口 IP 风控原因及节点筛选方法。",
+    "title": "AI 服务访问节点指南：ChatGPT、Claude 节点支持与风控说明",
+    "desc": "汇总隐形人、微风网络、浪网 WaveNet、暮光网络等品牌的参考 AI 支持范围，并说明 IP 风控排查方法。",
     "url": "recommend/ai/index.html",
     "category": "场景推荐"
   },
   {
-    "title": "新手入门梯子与 VPN 推荐：从注册到连接的三步起步指南",
-    "desc": "为首次接触跨境网络工具的新手整理的选型建议，重点介绍免配置官方客户端与新手常见误区。",
+    "title": "新手入门梯子与机场推荐：低试错成本与友好客户端选型",
+    "desc": "为首次配置代理订阅的新手筛选支持一键导入、多协议兼容且月付门槛低的机场服务。",
     "url": "recommend/beginner/index.html",
     "category": "场景推荐"
   },
   {
-    "title": "低预算梯子与入门 VPN 推荐：控制试错成本的选型思路",
-    "desc": "汇总官方公开的免费基础层与低门槛月付/周付 VPN 方案，帮助低预算用户避开高额年付绑定风险。",
+    "title": "低预算梯子与入门机场推荐：¥4.9 起步与不限时方案对比",
+    "desc": "精选飞V、飞猫云、微风网络 Breezenet 与萤火虫等低起步门槛方案，明确区分纯月付、年付折算与不限时套餐。",
     "url": "recommend/budget/index.html",
     "category": "场景推荐"
   },
   {
     "title": "按使用场景选机场与 VPN 节点：六大专题指南",
-    "desc": "按低预算、高规格隐私、新手入门、稳定性、AI 服务与流媒体需求，快速定位适合自己的机场节点与 VPN 方案。",
+    "desc": "按低预算、IPLC/IEPL 高端专线、新手入门、稳定性、AI 服务与流媒体需求，从 14 家收录服务商中快速筛选。",
     "url": "recommend/index.html",
     "category": "场景推荐"
   },
   {
-    "title": "高规格隐私与专线型 VPN 节点推荐：安全审计与架构说明",
-    "desc": "面向注重安全审计、匿名注册、多跳路由及高透明度收费机制的进阶用户推荐方案与评估标准。",
+    "title": "高规格 IPLC / IEPL 专线机场推荐：多设备与大带宽配置说明",
+    "desc": "针对隐形人、闪跃 FlashLeap、灵猫、浪网 WaveNet 与跨界等专线型机场进行套餐结构与设备额度对比。",
     "url": "recommend/premium/index.html",
     "category": "场景推荐"
   },
   {
-    "title": "稳定机场节点与抗干扰协议指南：线路架构与连接策略",
-    "desc": "剖析影响节点稳定性的核心技术要素：传输协议伪装、UDP/TCP 抗干扰机制与备用节点冗余策略。",
+    "title": "稳定机场节点与抗干扰协议指南：VLESS、Trojan 与 Hysteria2",
+    "desc": "解析支持 VLESS、Trojan、Hysteria2 现代协议的机场服务配置，了解协议抗检测与双线冗余原理。",
     "url": "recommend/stable/index.html",
     "category": "场景推荐"
   },
   {
-    "title": "流媒体解锁机场节点指南：原生 IP 识别与常见限制说明",
-    "desc": "说明主流国际 VPN 官方关于流媒体支持的声明边界，科普原生 IP、广播 IP 与常见流媒体地区锁定机制。",
+    "title": "流媒体解锁机场节点指南：Netflix 4K / Disney+ 参考说明与 IP 原理",
+    "desc": "梳理参考资料中标明支持 Netflix 4K、Disney+、YouTube 4K 的服务商，并科普原生 IP 与广播 IP 的区别。",
     "url": "recommend/streaming/index.html",
     "category": "场景推荐"
   },
   {
-    "title": "独立评测中心：17 项标准化核验报告",
-    "desc": "查看基于 17 项统一结构编写的服务商独立评测，明确区分官方资料、编辑整理与尚未实测项目。",
+    "title": "微风网络 Breezenet 独立评测与资费核验（2026）",
+    "desc": "深入评测 微风网络 Breezenet 的套餐价格、流量配比、支持协议（VLESS/Shadowsocks/Trojan）、设备限制、AI 与流媒体情况及尚未核实项。",
+    "url": "review/breezenet/index.html",
+    "category": "独立评测"
+  },
+  {
+    "title": "飞猫云 独立评测与资费核验（2026）",
+    "desc": "深入评测 飞猫云 的套餐价格、流量配比、支持协议（Shadowsocks/V2Ray/Trojan）、设备限制、AI 与流媒体情况及尚未核实项。",
+    "url": "review/feimaoyun/index.html",
+    "category": "独立评测"
+  },
+  {
+    "title": "飞V 独立评测与资费核验（2026）",
+    "desc": "深入评测 飞V 的套餐价格、流量配比、支持协议（Trojan/V2Ray）、设备限制、AI 与流媒体情况及尚未核实项。",
+    "url": "review/feiv/index.html",
+    "category": "独立评测"
+  },
+  {
+    "title": "萤火虫（Firefly） 独立评测与资费核验（2026）",
+    "desc": "深入评测 萤火虫（Firefly） 的套餐价格、流量配比、支持协议（VLESS/Trojan）、设备限制、AI 与流媒体情况及尚未核实项。",
+    "url": "review/firefly/index.html",
+    "category": "独立评测"
+  },
+  {
+    "title": "闪跃 FlashLeap 独立评测与资费核验（2026）",
+    "desc": "深入评测 闪跃 FlashLeap 的套餐价格、流量配比、支持协议（Shadowsocks/Trojan/V2Ray）、设备限制、AI 与流媒体情况及尚未核实项。",
+    "url": "review/flashleap/index.html",
+    "category": "独立评测"
+  },
+  {
+    "title": "独立评测中心：14 家机场 17 项标准化核验报告",
+    "desc": "查看全部 14 家机场服务的独立评测，明确区分参考公开资料、编辑整理与尚未实测项目。",
     "url": "review/index.html",
     "category": "独立评测"
   },
   {
-    "title": "IVPN 独立评测与官方资费核验（2026）",
-    "desc": "深入评测 IVPN 的官方套餐价格、WireGuard 与混淆协议支持、设备限制、AI 与流媒体情况，明确区分官方资料与尚未核实项。",
-    "url": "review/ivpn/index.html",
+    "title": "跨界 独立评测与资费核验（2026）",
+    "desc": "深入评测 跨界 的套餐价格、流量配比、支持协议（Shadowsocks/Trojan）、设备限制、AI 与流媒体情况及尚未核实项。",
+    "url": "review/kuajie/index.html",
     "category": "独立评测"
   },
   {
-    "title": "Mullvad VPN 独立评测与官方资费核验（2026）",
-    "desc": "深入评测 Mullvad VPN 的官方套餐价格、WireGuard 与混淆协议支持、设备限制、AI 与流媒体情况，明确区分官方资料与尚未核实项。",
-    "url": "review/mullvad-vpn/index.html",
+    "title": "梯子云 LadderCloud 独立评测与资费核验（2026）",
+    "desc": "深入评测 梯子云 LadderCloud 的套餐价格、流量配比、支持协议（Shadowsocks/Trojan/V2Ray）、设备限制、AI 与流媒体情况及尚未核实项。",
+    "url": "review/laddercloud/index.html",
     "category": "独立评测"
   },
   {
-    "title": "Proton VPN 独立评测与官方资费核验（2026）",
-    "desc": "深入评测 Proton VPN 的官方套餐价格、WireGuard 与混淆协议支持、设备限制、AI 与流媒体情况，明确区分官方资料与尚未核实项。",
-    "url": "review/proton-vpn/index.html",
+    "title": "灵动云 独立评测与资费核验（2026）",
+    "desc": "深入评测 灵动云 的套餐价格、流量配比、支持协议（Trojan/Shadowsocks）、设备限制、AI 与流媒体情况及尚未核实项。",
+    "url": "review/lingdongcloud/index.html",
     "category": "独立评测"
   },
   {
-    "title": "Surfshark 独立评测与官方资费核验（2026）",
-    "desc": "深入评测 Surfshark 的官方套餐价格、WireGuard 与混淆协议支持、设备限制、AI 与流媒体情况，明确区分官方资料与尚未核实项。",
-    "url": "review/surfshark/index.html",
+    "title": "灵猫 独立评测与资费核验（2026）",
+    "desc": "深入评测 灵猫 的套餐价格、流量配比、支持协议（V2Ray/Shadowsocks）、设备限制、AI 与流媒体情况及尚未核实项。",
+    "url": "review/lingmao/index.html",
     "category": "独立评测"
   },
   {
-    "title": "Windscribe 独立评测与官方资费核验（2026）",
-    "desc": "深入评测 Windscribe 的官方套餐价格、WireGuard 与混淆协议支持、设备限制、AI 与流媒体情况，明确区分官方资料与尚未核实项。",
-    "url": "review/windscribe/index.html",
+    "title": "暮光网络 独立评测与资费核验（2026）",
+    "desc": "深入评测 暮光网络 的套餐价格、流量配比、支持协议（VLESS/Shadowsocks）、设备限制、AI 与流媒体情况及尚未核实项。",
+    "url": "review/muguang/index.html",
+    "category": "独立评测"
+  },
+  {
+    "title": "全球云 独立评测与资费核验（2026）",
+    "desc": "深入评测 全球云 的套餐价格、流量配比、支持协议（VLESS/Trojan）、设备限制、AI 与流媒体情况及尚未核实项。",
+    "url": "review/quanqiuyun/index.html",
+    "category": "独立评测"
+  },
+  {
+    "title": "浪网 WaveNet 独立评测与资费核验（2026）",
+    "desc": "深入评测 浪网 WaveNet 的套餐价格、流量配比、支持协议（VLESS/Trojan）、设备限制、AI 与流媒体情况及尚未核实项。",
+    "url": "review/wavenet/index.html",
+    "category": "独立评测"
+  },
+  {
+    "title": "无忧 独立评测与资费核验（2026）",
+    "desc": "深入评测 无忧 的套餐价格、流量配比、支持协议（Shadowsocks/V2Ray）、设备限制、AI 与流媒体情况及尚未核实项。",
+    "url": "review/wuyou/index.html",
+    "category": "独立评测"
+  },
+  {
+    "title": "隐形人 独立评测与资费核验（2026）",
+    "desc": "深入评测 隐形人 的套餐价格、流量配比、支持协议（Shadowsocks/Trojan/Hysteria2）、设备限制、AI 与流媒体情况及尚未核实项。",
+    "url": "review/yinxingren/index.html",
     "category": "独立评测"
   }
 ];

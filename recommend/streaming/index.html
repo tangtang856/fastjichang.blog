@@ -3,20 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>流媒体解锁机场节点指南：原生 IP 识别与常见限制说明 | FastJichang</title>
-  <meta name="description" content="说明主流国际 VPN 官方关于流媒体支持的声明边界，科普原生 IP、广播 IP 与常见流媒体地区锁定机制。">
+  <title>流媒体解锁机场节点指南：Netflix 4K / Disney+ 参考说明与 IP 原理 | FastJichang</title>
+  <meta name="description" content="梳理参考资料中标明支持 Netflix 4K、Disney+、YouTube 4K 的服务商，并科普原生 IP 与广播 IP 的区别。">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://fastjichang.blog/recommend/streaming/">
   <link rel="icon" type="image/svg+xml" href="../../images/favicon.svg">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="FastJichang.blog">
   <meta property="og:locale" content="zh_CN">
-  <meta property="og:title" content="流媒体解锁机场节点指南：原生 IP 识别与常见限制说明 | FastJichang">
-  <meta property="og:description" content="说明主流国际 VPN 官方关于流媒体支持的声明边界，科普原生 IP、广播 IP 与常见流媒体地区锁定机制。">
+  <meta property="og:title" content="流媒体解锁机场节点指南：Netflix 4K / Disney+ 参考说明与 IP 原理 | FastJichang">
+  <meta property="og:description" content="梳理参考资料中标明支持 Netflix 4K、Disney+、YouTube 4K 的服务商，并科普原生 IP 与广播 IP 的区别。">
   <meta property="og:url" content="https://fastjichang.blog/recommend/streaming/">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="流媒体解锁机场节点指南：原生 IP 识别与常见限制说明 | FastJichang">
-  <meta name="twitter:description" content="说明主流国际 VPN 官方关于流媒体支持的声明边界，科普原生 IP、广播 IP 与常见流媒体地区锁定机制。">
+  <meta name="twitter:title" content="流媒体解锁机场节点指南：Netflix 4K / Disney+ 参考说明与 IP 原理 | FastJichang">
+  <meta name="twitter:description" content="梳理参考资料中标明支持 Netflix 4K、Disney+、YouTube 4K 的服务商，并科普原生 IP 与广播 IP 的区别。">
   <link rel="stylesheet" href="../../css/style.css">
   <script type="application/ld+json">
 {
@@ -85,83 +85,132 @@
     
         <section class="page-banner"><div class="container">
           <h1>流媒体与原生 IP 节点使用指南</h1>
-          <p>流媒体平台（如 Netflix、Disney+、YouTube 区域版权内容）会持续更新数据中心 IP 黑名单。因此“支持流媒体”永远需要结合官方声明与实时测试来看。</p>
+          <p>Netflix、Disney+ 等平台会持续更新机房 IP 封锁名单，因此在选购流媒体用途节点时，需要结合多地区备用出口与实时解锁测试来看。</p>
         </div></section>
         <section class="section"><div class="container">
           <div class="callout callout-info">
             <div class="callout-title">本场景选型要点</div>
             <ul style="margin-bottom:0;">
-              <li>Proton VPN 官方明确 Free 层不支持流媒体解锁，仅 Plus 付费层提供流媒体访问支持。</li>
-              <li>Mullvad 与 IVPN 明确将产品定位为隐私工具，不承诺流媒体跨区解锁能力。</li>
-              <li>由于流媒体平台封锁策略每周都在变化，本站不把任何未经实测的 4K 解锁宣传作为排名加分项。</li>
+              <li>微风网络、隐形人、闪跃 FlashLeap、跨界、浪网 WaveNet、灵猫、灵动云与全球云在参考资料中均标注支持 Netflix 4K / Disney+ / YouTube 4K。</li>
+              <li>飞V 主要面向轻量基础与 YouTube HD / Bilibili 港澳台等常规场景，并非重度 4K 流媒体定位。</li>
+              <li>由于流媒体解锁状态每日动态变化，本站将所有实时解锁结果诚实标注为尚未核实。</li>
             </ul>
           </div>
-          <h2>本场景参考服务商（已核实官方资料）</h2>
+          <h2>本场景参考服务商</h2>
           <div class="grid grid-3" style="margin-bottom:1.5rem;">
             <article class="card">
     <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:0.5rem;">
-      <h3 class="card-title" style="margin:0;"><a href="../../airport/proton-vpn/index.html">Proton VPN</a></h3>
-      <span class="badge badge-official">官方公开资料</span>
+      <h3 class="card-title" style="margin:0;"><a href="../../airport/breezenet/index.html">微风网络 Breezenet</a></h3>
+      <span class="badge badge-official">参考站公开资料</span>
     </div>
-    <p style="font-size:0.93rem; margin:0;">瑞士隐私生态团队推出的 VPN 服务，提供不限流量的永久免费基础层，以及覆盖 140+ 国家/地区的 Plus 付费方案与 Stealth 混淆协议。</p>
+    <p style="font-size:0.93rem; margin:0;">采用 IEPL/IPLC 专线架构的代理机场服务，支持 VLESS、Shadowsocks 与 Trojan 协议，起步 ¥8/月含 200GB 流量。</p>
     <dl class="spec-list">
-      <div class="spec-item"><dt>起步价格</dt><dd>免费起步 ($0)</dd></div>
-      <div class="spec-item"><dt>套餐流量</dt><dd>不限流量（以官方公平使用条款为准）</dd></div>
-      <div class="spec-item"><dt>支持协议</dt><dd>WireGuard / OpenVPN</dd></div>
-      <div class="spec-item"><dt>设备限制</dt><dd>免费版 1 台 / Plus 版 10 台设备</dd></div>
+      <div class="spec-item"><dt>起步价格</dt><dd>¥8/月起</dd></div>
+      <div class="spec-item"><dt>套餐流量</dt><dd>200 GB/月</dd></div>
+      <div class="spec-item"><dt>线路类型</dt><dd>IEPL/IPLC 专线</dd></div>
+      <div class="spec-item"><dt>设备限制</dt><dd>4–6 台设备</dd></div>
     </dl>
     <div class="pros-cons">
-      <div><strong>适合人群：</strong>希望先用免费不限流量版入门的新手、需要 10 台设备共享的长周期用户</div>
-      <div><strong>核心优点：</strong>少数提供不限流量永久免费层的正规商业 VPN，适合零成本验证基础功能</div>
-      <div><strong>注意事项：</strong>单月订阅价格（$9.99/月）明显高于 1 年/2 年预付方案</div>
+      <div><strong>支持协议：</strong>VLESS / Shadowsocks / Trojan</div>
+      <div><strong>核心优点：</strong>按参考资料月付起步 ¥8 即可获得 200GB 流量，标称每 GB 成本约 ¥0.040</div>
+      <div><strong>注意事项：</strong>入门版在促销高峰时段节点可能需要智能排队</div>
     </div>
     <div class="card-actions">
-      <a class="btn btn-primary btn-sm" href="../../review/proton-vpn/index.html">查看独立评测</a>
-      <a class="btn btn-secondary btn-sm" href="../../airport/proton-vpn/index.html">套餐与资料</a>
+      <a class="btn btn-primary btn-sm" href="../../review/breezenet/index.html">查看独立评测</a>
+      <a class="btn btn-secondary btn-sm" href="../../airport/breezenet/index.html">套餐资料</a>
+      <a class="btn btn-secondary btn-sm" href="https://edp01.breezenetaff.com/#/?code=h4GlIXwC" rel="nofollow sponsored noopener noreferrer" target="_blank">访问官网入口</a>
     </div>
   </article>
             <article class="card">
     <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:0.5rem;">
-      <h3 class="card-title" style="margin:0;"><a href="../../airport/surfshark/index.html">Surfshark</a></h3>
-      <span class="badge badge-official">官方公开资料</span>
+      <h3 class="card-title" style="margin:0;"><a href="../../airport/yinxingren/index.html">隐形人</a></h3>
+      <span class="badge badge-official">参考站公开资料</span>
     </div>
-    <p style="font-size:0.93rem; margin:0;">主打不限同时在线设备数与长周期低月均费率的国际 VPN 品牌，提供 Starter、One 与 One+ 三档安全订阅组合，全系支持 WireGuard。</p>
+    <p style="font-size:0.93rem; margin:0;">支持 Shadowsocks、Trojan 与新一代 Hysteria2 协议的 IEPL 纯专线机场，覆盖 5–8 台设备并针对 AI 与流媒体环境优化。</p>
     <dl class="spec-list">
-      <div class="spec-item"><dt>起步价格</dt><dd>$2.49/月起</dd></div>
-      <div class="spec-item"><dt>套餐流量</dt><dd>不限流量（以官方公平使用条款为准）</dd></div>
-      <div class="spec-item"><dt>支持协议</dt><dd>WireGuard / OpenVPN</dd></div>
-      <div class="spec-item"><dt>设备限制</dt><dd>不限同时在线设备数量</dd></div>
+      <div class="spec-item"><dt>起步价格</dt><dd>¥24/月起</dd></div>
+      <div class="spec-item"><dt>套餐流量</dt><dd>144 GB/月</dd></div>
+      <div class="spec-item"><dt>线路类型</dt><dd>IEPL 纯专线</dd></div>
+      <div class="spec-item"><dt>设备限制</dt><dd>5–8 台设备</dd></div>
     </dl>
     <div class="pros-cons">
-      <div><strong>适合人群：</strong>确定需要 1–2 年长周期且多设备共享的海外或跨境用户、注重图形客户端易用性的新手</div>
-      <div><strong>核心优点：</strong>全套餐不限同时连接设备数，多设备分摊成本较低</div>
-      <div><strong>注意事项：</strong>单月短付价格高达 $16+，对只想月付试用的用户极不友好</div>
+      <div><strong>支持协议：</strong>Shadowsocks / Trojan / Hysteria2</div>
+      <div><strong>核心优点：</strong>少见支持 Hysteria2 现代拥塞控制协议的 IEPL 纯专线服务，并发设备数达 5–8 台</div>
+      <div><strong>注意事项：</strong>起步价 ¥24/月高于普通公网中转机场，且无免费试用层</div>
     </div>
     <div class="card-actions">
-      <a class="btn btn-primary btn-sm" href="../../review/surfshark/index.html">查看独立评测</a>
-      <a class="btn btn-secondary btn-sm" href="../../airport/surfshark/index.html">套餐与资料</a>
+      <a class="btn btn-primary btn-sm" href="../../review/yinxingren/index.html">查看独立评测</a>
+      <a class="btn btn-secondary btn-sm" href="../../airport/yinxingren/index.html">套餐资料</a>
+      <a class="btn btn-secondary btn-sm" href="https://varnexa.invisibleaff.com/#/?code=5BkMj6bD" rel="nofollow sponsored noopener noreferrer" target="_blank">访问官网入口</a>
     </div>
   </article>
             <article class="card">
     <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:0.5rem;">
-      <h3 class="card-title" style="margin:0;"><a href="../../airport/windscribe/index.html">Windscribe</a></h3>
-      <span class="badge badge-official">官方公开资料</span>
+      <h3 class="card-title" style="margin:0;"><a href="../../airport/flashleap/index.html">闪跃 FlashLeap</a></h3>
+      <span class="badge badge-official">参考站公开资料</span>
     </div>
-    <p style="font-size:0.93rem; margin:0;">加拿大隐私工具服务商，拥有业内少见的 10GB/月免费额度（确认邮箱后）、不限同时连接设备数，以及 $1/地区的 Build-A-Plan 灵活定制套餐。</p>
+    <p style="font-size:0.93rem; margin:0;">主打 IPLC 纯专线传输的高速机场，支持 Shadowsocks、Trojan 与 V2Ray，纯专线入门版 ¥24/月起含 150GB 流量。</p>
     <dl class="spec-list">
-      <div class="spec-item"><dt>起步价格</dt><dd>免费起步 ($0)</dd></div>
-      <div class="spec-item"><dt>套餐流量</dt><dd>10 GB/月</dd></div>
-      <div class="spec-item"><dt>支持协议</dt><dd>WireGuard / OpenVPN</dd></div>
-      <div class="spec-item"><dt>设备限制</dt><dd>不限同时在线设备数量</dd></div>
+      <div class="spec-item"><dt>起步价格</dt><dd>¥24/月起</dd></div>
+      <div class="spec-item"><dt>套餐流量</dt><dd>150 GB/月</dd></div>
+      <div class="spec-item"><dt>线路类型</dt><dd>IPLC 纯专线</dd></div>
+      <div class="spec-item"><dt>设备限制</dt><dd>4–6 台设备</dd></div>
     </dl>
     <div class="pros-cons">
-      <div><strong>适合人群：</strong>多设备同时在线用户、仅需要 1–2 个固定国家节点的低预算用户</div>
-      <div><strong>核心优点：</strong>不限制同时连接设备数，适合多终端家庭或工作室场景</div>
-      <div><strong>注意事项：</strong>Build-A-Plan 不支持临时端口转发，且导出配置仅限已购地区</div>
+      <div><strong>支持协议：</strong>Shadowsocks / Trojan / V2Ray</div>
+      <div><strong>核心优点：</strong>IPLC 纯专线入门版即提供 150GB/月（¥0.160/GB），且支持多协议切换</div>
+      <div><strong>注意事项：</strong>热门活动期间部分节点可能较为紧俏</div>
     </div>
     <div class="card-actions">
-      <a class="btn btn-primary btn-sm" href="../../review/windscribe/index.html">查看独立评测</a>
-      <a class="btn btn-secondary btn-sm" href="../../airport/windscribe/index.html">套餐与资料</a>
+      <a class="btn btn-primary btn-sm" href="../../review/flashleap/index.html">查看独立评测</a>
+      <a class="btn btn-secondary btn-sm" href="../../airport/flashleap/index.html">套餐资料</a>
+      <a class="btn btn-secondary btn-sm" href="https://vip02.flashleapaff.com/#/?code=8ZIV6HQ3" rel="nofollow sponsored noopener noreferrer" target="_blank">访问官网入口</a>
+    </div>
+  </article>
+            <article class="card">
+    <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:0.5rem;">
+      <h3 class="card-title" style="margin:0;"><a href="../../airport/kuajie/index.html">跨界</a></h3>
+      <span class="badge badge-official">参考站公开资料</span>
+    </div>
+    <p style="font-size:0.93rem; margin:0;">采用全专线架构的代理机场服务（部分页面称跨界云），支持 Shadowsocks 与 Trojan 协议，基础月付 ¥20/月含 120GB。</p>
+    <dl class="spec-list">
+      <div class="spec-item"><dt>起步价格</dt><dd>¥20/月起</dd></div>
+      <div class="spec-item"><dt>套餐流量</dt><dd>120 GB/月</dd></div>
+      <div class="spec-item"><dt>线路类型</dt><dd>全专线架构</dd></div>
+      <div class="spec-item"><dt>设备限制</dt><dd>4–6 台设备</dd></div>
+    </dl>
+    <div class="pros-cons">
+      <div><strong>支持协议：</strong>Shadowsocks / Trojan</div>
+      <div><strong>核心优点：</strong>全专线架构起步价 ¥20/月（120GB），同时支持 Shadowsocks 与 Trojan</div>
+      <div><strong>注意事项：</strong>部分热门月付套餐偶有售罄需等待补货</div>
+    </div>
+    <div class="card-actions">
+      <a class="btn btn-primary btn-sm" href="../../review/kuajie/index.html">查看独立评测</a>
+      <a class="btn btn-secondary btn-sm" href="../../airport/kuajie/index.html">套餐资料</a>
+      <a class="btn btn-secondary btn-sm" href="https://vip02.kuajieaff.com/#/?code=gUdHVaoC" rel="nofollow sponsored noopener noreferrer" target="_blank">访问官网入口</a>
+    </div>
+  </article>
+            <article class="card">
+    <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:0.5rem;">
+      <h3 class="card-title" style="margin:0;"><a href="../../airport/wavenet/index.html">浪网 WaveNet</a></h3>
+      <span class="badge badge-official">参考站公开资料</span>
+    </div>
+    <p style="font-size:0.93rem; margin:0;">主打自研客户端优化线路与 VLESS / Trojan 协议的高端梯子服务，月付 ¥30/月起含 150GB 流量，最高支持 8 台并发设备。</p>
+    <dl class="spec-list">
+      <div class="spec-item"><dt>起步价格</dt><dd>¥30/月起</dd></div>
+      <div class="spec-item"><dt>套餐流量</dt><dd>150 GB/月</dd></div>
+      <div class="spec-item"><dt>线路类型</dt><dd>自研客户端优化线路</dd></div>
+      <div class="spec-item"><dt>设备限制</dt><dd>5–8 台设备</dd></div>
+    </dl>
+    <div class="pros-cons">
+      <div><strong>支持协议：</strong>VLESS / Trojan</div>
+      <div><strong>核心优点：</strong>提供自研客户端与 VLESS/Trojan 现代协议，新手上手门槛低</div>
+      <div><strong>注意事项：</strong>月付起步 ¥30 处于偏高价位，面向预算更充裕的进阶用户</div>
+    </div>
+    <div class="card-actions">
+      <a class="btn btn-primary btn-sm" href="../../review/wavenet/index.html">查看独立评测</a>
+      <a class="btn btn-secondary btn-sm" href="../../airport/wavenet/index.html">套餐资料</a>
+      <a class="btn btn-secondary btn-sm" href="https://varnexa.wavenetaff.com/#/?code=8fwQQBdy" rel="nofollow sponsored noopener noreferrer" target="_blank">访问官网入口</a>
     </div>
   </article>
           </div>
@@ -169,7 +218,7 @@
             <h3>延伸阅读与下一步</h3>
             <div style="display:flex; flex-wrap:wrap; gap:0.75rem;">
               <a class="btn btn-secondary btn-sm" href="../../glossary/native-ip-streaming/index.html">了解原生 IP 与广播 IP 区别</a>
-              <a class="btn btn-secondary btn-sm" href="../../review/proton-vpn/index.html">查看 Proton VPN 独立评测</a>
+              <a class="btn btn-secondary btn-sm" href="../../compare/index.html">打开横向对比工具</a>
             </div>
           </div>
         </div></section>
