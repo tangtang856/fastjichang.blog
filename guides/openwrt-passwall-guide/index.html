@@ -115,11 +115,11 @@
             <p>已刷入包含 PassWall 插件的 OpenWrt 路由器，确认路由器系统时间已通过 NTP 准确校准。</p>
 
             <h2 id="steps">二、详细配置步骤</h2>
-            <ol>
-              <li>登录 OpenWrt 管理后台，进入“服务 → PassWall → 节点订阅”，点击“添加”填入机场订阅 URL。</li>
-              <li>保存并点击“手动订阅”，在节点列表中确认各节点均已正常解析，同时检查硬件芯片算力是否足以支撑加密转发。</li>
-              <li>进入“基本设置”，将 TCP/UDP 默认节点设为稳定中转或专线节点，分流模式建议选 <strong>中国列表以外（GFWList / ChinaList 组合）</strong>。</li>
-              <li>在“DNS”页签选择安全的远程加密解析或 ChinaDNS-NG 组合，保存应用并观察运行状态指示灯全绿。</li>
+            <ol class="step-timeline">
+              <li data-step="01">登录 OpenWrt 管理后台，进入“服务 → PassWall → 节点订阅”，点击“添加”填入机场订阅 URL。</li>
+              <li data-step="02">保存并点击“手动订阅”，在节点列表中确认各节点均已正常解析，同时检查硬件芯片算力是否足以支撑加密转发。</li>
+              <li data-step="03">进入“基本设置”，将 TCP/UDP 默认节点设为稳定中转或专线节点，分流模式建议选 <strong>中国列表以外（GFWList / ChinaList 组合）</strong>。</li>
+              <li data-step="04">在“DNS”页签选择安全的远程加密解析或 ChinaDNS-NG 组合，保存应用并观察运行状态指示灯全绿。</li>
             </ol>
 
             <h2 id="verify">三、验证配置是否生效</h2>

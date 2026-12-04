@@ -115,11 +115,11 @@
             <p>电脑和游戏主机连接到同一个家庭路由器 Wi-Fi，电脑运行支持“允许局域网”的桌面代理客户端。</p>
 
             <h2 id="steps">二、详细配置步骤</h2>
-            <ol>
-              <li>在电脑代理客户端主设置中开启 <strong>允许局域网连接（Allow LAN）</strong>，记下客户端监听的 HTTP 端口（如 7890）。</li>
-              <li>在电脑命令行执行 <code>ipconfig</code>（Win）或 <code>ifconfig</code>（Mac），查看电脑当前的局域网 IP（例如 <code>192.168.1.105</code>）。</li>
-              <li>在 Switch 或 PS5 的“网络设置 → 编辑当前 Wi-Fi → 代理服务器”中选择“使用”，服务器填电脑 IP <code>192.168.1.105</code>、端口填 <code>7890</code>。</li>
-              <li>保存设置后进行主机网络测试；Steam 桌面客户端则在设置或电脑全局/规则分流下使用网页代理访问社区商店。</li>
+            <ol class="step-timeline">
+              <li data-step="01">在电脑代理客户端主设置中开启 <strong>允许局域网连接（Allow LAN）</strong>，记下客户端监听的 HTTP 端口（如 7890）。</li>
+              <li data-step="02">在电脑命令行执行 <code>ipconfig</code>（Win）或 <code>ifconfig</code>（Mac），查看电脑当前的局域网 IP（例如 <code>192.168.1.105</code>）。</li>
+              <li data-step="03">在 Switch 或 PS5 的“网络设置 → 编辑当前 Wi-Fi → 代理服务器”中选择“使用”，服务器填电脑 IP <code>192.168.1.105</code>、端口填 <code>7890</code>。</li>
+              <li data-step="04">保存设置后进行主机网络测试；Steam 桌面客户端则在设置或电脑全局/规则分流下使用网页代理访问社区商店。</li>
             </ol>
 
             <h2 id="verify">三、验证配置是否生效</h2>

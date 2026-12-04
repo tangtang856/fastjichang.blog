@@ -115,11 +115,11 @@
             <p>熟悉如何进入客户端的配置编辑或 DNS 设置面板。</p>
 
             <h2 id="steps">二、详细配置步骤</h2>
-            <ol>
-              <li><strong>理解差异</strong>：<code>fake-ip</code> 接到域名请求立刻秒回一个虚拟保留 IP（198.18.x.x）并把域名直接传给远端节点解析，响应极快；<code>redir-host</code> 则先在本地等待真实 IP 解析完成再比对 IP 规则。</li>
-              <li><strong>日常默认选 Fake-IP</strong>：浏览器、视频、AI 网页浏览首选 Fake-IP，能明显降低首屏解析延迟并彻底避免本地 DNS 污染。</li>
-              <li><strong>遇到兼容问题切 Redir-Host</strong>：当某些内网客户端、企业 VPN 客户端或 P2P 工具不认识 198.18.x.x 假地址时，可在配置里改用 Redir-Host（或把特定域名加入 <code>fake-ip-filter</code>）。</li>
-              <li>切换模式保存后，务必在客户端清理 Fake-IP 缓存并重启浏览器，防止旧虚拟 IP 残留。</li>
+            <ol class="step-timeline">
+              <li data-step="01"><strong>理解差异</strong>：<code>fake-ip</code> 接到域名请求立刻秒回一个虚拟保留 IP（198.18.x.x）并把域名直接传给远端节点解析，响应极快；<code>redir-host</code> 则先在本地等待真实 IP 解析完成再比对 IP 规则。</li>
+              <li data-step="02"><strong>日常默认选 Fake-IP</strong>：浏览器、视频、AI 网页浏览首选 Fake-IP，能明显降低首屏解析延迟并彻底避免本地 DNS 污染。</li>
+              <li data-step="03"><strong>遇到兼容问题切 Redir-Host</strong>：当某些内网客户端、企业 VPN 客户端或 P2P 工具不认识 198.18.x.x 假地址时，可在配置里改用 Redir-Host（或把特定域名加入 <code>fake-ip-filter</code>）。</li>
+              <li data-step="04">切换模式保存后，务必在客户端清理 Fake-IP 缓存并重启浏览器，防止旧虚拟 IP 残留。</li>
             </ol>
 
             <h2 id="verify">三、验证配置是否生效</h2>

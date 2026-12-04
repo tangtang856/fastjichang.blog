@@ -115,11 +115,11 @@
             <p>了解自己客户端使用的是 Clash 内核还是 sing-box，确认需要修改的覆写或自定义 DNS 位置。</p>
 
             <h2 id="steps">二、详细配置步骤</h2>
-            <ol>
-              <li>区分两类解析需求：<strong>国内直连域名</strong>需交由国内公共 DNS（如 223.5.5.5 或 doh.pub）解析，保证就近 CDN 速度；<strong>海外域名</strong>交由远程代理通道或海外 DoH 解析。</li>
-              <li>在 Clash 配置的 <code>dns.enable: true</code> 下，将国内解析组填入 <code>default-nameserver</code> 与 <code>direct-nameserver</code>，海外加密 DNS（如 <code>https://dns.google/dns-query</code>）填入 <code>nameserver</code> 或 <code>proxy-server-nameserver</code>。</li>
-              <li>避免把海外 DoH 域名反过来当作机场服务器域名的解析器而产生鸡生蛋死循环（<code>proxy-server-nameserver</code> 必须用国内/直连可解析的地址）。</li>
-              <li>开启后关闭浏览器多余的自定义 DoH，统一由客户端接管解析。</li>
+            <ol class="step-timeline">
+              <li data-step="01">区分两类解析需求：<strong>国内直连域名</strong>需交由国内公共 DNS（如 223.5.5.5 或 doh.pub）解析，保证就近 CDN 速度；<strong>海外域名</strong>交由远程代理通道或海外 DoH 解析。</li>
+              <li data-step="02">在 Clash 配置的 <code>dns.enable: true</code> 下，将国内解析组填入 <code>default-nameserver</code> 与 <code>direct-nameserver</code>，海外加密 DNS（如 <code>https://dns.google/dns-query</code>）填入 <code>nameserver</code> 或 <code>proxy-server-nameserver</code>。</li>
+              <li data-step="03">避免把海外 DoH 域名反过来当作机场服务器域名的解析器而产生鸡生蛋死循环（<code>proxy-server-nameserver</code> 必须用国内/直连可解析的地址）。</li>
+              <li data-step="04">开启后关闭浏览器多余的自定义 DoH，统一由客户端接管解析。</li>
             </ol>
 
             <h2 id="verify">三、验证配置是否生效</h2>

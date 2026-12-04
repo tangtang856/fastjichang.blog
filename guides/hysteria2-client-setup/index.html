@@ -115,11 +115,11 @@
             <p>准备支持 Hysteria2 的机场订阅（如本站收录的<a href="../../review/yinxingren/index.html">隐形人</a>），以及 Mihomo / sing-box / 最新版 Shadowrocket 客户端。</p>
 
             <h2 id="steps">二、详细配置步骤</h2>
-            <ol>
-              <li>确认桌面端 Clash 内核版本已切换为 <strong>Mihomo（Clash.Meta）</strong>，或移动端已更新到支持 Hysteria2 的最新版本。</li>
-              <li>导入订阅后在节点列表中识别协议标签为 <code>hysteria2</code> 的节点；若客户端提示不支持该协议，请升级客户端核心。</li>
-              <li>在客户端设置中检查是否误禁用了 <strong>UDP 转发</strong>（Hysteria2 完全依赖 UDP，禁用 UDP 会导致节点无法使用）。</li>
-              <li>如自建或微调配置，按真实宽带上限合理填写 <code>up</code>/<code>down</code> 速率（一般机场订阅已自动下发合适配置，无需手动改动）。</li>
+            <ol class="step-timeline">
+              <li data-step="01">确认桌面端 Clash 内核版本已切换为 <strong>Mihomo（Clash.Meta）</strong>，或移动端已更新到支持 Hysteria2 的最新版本。</li>
+              <li data-step="02">导入订阅后在节点列表中识别协议标签为 <code>hysteria2</code> 的节点；若客户端提示不支持该协议，请升级客户端核心。</li>
+              <li data-step="03">在客户端设置中检查是否误禁用了 <strong>UDP 转发</strong>（Hysteria2 完全依赖 UDP，禁用 UDP 会导致节点无法使用）。</li>
+              <li data-step="04">如自建或微调配置，按真实宽带上限合理填写 <code>up</code>/<code>down</code> 速率（一般机场订阅已自动下发合适配置，无需手动改动）。</li>
             </ol>
 
             <h2 id="verify">三、验证配置是否生效</h2>

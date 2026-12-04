@@ -115,11 +115,11 @@
             <p>确认发行版桌面环境（GNOME / KDE Plasma / Wayland），准备开源 Linux 客户端 AppImage 或包管理器安装源。</p>
 
             <h2 id="steps">二、详细配置步骤</h2>
-            <ol>
-              <li>安装支持 Linux 桌面的客户端（如 Clash Verge Rev Linux 版或 NekoRay），赋予可执行权限或通过发行版软件仓库安装。</li>
-              <li>导入机场订阅并切换为 Rule 模式，在 GNOME“设置 → 网络 → 网络代理”查看是否已自动填入 127.0.0.1 端口。</li>
-              <li>如需接管全部终端命令与容器流量，开启 TUN 模式（Linux 下通常需要输入 sudo 密码授予 <code>cap_net_admin</code> 权限）。</li>
-              <li>若仅给终端临时走代理，可在 <code>~/.bashrc</code> 或 <code>~/.zshrc</code> 添加别名函数按需开关环境变量。</li>
+            <ol class="step-timeline">
+              <li data-step="01">安装支持 Linux 桌面的客户端（如 Clash Verge Rev Linux 版或 NekoRay），赋予可执行权限或通过发行版软件仓库安装。</li>
+              <li data-step="02">导入机场订阅并切换为 Rule 模式，在 GNOME“设置 → 网络 → 网络代理”查看是否已自动填入 127.0.0.1 端口。</li>
+              <li data-step="03">如需接管全部终端命令与容器流量，开启 TUN 模式（Linux 下通常需要输入 sudo 密码授予 <code>cap_net_admin</code> 权限）。</li>
+              <li data-step="04">若仅给终端临时走代理，可在 <code>~/.bashrc</code> 或 <code>~/.zshrc</code> 添加别名函数按需开关环境变量。</li>
             </ol>
 
             <h2 id="verify">三、验证配置是否生效</h2>

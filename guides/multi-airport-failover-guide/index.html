@@ -115,11 +115,11 @@
             <p>两条不同服务商的订阅链接（例如主力专线机场 + 备用不限时机场），客户端支持 Mihomo `proxy-providers` 语法。</p>
 
             <h2 id="steps">二、详细配置步骤</h2>
-            <ol>
-              <li>在本地配置文件的 <code>proxy-providers</code> 区块分别定义 <code>main-airport</code> 与 <code>backup-airport</code>，各自填入对应订阅链接与健康检查 URL。</li>
-              <li>在 <code>proxy-groups</code> 创建一个 <code>type: fallback</code> 的策略组，按顺序把主力组放在第一位、备用机场放在第二位。</li>
-              <li>设置健康检查参数（如 <code>interval: 300</code> 秒，测试 URL 返回 204 状态），当主力节点全部超时无响应时，策略组会自动切入备用机场。</li>
-              <li>将 <code>Rule</code> 中的默认代理出口指向这个新建的自动容灾策略组。</li>
+            <ol class="step-timeline">
+              <li data-step="01">在本地配置文件的 <code>proxy-providers</code> 区块分别定义 <code>main-airport</code> 与 <code>backup-airport</code>，各自填入对应订阅链接与健康检查 URL。</li>
+              <li data-step="02">在 <code>proxy-groups</code> 创建一个 <code>type: fallback</code> 的策略组，按顺序把主力组放在第一位、备用机场放在第二位。</li>
+              <li data-step="03">设置健康检查参数（如 <code>interval: 300</code> 秒，测试 URL 返回 204 状态），当主力节点全部超时无响应时，策略组会自动切入备用机场。</li>
+              <li data-step="04">将 <code>Rule</code> 中的默认代理出口指向这个新建的自动容灾策略组。</li>
             </ol>
 
             <h2 id="verify">三、验证配置是否生效</h2>

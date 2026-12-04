@@ -115,11 +115,11 @@
             <p>明确本地客户端的混合代理端口号（例如 `127.0.0.1:7890`），并注意区分原生工具与虚拟机/守护进程。</p>
 
             <h2 id="steps">二、详细配置步骤</h2>
-            <ol>
-              <li><strong>Node.js (npm / pnpm)</strong>：临时使用时可在命令前传环境变量 <code>HTTPS_PROXY=http://127.0.0.1:7890 npm install</code>，也可写入局部项目 <code>.npmrc</code>。</li>
-              <li><strong>Python (pip)</strong>：支持单次传入参数 <code>pip install 包名 --proxy http://127.0.0.1:7890</code>，无需污染全局。</li>
-              <li><strong>Docker Desktop (Win/Mac)</strong>：打开图形设置 Settings → Resources → Proxies，填入客户端地址即可。</li>
-              <li><strong>Linux Docker Daemon</strong>：Docker pull 由后台 <code>dockerd</code> 执行，不读用户 shell 环境变量，需在 <code>/etc/systemd/system/docker.service.d/http-proxy.conf</code> 配置后执行 <code>systemctl daemon-reload && systemctl restart docker</code>。</li>
+            <ol class="step-timeline">
+              <li data-step="01"><strong>Node.js (npm / pnpm)</strong>：临时使用时可在命令前传环境变量 <code>HTTPS_PROXY=http://127.0.0.1:7890 npm install</code>，也可写入局部项目 <code>.npmrc</code>。</li>
+              <li data-step="02"><strong>Python (pip)</strong>：支持单次传入参数 <code>pip install 包名 --proxy http://127.0.0.1:7890</code>，无需污染全局。</li>
+              <li data-step="03"><strong>Docker Desktop (Win/Mac)</strong>：打开图形设置 Settings → Resources → Proxies，填入客户端地址即可。</li>
+              <li data-step="04"><strong>Linux Docker Daemon</strong>：Docker pull 由后台 <code>dockerd</code> 执行，不读用户 shell 环境变量，需在 <code>/etc/systemd/system/docker.service.d/http-proxy.conf</code> 配置后执行 <code>systemctl daemon-reload && systemctl restart docker</code>。</li>
             </ol>
 
             <h2 id="verify">三、验证配置是否生效</h2>

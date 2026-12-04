@@ -115,11 +115,11 @@
             <p>已连上待测试节点，且测试期间关闭本地 BT、云盘同步等大流量后台软件。</p>
 
             <h2 id="steps">二、详细配置步骤</h2>
-            <ol>
-              <li><strong>第一步：分时段采样</strong>。分别在白天非高峰（14:00）与晚高峰拥堵时段（21:00–22:30）各测一次，只测白天没有任何参考意义。</li>
-              <li><strong>第二步：测真连接延迟</strong>。在客户端运行 URL-Test（实际发起 HTTPS 握手），忽略纯 ICMP Ping（中转机场的 Ping 往往只是到国内入口的延迟）。</li>
-              <li><strong>第三步：测单线程真实下载</strong>。打开测速网站并将并发模式切换为 <strong>Single（单线程）</strong>，看单连接吞吐与抖动曲线是否平滑无断崖下跌。</li>
-              <li><strong>第四步：测连续丢包与流媒体/AI 连通</strong>。打开实际要用的 4K 视频或 AI 网页操作 5 分钟，观察缓冲进度条与是否出现频繁验证。</li>
+            <ol class="step-timeline">
+              <li data-step="01"><strong>第一步：分时段采样</strong>。分别在白天非高峰（14:00）与晚高峰拥堵时段（21:00–22:30）各测一次，只测白天没有任何参考意义。</li>
+              <li data-step="02"><strong>第二步：测真连接延迟</strong>。在客户端运行 URL-Test（实际发起 HTTPS 握手），忽略纯 ICMP Ping（中转机场的 Ping 往往只是到国内入口的延迟）。</li>
+              <li data-step="03"><strong>第三步：测单线程真实下载</strong>。打开测速网站并将并发模式切换为 <strong>Single（单线程）</strong>，看单连接吞吐与抖动曲线是否平滑无断崖下跌。</li>
+              <li data-step="04"><strong>第四步：测连续丢包与流媒体/AI 连通</strong>。打开实际要用的 4K 视频或 AI 网页操作 5 分钟，观察缓冲进度条与是否出现频繁验证。</li>
             </ol>
 
             <h2 id="verify">三、验证配置是否生效</h2>

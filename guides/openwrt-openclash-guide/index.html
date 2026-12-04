@@ -115,11 +115,11 @@
             <p>已安装 OpenClash 的 OpenWrt 设备，内存建议 256MB 以上（加载大型 Rule-Set 需要足够内存）。</p>
 
             <h2 id="steps">二、详细配置步骤</h2>
-            <ol>
-              <li>进入“服务 → OpenClash → 全局设置 → 模式设置”，新手优先选择 <strong>Fake-IP（增强）</strong> 模式以获得更快的 DNS 响应。</li>
-              <li>若家中存在 NAS 远程唤醒、BT 下载机或特殊物联网设备受 Fake-IP 段（198.18.0.1/16）影响，可切换回 <strong>Redir-Host</strong>。</li>
-              <li>在“配置订阅”中添加机场 Clash 订阅地址并打开覆写开关以同步最新 Geo 数据库。</li>
-              <li>在“插件设置 → 版本更新”确认已使用 Mihomo（Meta）内核，最后点击启动 OpenClash。</li>
+            <ol class="step-timeline">
+              <li data-step="01">进入“服务 → OpenClash → 全局设置 → 模式设置”，新手优先选择 <strong>Fake-IP（增强）</strong> 模式以获得更快的 DNS 响应。</li>
+              <li data-step="02">若家中存在 NAS 远程唤醒、BT 下载机或特殊物联网设备受 Fake-IP 段（198.18.0.1/16）影响，可切换回 <strong>Redir-Host</strong>。</li>
+              <li data-step="03">在“配置订阅”中添加机场 Clash 订阅地址并打开覆写开关以同步最新 Geo 数据库。</li>
+              <li data-step="04">在“插件设置 → 版本更新”确认已使用 Mihomo（Meta）内核，最后点击启动 OpenClash。</li>
             </ol>
 
             <h2 id="verify">三、验证配置是否生效</h2>

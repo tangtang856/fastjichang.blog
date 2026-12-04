@@ -115,11 +115,11 @@
             <p>准备一条有效机场订阅链接，并确认从开源项目官方 Release 获取 Windows 安装包（建议核对 SHA256），同时关闭其他残留网游加速器的虚拟网卡以免路由冲突。</p>
 
             <h2 id="steps">二、详细配置步骤</h2>
-            <ol>
-              <li>安装桌面端代理软件（如 Clash Verge Rev 或 v2rayN）并右键以常规用户或管理员权限启动。</li>
-              <li>进入“订阅 / Profiles”标签页粘贴服务商后台复制的订阅 URL 并拉取配置文件，确认系统时间误差在 90 秒以内。</li>
-              <li>将出站模式设为 <strong>Rule（规则分流）</strong>，日常网页浏览可直接开启“系统代理”。</li>
-              <li>若命令行（Git、npm、PowerShell）或桌面应用不走系统代理，请开启 <strong>TUN 模式</strong> 并检查内置 DNS 防泄露选项。</li>
+            <ol class="step-timeline">
+              <li data-step="01">安装桌面端代理软件（如 Clash Verge Rev 或 v2rayN）并右键以常规用户或管理员权限启动。</li>
+              <li data-step="02">进入“订阅 / Profiles”标签页粘贴服务商后台复制的订阅 URL 并拉取配置文件，确认系统时间误差在 90 秒以内。</li>
+              <li data-step="03">将出站模式设为 <strong>Rule（规则分流）</strong>，日常网页浏览可直接开启“系统代理”。</li>
+              <li data-step="04">若命令行（Git、npm、PowerShell）或桌面应用不走系统代理，请开启 <strong>TUN 模式</strong> 并检查内置 DNS 防泄露选项。</li>
             </ol>
 
             <h2 id="verify">三、验证配置是否生效</h2>

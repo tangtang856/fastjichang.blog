@@ -115,11 +115,11 @@
             <p>一款支持“覆写（Override / Mixin / Script）”功能的客户端（如 Clash Verge Rev、Stash）。</p>
 
             <h2 id="steps">二、详细配置步骤</h2>
-            <ol>
-              <li>明确需要新增的域名与动作：公司内网域名设为 <code>DIRECT</code>（直连）；特定 AI 域名指向指定地区策略组（如 <code>AI 节点</code>）。</li>
-              <li>在 Clash Verge Rev 的“订阅”页面右键目标订阅，选择“编辑扩展脚本 / 扩展覆写规则（Merge / Script）”。</li>
-              <li>使用规则前插（<code>prepend-rules</code>）把自定义规则插入到规则列表最顶部，例如 <code>DOMAIN-SUFFIX,mycompany.internal,DIRECT</code>。</li>
-              <li>保存并刷新生效后，即便以后每天自动更新机场订阅，你的自定义规则依然会持久保留在最前面优先匹配。</li>
+            <ol class="step-timeline">
+              <li data-step="01">明确需要新增的域名与动作：公司内网域名设为 <code>DIRECT</code>（直连）；特定 AI 域名指向指定地区策略组（如 <code>AI 节点</code>）。</li>
+              <li data-step="02">在 Clash Verge Rev 的“订阅”页面右键目标订阅，选择“编辑扩展脚本 / 扩展覆写规则（Merge / Script）”。</li>
+              <li data-step="03">使用规则前插（<code>prepend-rules</code>）把自定义规则插入到规则列表最顶部，例如 <code>DOMAIN-SUFFIX,mycompany.internal,DIRECT</code>。</li>
+              <li data-step="04">保存并刷新生效后，即便以后每天自动更新机场订阅，你的自定义规则依然会持久保留在最前面优先匹配。</li>
             </ol>
 
             <h2 id="verify">三、验证配置是否生效</h2>
