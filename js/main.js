@@ -87,8 +87,82 @@
     });
   }
   document.addEventListener("keydown", function (e) {
-    if (e.key === "Escape") closeSearch();
+    if (e.key === "Escape") {
+      closeSearch();
+      closeContact();
+    }
   });
+
+  // Contact Us modal & clipboard copy
+  var contactModal = document.getElementById("contact-modal");
+  var contactOpenBtn = document.getElementById("contact-open-btn");
+  var contactCloseBtn = document.getElementById("contact-close-btn");
+
+  function openContact() {
+    if (!contactModal) return;
+    closeSearch();
+    contactModal.classList.add("is-open");
+  }
+
+  function closeContact() {
+    if (!contactModal) return;
+    contactModal.classList.remove("is-open");
+  }
+
+  if (contactOpenBtn) {
+    contactOpenBtn.addEventListener("click", openContact);
+  }
+  if (contactCloseBtn) {
+    contactCloseBtn.addEventListener("click", closeContact);
+  }
+  if (contactModal) {
+    contactModal.addEventListener("click", function (e) {
+      if (e.target === contactModal) closeContact();
+    });
+  }
+
+  function copyText(text, btn) {
+    function markDone() {
+      var orig = btn.getAttribute("data-orig-label") || btn.textContent;
+      btn.setAttribute("data-orig-label", orig);
+      btn.textContent = "已复制 ✓";
+      btn.classList.add("is-copied");
+      setTimeout(function () {
+        btn.textContent = orig;
+        btn.classList.remove("is-copied");
+      }, 1800);
+    }
+
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(markDone).catch(fallbackCopy);
+    } else {
+      fallbackCopy();
+    }
+
+    function fallbackCopy() {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        markDone();
+      } catch (err) {}
+      document.body.removeChild(ta);
+    }
+  }
+
+  var copyButtons = document.querySelectorAll(".contact-copy-btn");
+  for (var i = 0; i < copyButtons.length; i++) {
+    (function (btn) {
+      btn.addEventListener("click", function () {
+        var text = btn.getAttribute("data-copy");
+        if (text) copyText(text, btn);
+      });
+    })(copyButtons[i]);
+  }
 
   // Back-to-top button for long browsing sessions
   var topBtn = document.createElement("button");

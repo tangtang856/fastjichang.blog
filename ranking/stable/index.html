@@ -167,6 +167,10 @@
       </nav>
 
       <div class="header-actions">
+        <button type="button" class="btn-icon btn-contact-trigger" id="contact-open-btn" aria-label="联络我们">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+          <span>联络我们</span>
+        </button>
         <button type="button" class="btn-icon" id="search-open-btn" aria-label="站内搜索">
           搜索全站
         </button>
@@ -535,6 +539,57 @@
         <button type="button" class="btn btn-secondary btn-sm" id="search-close-btn">关闭</button>
       </div>
       <div class="search-results" id="search-results"></div>
+    </div>
+  </div>
+
+  <div class="contact-modal" id="contact-modal" role="dialog" aria-modal="true" aria-labelledby="contact-dialog-title">
+    <div class="contact-dialog">
+      <div class="contact-header">
+        <div>
+          <span class="contact-eyebrow">FASTJICHANG.BLOG OFFICIAL DESK</span>
+          <h3 id="contact-dialog-title" style="margin:0.2rem 0 0; color:#ffffff; font-size:1.12rem;">联络我们 · 商务合作与技术咨询</h3>
+        </div>
+        <button type="button" class="contact-close-btn" id="contact-close-btn" aria-label="关闭联络窗口">✕</button>
+      </div>
+      <div class="contact-body">
+        <p class="contact-intro">
+          欢迎联系 FastJichang 编辑与运维团队。无论是<strong>机场收录与商务合作</strong>、<strong>套餐价格及节点勘误</strong>，还是<strong>客户端配置与线路选型咨询</strong>，您均可通过以下官方渠道直接与我们取得联系：
+        </p>
+        <div class="contact-channel-grid">
+          <div class="contact-channel-card">
+            <div class="contact-channel-head">
+              <span class="contact-channel-badge is-gmail">Gmail 官方邮箱</span>
+              <span class="contact-channel-tag">商务合作 / 勘误提交</span>
+            </div>
+            <p class="contact-channel-handle">xintangtang888@gmail.com</p>
+            <div class="contact-channel-actions">
+              <a class="contact-channel-btn is-gmail" href="mailto:xintangtang888@gmail.com?subject=FastJichang.blog%20%E5%95%86%E5%8A%A1%E5%90%88%E4%BD%9C%E4%B8%8E%E5%92%A8%E8%AF%A2">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+                <span>发送 Gmail 邮件</span>
+              </a>
+              <button type="button" class="contact-copy-btn" data-copy="xintangtang888@gmail.com">复制邮箱</button>
+            </div>
+          </div>
+          <div class="contact-channel-card">
+            <div class="contact-channel-head">
+              <span class="contact-channel-badge is-tg">Telegram 在线联络</span>
+              <span class="contact-channel-tag">即时沟通 / 选型顾问</span>
+            </div>
+            <p class="contact-channel-handle">@xintangtang</p>
+            <div class="contact-channel-actions">
+              <a class="contact-channel-btn is-tg" href="https://t.me/xintangtang" rel="noopener noreferrer" target="_blank">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"></path><path d="M22 2 11 13"></path></svg>
+                <span>打开 Telegram 私信</span>
+              </a>
+              <button type="button" class="contact-copy-btn" data-copy="@xintangtang">复制账号</button>
+            </div>
+          </div>
+        </div>
+        <div class="contact-footer-note">
+          <span><strong>响应参考：</strong>Telegram 通常响应更快；商务合作或数据勘误请附带品牌名称与参考网址，以便团队高效核验。</span>
+          <a href="../../contact/index.html">查看完整联络页面 →</a>
+        </div>
+      </div>
     </div>
   </div>
 

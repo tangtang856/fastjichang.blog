@@ -709,8 +709,8 @@ window.FASTJICHANG_SEARCH_INDEX = [
     "category": "对比工具"
   },
   {
-    "title": "联系方式与资料纠错反馈",
-    "desc": "发现资费变动、协议更新或页面错误？欢迎通过 GitHub Issues 或邮件联系我们核验更新。",
+    "title": "联络我们 · Gmail 与 Telegram 官方合作与勘误渠道",
+    "desc": "欢迎通过官方 Gmail（xintangtang888@gmail.com）或 Telegram（@xintangtang）联络 FastJichang 编辑部，咨询机场收录、商务合作、资费勘误与技术答疑。",
     "url": "contact/index.html",
     "category": "站点信息"
   },

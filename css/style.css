@@ -264,6 +264,18 @@ code {
   background: var(--bg-warm);
 }
 
+.btn-contact-trigger {
+  border-color: #fed7aa;
+  background: #fff7ed;
+  color: #9a3412;
+}
+
+.btn-contact-trigger:hover {
+  background: var(--grad-ember);
+  color: #ffffff;
+  border-color: transparent;
+}
+
 .menu-toggle {
   display: none;
 }
@@ -1517,5 +1529,229 @@ details.faq-item[open] summary {
 @media (max-width: 520px) {
   .footer-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+/* Contact Modal & Channel Cards */
+.contact-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 210;
+  background: rgba(24, 24, 27, 0.72);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+}
+
+.contact-modal.is-open {
+  display: flex;
+}
+
+.contact-dialog {
+  width: 100%;
+  max-width: 680px;
+  background: #ffffff;
+  border-radius: var(--radius-md);
+  border: 2px solid var(--bg-charcoal);
+  box-shadow: var(--shadow-lg, 0 20px 50px rgba(0, 0, 0, 0.25));
+  overflow: hidden;
+}
+
+.contact-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.15rem 1.35rem;
+  background: var(--bg-charcoal);
+  border-bottom: 3px solid var(--accent);
+}
+
+.contact-eyebrow {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #fb923c;
+}
+
+.contact-close-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-sm);
+  border: 1px solid #3f3f46;
+  background: #27272a;
+  color: #ffffff;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.contact-close-btn:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.contact-body {
+  padding: 1.35rem;
+}
+
+.contact-intro {
+  font-size: 0.93rem;
+  line-height: 1.65;
+  color: var(--text-secondary);
+  margin-bottom: 1.15rem;
+}
+
+.contact-channel-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+  margin-bottom: 1.1rem;
+}
+
+.contact-channel-card {
+  background: var(--bg-page);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.contact-channel-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.35rem;
+}
+
+.contact-channel-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.18rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 800;
+}
+
+.contact-channel-badge.is-gmail {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.contact-channel-badge.is-tg {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.contact-channel-tag {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.contact-channel-handle {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  word-break: break-all;
+}
+
+.contact-channel-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: auto;
+}
+
+.contact-channel-btn {
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-height: 38px;
+  padding: 0.45rem 0.75rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem;
+  font-weight: 750;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.contact-channel-btn:hover {
+  color: #ffffff;
+  text-decoration: none;
+  filter: brightness(1.06);
+}
+
+.contact-channel-btn.is-gmail {
+  background: linear-gradient(135deg, #ea580c, #dc2626);
+}
+
+.contact-channel-btn.is-tg {
+  background: linear-gradient(135deg, #0284c7, #2563eb);
+}
+
+.contact-copy-btn {
+  min-height: 38px;
+  padding: 0.45rem 0.72rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background: #ffffff;
+  color: var(--text-primary);
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.contact-copy-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.contact-copy-btn.is-copied {
+  background: #ecfdf5;
+  border-color: #10b981;
+  color: #047857;
+}
+
+.contact-footer-note {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--border);
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.contact-footer-note a {
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .contact-channel-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .btn-contact-trigger,
+  .btn-icon,
+  .menu-toggle {
+    padding: 0.35rem 0.6rem;
+    font-size: 0.8rem;
   }
 }
