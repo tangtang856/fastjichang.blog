@@ -148,15 +148,18 @@
               <h3>评测目录</h3>
               <ul class="sidebar-list">
                 <li><a href="#verdict">1. 一句话结论</a></li>
-                <li><a href="#intro">2. 基本介绍与核验分级</a></li>
-                <li><a href="#pricing">3. 套餐价格与带宽表</a></li>
-                <li><a href="#nodes">4. 节点与参考测速表</a></li>
-                <li><a href="#clients">5. 客户端支持</a></li>
-                <li><a href="#ai-streaming">6. AI 与流媒体</a></li>
-                <li><a href="#pros">7. 优点分析</a></li>
-                <li><a href="#cons">8. 缺点分析</a></li>
-                <li><a href="#warnings">10. 购买前注意</a></li>
-                <li><a href="#sources">13. 数据来源</a></li>
+                <li><a href="#intro">2. 架构与透明度分级</a></li>
+                <li><a href="#pricing">3. 套餐配比与带宽表</a></li>
+                <li><a href="#nodes">4. 节点测速与区域解读</a></li>
+                <li><a href="#clients">5. 客户端与协议调优</a></li>
+                <li><a href="#ai-streaming">6. AI 与流媒体实战边界</a></li>
+                <li><a href="#pros">7. 核心优势分析</a></li>
+                <li><a href="#cons">8. 局限与短板分析</a></li>
+                <li><a href="#audience">9. 适合人群画像</a></li>
+                <li><a href="#warnings">10. 购买前风控清单</a></li>
+                <li><a href="#faq">11. 常见疑问 FAQ</a></li>
+                <li><a href="#compare-related">12. 同梯队横向对比</a></li>
+                <li><a href="#sources">13. 数据来源与核验</a></li>
               </ul>
             </div>
           </aside>
@@ -167,8 +170,10 @@
               <p style="margin-bottom:0;"><strong>核心结论：</strong>微风网络 Breezenet定位IEPL/IPLC 专线服务，支持 VLESS/Shadowsocks/Trojan 协议与 4–6 台设备，起步参考 ¥8/月起，入门档标称约 ¥0.040/GB；参考站晚高峰香港基准延迟 15 ms、峰值 831 Mbps；适合高性价比大流量月付需求用户，建议先选择低门槛月付在本地宽带实测确认。</p>
             </div>
 
-            <h2 id="intro">2. 机场基本介绍与信息透明度分级</h2>
+            <h2 id="intro">2. 机场基本介绍、架构定位与透明度分级</h2>
             <p>采用 IEPL/IPLC 专线架构的代理机场服务，支持 VLESS、Shadowsocks 与 Trojan 协议，起步 ¥8/月含 200GB 流量。</p>
+            <p>微风网络 Breezenet 在本次收录的 14 家服务商中处于典型的<strong>“低月付门槛 + IEPL/IPLC 专线架构”</strong>交叉位置。市面上绝大多数标明 IEPL/IPLC 专线的月付套餐往往起步在 ¥20–¥25 左右，而微风入门版将纯月付定价压到了 <strong>¥8/月（含 200GB 流量）</strong>，进阶版则以 <strong>¥18/月（500GB / 1000Mbps 带宽上限）</strong> 覆盖重度使用人群。</p>
+    <p>从线路拓扑看，IEPL/IPLC 专线与传统公网直连最大的差异在于跨境段不走拥堵的民用国际出口，因此在国内晚高峰（20:00–23:30）能够维持更稳定的单线程吞吐曲线。微风网络同时支持 <code>VLESS</code>、<code>Shadowsocks</code> 与 <code>Trojan</code> 三大主流加密协议，使得无论桌面端还是移动端的客户端都能直接导入使用。</p>
             <ul>
               <li><strong>参考站公开资料：</strong>微风入门版 ¥8/月（200GB/4台）、微风进阶版 ¥18/月（500GB/6台）；支持 VLESS、Shadowsocks、Trojan 协议，提供优惠码 weifeng90。</li>
               <li><strong>参考站测速基准：</strong>参考来源公开基准：2026-11-26 · 1000Mbps 对等宽带 · 20:30–22:30 晚高峰（本地三网独立复测：尚未核实）。</li>
@@ -176,7 +181,12 @@
               <li><strong>尚未核实资料：</strong>各倍率节点具体流量扣费倍率未在参考站单列，暂按 1x 标称估算；中国大陆三网晚高峰实测速率及当前实时 AI/流媒体解锁率尚未核实。</li>
             </ul>
 
-            <h2 id="pricing">3. 套餐价格、流量与带宽表</h2>
+            <h2 id="pricing">3. 套餐价格、流量配比与深度测算</h2>
+            <p>微风网络提供两档纯月付方案，均支持配合参考优惠码 <code>weifeng90</code> 在结账页核验折扣：</p>
+    <ul>
+      <li><strong>微风入门版（¥8/月 · 200GB · 500Mbps · 4 台设备）</strong>：按 1x 倍率折算每 GB 成本仅 <strong>¥0.040</strong>。对于日常主要使用 ChatGPT/Claude、查阅技术文档、同步 GitHub 代码外加每天 1–2 小时 1080p 视频的个人用户，每月实际消耗通常在 40–120GB 之间，200GB 冗余度极高。</li>
+      <li><strong>微风进阶版（¥18/月 · 500GB · 1000Mbps · 6 台设备）</strong>：每 GB 成本进一步降到 <strong>¥0.036</strong>，并把带宽峰值上限从 500Mbps 翻倍到千兆（1000Mbps），设备并发数提升至 6 台。若家里有电视盒子（Apple TV/Android TV）看 4K HDR、多台主力电脑与手机同时在线，或促销季希望避开入门版提示的智能排队情况，直接选 ¥18 进阶版体验更从容。</li>
+    </ul>
             <div class="table-wrap" style="margin-bottom:1.25rem;">
               <table>
                 <thead>
@@ -209,7 +219,7 @@
               </table>
             </div>
 
-            <h2 id="nodes">4. 节点覆盖与晚高峰参考测速基准</h2>
+            <h2 id="nodes">4. 节点覆盖、晚高峰参考测速与区域解读</h2>
             <p><strong>线路架构：</strong>IEPL/IPLC 专线 · <strong>覆盖地区：</strong>香港、台湾、日本、新加坡、美国、英国、德国 · <strong>支持协议：</strong>VLESS、Shadowsocks、Trojan</p>
             
     <div class="callout callout-info" style="margin-bottom:1rem;">
@@ -328,15 +338,23 @@
       </table>
     </div>
   
+            <div class="callout callout-info" style="margin-top:1rem;"><div class="callout-title">测速样本工程解读</div><p>参考站 2026-11-26 晚高峰（1000Mbps 对等宽带）基准显示，微风网络亚太核心节点延迟表现均衡：香港 HK 延迟 <code>15 ms</code>、峰值 <code>831 Mbps</code>、YouTube 4K 码率约 <code>122,131 Kbps</code>；台湾 TW（<code>17 ms</code> / <code>802 Mbps</code>）与日本 JP（<code>32 ms</code> / <code>792 Mbps</code>）紧随其后；全区域丢包率均维持在 <code>0.1% ~ 0.2%</code> 区间。</p>
+    <p>在跨洋方向上，美国 US 节点延迟 <code>120 ms</code>、峰值仍达 <code>726 Mbps</code>，德国/英国 EU 节点延迟 <code>129 ms</code>、峰值 <code>701 Mbps</code>。日常分流建议将港台节点用于高速网页与港台流媒体，日本/新加坡/美国节点专门绑定给 AI 平台与欧美服务，欧盟节点可作为低拥挤备用。</p></div>
 
-            <h2 id="clients">5. 客户端支持与协议配置</h2>
+            <h2 id="clients">5. 客户端支持与协议选型建议</h2>
             <p>微风网络 Breezenet 支持 VLESS、Shadowsocks、Trojan 协议，可通过订阅链接无缝导入主流多平台客户端（Windows Clash Verge Rev / v2rayN、macOS、iOS Shadowrocket / Stash、Android Clash Meta / v2rayNG 等）。首次配置可参考：<a href="../../guides/subscription-setup/index.html">机场订阅链接配置教程</a>。</p>
+            <p>微风网络兼容 <strong>VLESS、Shadowsocks、Trojan</strong> 三种协议：</p>
+    <ul>
+      <li><strong>Windows / macOS 桌面端</strong>：推荐使用 Clash Verge Rev（Mihomo 内核）或 v2rayN，日常优先选 <code>VLESS</code> 节点，若遇到校园网或企业内网对特定端口限速可随时切到基于标准 TLS 443 的 <code>Trojan</code>。</li>
+      <li><strong>iOS / Android 移动端</strong>：iPhone 可用 Shadowrocket 或 Stash 直接导入订阅并开启 Rule 规则模式；安卓可用 Clash Meta 或 v2rayNG 并做好微信/银行 App 的分应用绕过。</li>
+    </ul>
 
-            <h2 id="ai-streaming">6. AI 与流媒体支持情况</h2>
+            <h2 id="ai-streaming">6. AI 与流媒体支持情况及实战建议</h2>
             <ul>
               <li><strong>AI 服务访问：</strong>参考资料显示支持 ChatGPT Plus、Claude 3.5 Sonnet、Perplexity、Midjourney（实时风控尚未核实）</li>
               <li><strong>流媒体解锁：</strong>参考资料显示支持 Netflix 4K、Disney+、YouTube 4K、TikTok（实时解锁尚未核实）</li>
             </ul>
+            <p>参考资料标注微风网络覆盖 ChatGPT Plus、Claude 3.5 Sonnet、Perplexity 与 Midjourney，并支持 Netflix 4K、Disney+、YouTube 4K 与 TikTok。实际使用时请牢记：香港地区不支持部分 AI 平台，必须在规则分流中将 OpenAI / Anthropic 策略组锁定至日本、新加坡或美国节点，且避免开启自动测速（url-test）在多个国家间频繁跳区。</p>
 
             <h2 id="pros">7. 优点分析</h2>
             <ul><li>按参考资料月付起步 ¥8 即可获得 200GB 流量，标称每 GB 成本约 ¥0.040</li><li>同时支持 VLESS、Shadowsocks 与 Trojan 多种主流代理协议</li><li>进阶版月付 ¥18 提供 500GB 流量并支持 6 台设备</li></ul>
@@ -356,6 +374,14 @@
 
             <h2 id="faq">11. 常见疑问 FAQ</h2>
             <div class="faq-list" style="margin-bottom:1.5rem;">
+              <details class="faq-item" open>
+                <summary>微风入门版提示“特大促销期节点偶尔需智能排队”怎么理解？</summary>
+                <p>在促销期间大量新用户同时涌入低价入门节点时，部分热门通道可能会触发排队调度或队列均衡；如果对峰值并发要求高，升级 ¥18 进阶版（1000Mbps / 6 台设备）通常更稳妥。</p>
+              </details>
+              <details class="faq-item" open>
+                <summary>入门版 500Mbps 带宽看 4K 视频够用吗？</summary>
+                <p>YouTube/Netflix 4K HDR 实际平均码率在 20–35Mbps 左右，只要单线程稳定，500Mbps 上限绰绰有余。</p>
+              </details>
               <details class="faq-item">
                 <summary>微风网络 的参考测速数据代表我在家里一定能跑满同样速度吗？</summary>
                 <p>不一定。上表引用的是参考站在 1000Mbps 对等宽带下采集的公开基准样本；不同城市电信/联通/移动路由差异较大，个人真实体验请以低门槛月付自测为准（自测方法见<a href="../../guides/airport-speed-test-method/index.html">科学测速教程</a>）。</p>
@@ -370,8 +396,9 @@
               </details>
             </div>
 
-            <h2 id="compare-related">12. 相关机场比较</h2>
-            <p>你可以把 微风网络 Breezenet 与以下同类型服务放在<a href="../../compare/index.html">横向比较工具</a>中同屏对照：</p>
+            <h2 id="compare-related">12. 同梯队横向比较与替代参考</h2>
+            <p>与同在 ¥10 以内梯队的 <a href="../feimaoyun/index.html">飞猫云</a>（年付折算 ¥7/月起、纯月付 ¥16/月）和 <a href="../feiv/index.html">飞V</a>（¥4.9/月纯月付）相比：微风网络的优势在于<strong>无需预付整年</strong>即可用 ¥8 纯月付拿到 200GB IEPL/IPLC 配置；而与 ¥24 起步的 <a href="../yinxingren/index.html">隐形人</a>（支持 Hysteria2 与最多 8 台设备）相比，微风更偏向高性价比主力普及路线。</p>
+            <p>你还可以将 微风网络 Breezenet 与以下同类型服务放入<a href="../../compare/index.html">横向比较工具</a>中同屏对照：</p>
             <ul>
               <li><a href="../muguang/index.html">暮光网络如何？深度评测</a>（¥20/月起 · 专线节点）</li><li><a href="../feimaoyun/index.html">飞猫云如何？深度评测</a>（¥7/月起 · IEPL/IPLC / 优质中转）</li><li><a href="../wuyou/index.html">无忧机场如何？深度评测</a>（¥19/月起 · IPLC 专线）</li><li><a href="../lingmao/index.html">灵猫机场如何？深度评测</a>（¥25/月起 · IPLC 专线）</li>
             </ul>

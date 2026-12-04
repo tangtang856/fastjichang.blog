@@ -148,15 +148,18 @@
               <h3>评测目录</h3>
               <ul class="sidebar-list">
                 <li><a href="#verdict">1. 一句话结论</a></li>
-                <li><a href="#intro">2. 基本介绍与核验分级</a></li>
-                <li><a href="#pricing">3. 套餐价格与带宽表</a></li>
-                <li><a href="#nodes">4. 节点与参考测速表</a></li>
-                <li><a href="#clients">5. 客户端支持</a></li>
-                <li><a href="#ai-streaming">6. AI 与流媒体</a></li>
-                <li><a href="#pros">7. 优点分析</a></li>
-                <li><a href="#cons">8. 缺点分析</a></li>
-                <li><a href="#warnings">10. 购买前注意</a></li>
-                <li><a href="#sources">13. 数据来源</a></li>
+                <li><a href="#intro">2. 架构与透明度分级</a></li>
+                <li><a href="#pricing">3. 套餐配比与带宽表</a></li>
+                <li><a href="#nodes">4. 节点测速与区域解读</a></li>
+                <li><a href="#clients">5. 客户端与协议调优</a></li>
+                <li><a href="#ai-streaming">6. AI 与流媒体实战边界</a></li>
+                <li><a href="#pros">7. 核心优势分析</a></li>
+                <li><a href="#cons">8. 局限与短板分析</a></li>
+                <li><a href="#audience">9. 适合人群画像</a></li>
+                <li><a href="#warnings">10. 购买前风控清单</a></li>
+                <li><a href="#faq">11. 常见疑问 FAQ</a></li>
+                <li><a href="#compare-related">12. 同梯队横向对比</a></li>
+                <li><a href="#sources">13. 数据来源与核验</a></li>
               </ul>
             </div>
           </aside>
@@ -167,8 +170,9 @@
               <p style="margin-bottom:0;"><strong>核心结论：</strong>萤火虫（Firefly）定位优质线路服务，支持 VLESS/Trojan 协议与 3–5 台设备，起步参考 ¥8/月起，入门档标称约 ¥0.133/GB；参考站晚高峰香港基准延迟 19 ms、峰值 546 Mbps；适合轻度日常浏览与文字办公用户，建议先选择低门槛月付在本地宽带实测确认。</p>
             </div>
 
-            <h2 id="intro">2. 机场基本介绍与信息透明度分级</h2>
+            <h2 id="intro">2. 机场基本介绍、架构定位与透明度分级</h2>
             <p>支持 VLESS 与 Trojan 协议的轻量优质线路机场（部分页面亦称 Firefly机场），年付折算 ¥8/月起，标准月付 ¥16/月含 160GB。</p>
+            <p>萤火虫（Firefly，部分页面亦标为 Firefly 机场）采用<strong>“VLESS + Trojan 现代抗干扰协议 + 轻量化优质线路”</strong>定位，不盲目堆砌高价专线，而是通过更现代轻便的传输协议为轻度及常规用户提供亲民价格入口。</p>
             <ul>
               <li><strong>参考站公开资料：</strong>年付折算约 ¥8/月（60GB/3台）、标准月付 ¥16/月（160GB/5台）；优惠码 firefly，支持 VLESS 与 Trojan。</li>
               <li><strong>参考站测速基准：</strong>参考来源公开基准：2026-11-26 · 1000Mbps 对等宽带 · 20:30–22:30 晚高峰（本地三网独立复测：尚未核实）。</li>
@@ -176,7 +180,12 @@
               <li><strong>尚未核实资料：</strong>节点实际流量倍率与晚高峰稳定性尚未核实。</li>
             </ul>
 
-            <h2 id="pricing">3. 套餐价格、流量与带宽表</h2>
+            <h2 id="pricing">3. 套餐价格、流量配比与深度测算</h2>
+            <p>萤火虫提供两档差距较大的方案（参考优惠码 <code>firefly</code>）：</p>
+    <ul>
+      <li><strong>特惠年付折算（约 ¥8/月 · 年付约 ¥96 · 60GB/月 · 300Mbps · 3 台设备）</strong>：折算约 <strong>¥0.133/GB</strong>。注意每月仅有 <strong>60GB 流量且限 3 台设备</strong>，严格适合“几乎不看高清视频、只查网页/文字 AI/收发邮件”的轻度用户，且需按年预付。</li>
+      <li><strong>标准月付版（¥16/月 · 160GB/月 · 600Mbps · 5 台设备）</strong>：折算降至 <strong>¥0.100/GB</strong>，流量几乎翻三倍、带宽上限翻倍到 600Mbps、设备扩展至 5 台，并支持纯月付，性价比和实用弹性远高于入门年付档。</li>
+    </ul>
             <div class="table-wrap" style="margin-bottom:1.25rem;">
               <table>
                 <thead>
@@ -209,7 +218,7 @@
               </table>
             </div>
 
-            <h2 id="nodes">4. 节点覆盖与晚高峰参考测速基准</h2>
+            <h2 id="nodes">4. 节点覆盖、晚高峰参考测速与区域解读</h2>
             <p><strong>线路架构：</strong>优质线路 · <strong>覆盖地区：</strong>香港、台湾、日本、新加坡、美国、德国/英国 · <strong>支持协议：</strong>VLESS、Trojan</p>
             
     <div class="callout callout-info" style="margin-bottom:1rem;">
@@ -328,15 +337,19 @@
       </table>
     </div>
   
+            <div class="callout callout-info" style="margin-top:1rem;"><div class="callout-title">测速样本工程解读</div><p>参考站 2026-11-26 基准测速反映出其“轻量优质线路”的真实定位：香港 HK <code>19 ms</code> / 峰值 <code>546 Mbps</code>；台湾 TW <code>31 ms</code> / <code>519 Mbps</code>；日本 JP <code>49 ms</code> / <code>537 Mbps</code>；新加坡 SG <code>59 ms</code> / <code>518 Mbps</code>；美国 US <code>143 ms</code> / <code>483 Mbps</code>；欧洲 EU <code>172 ms</code> / <code>450 Mbps</code>，全区域丢包率在 <code>0.4% ~ 0.8%</code> 区间。</p>
+    <p>虽然跑分不像千兆 IEPL 纯专线那样飙到 900Mbps+，但 450–546Mbps 峰值依然足够流畅看 4K YouTube（参考码率 60,529–80,481 Kbps），定位非常坦诚务实。</p></div>
 
-            <h2 id="clients">5. 客户端支持与协议配置</h2>
+            <h2 id="clients">5. 客户端支持与协议选型建议</h2>
             <p>萤火虫（Firefly） 支持 VLESS、Trojan 协议，可通过订阅链接无缝导入主流多平台客户端（Windows Clash Verge Rev / v2rayN、macOS、iOS Shadowrocket / Stash、Android Clash Meta / v2rayNG 等）。首次配置可参考：<a href="../../guides/subscription-setup/index.html">机场订阅链接配置教程</a>。</p>
+            <p>萤火虫采用 <strong>VLESS</strong> 与 <strong>Trojan</strong> 双现代协议组合，抛弃了老旧协议特征，在 Clash Verge Rev（Mihomo）、v2rayN、Shadowrocket 与 Clash Meta for Android 下均具备良好的 TLS 伪装与连接稳定性。</p>
 
-            <h2 id="ai-streaming">6. AI 与流媒体支持情况</h2>
+            <h2 id="ai-streaming">6. AI 与流媒体支持情况及实战建议</h2>
             <ul>
               <li><strong>AI 服务访问：</strong>参考资料显示支持 ChatGPT、Claude（实时风控尚未核实）</li>
               <li><strong>流媒体解锁：</strong>参考资料显示支持 Netflix、YouTube Premium（实时解锁尚未核实）</li>
             </ul>
+            <p>参考资料显示萤火虫支持 ChatGPT、Claude 及 Netflix、YouTube Premium。若购买的是 60GB 档，请务必开启 Rule 分流模式并慎用 4K 高码率连续挂机播放，把有限流量留给 AI 和关键查询。</p>
 
             <h2 id="pros">7. 优点分析</h2>
             <ul><li>主打 VLESS 与 Trojan 新一代抗特征协议，客户端适配简洁</li><li>标准月付 ¥16 提供 160GB 流量（折合 ¥0.100/GB）并支持 5 台设备</li></ul>
@@ -356,6 +369,14 @@
 
             <h2 id="faq">11. 常见疑问 FAQ</h2>
             <div class="faq-list" style="margin-bottom:1.5rem;">
+              <details class="faq-item" open>
+                <summary>60GB 月流量大概能干什么？</summary>
+                <p>如果每天只用 2 小时查网页、刷 GitHub 和问 AI，一个月通常才用 15–25GB；但如果在外面刷 1080p 视频每天 1 小时，月底就会接近用完。</p>
+              </details>
+              <details class="faq-item" open>
+                <summary>为什么更推荐萤火虫的 ¥16 标准月付版？</summary>
+                <p>每 GB 单价从 ¥0.133 降到 ¥0.100，设备上限从 3 台增至 5 台，而且不用一次买整年。</p>
+              </details>
               <details class="faq-item">
                 <summary>萤火虫 Firefly 的参考测速数据代表我在家里一定能跑满同样速度吗？</summary>
                 <p>不一定。上表引用的是参考站在 1000Mbps 对等宽带下采集的公开基准样本；不同城市电信/联通/移动路由差异较大，个人真实体验请以低门槛月付自测为准（自测方法见<a href="../../guides/airport-speed-test-method/index.html">科学测速教程</a>）。</p>
@@ -370,8 +391,9 @@
               </details>
             </div>
 
-            <h2 id="compare-related">12. 相关机场比较</h2>
-            <p>你可以把 萤火虫（Firefly） 与以下同类型服务放在<a href="../../compare/index.html">横向比较工具</a>中同屏对照：</p>
+            <h2 id="compare-related">12. 同梯队横向比较与替代参考</h2>
+            <p>与同样主打低门槛的 <a href="../feimaoyun/index.html">飞猫云</a>（月付 ¥16/350GB）和 <a href="../breezenet/index.html">微风网络</a>（月付 ¥8/200GB）对比：萤火虫在单位流量价格上不占绝对优势，适合偏好 VLESS/Trojan 纯净轻量配置、用量不大且希望用现代协议的新手用户。</p>
+            <p>你还可以将 萤火虫（Firefly） 与以下同类型服务放入<a href="../../compare/index.html">横向比较工具</a>中同屏对照：</p>
             <ul>
               <li><a href="../breezenet/index.html">微风网络如何？深度评测</a>（¥8/月起 · IEPL/IPLC 专线）</li><li><a href="../muguang/index.html">暮光网络如何？深度评测</a>（¥20/月起 · 专线节点）</li><li><a href="../feimaoyun/index.html">飞猫云如何？深度评测</a>（¥7/月起 · IEPL/IPLC / 优质中转）</li><li><a href="../wuyou/index.html">无忧机场如何？深度评测</a>（¥19/月起 · IPLC 专线）</li>
             </ul>

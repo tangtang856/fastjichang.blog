@@ -305,6 +305,48 @@
             </div>
           </div>
 
+          <section style="margin-bottom:1.75rem;">
+            <h2>暮光网络 工程级架构、套餐与测速深度拆解</h2>
+            <div class="grid grid-2" style="margin-bottom:1.25rem;">
+              <div class="card">
+                <h3>1. 线路架构与品牌定位分析</h3>
+                <div><p>暮光网络是一家定位于<strong>“中端稳态专线 + 欧亚全区覆盖”</strong>的纯月付代理机场。它没有走超低价引流或年付捆绑折算路线，而是以清晰的 <strong>¥20/月（120GB）</strong> 与 <strong>¥38/月（300GB）</strong> 两档月付结构，提供基于 <code>VLESS</code> 与 <code>Shadowsocks</code> 双协议的专线节点服务。</p>
+    <p>值得一提的是，许多入门机场只保留港台日新美五地节点，而暮光网络在标准配置中明确纳入了<strong>德国（法兰克福）等欧洲数据中心节点</strong>，在跨国学术检索、欧洲区电商运维与避开亚太晚高峰拥挤上提供了更多弹性。</p></div>
+              </div>
+              <div class="card">
+                <h3>2. 套餐配比与成本精细测算</h3>
+                <div><p>暮光网络全系采用纯月付透明定价，无隐藏续费涨价机制：</p>
+    <ul>
+      <li><strong>专线基础月付（¥20/月 · 120GB · 500Mbps · 4 台设备）</strong>：折算每 GB 约 <strong>¥0.167</strong>。适合以科研检索、AI 对话、Git 代码协作及适量高清视频为主的个人用户，手机 + 电脑 + 平板共 4 台上限恰好覆盖日常需求。</li>
+      <li><strong>海量进阶月付（¥38/月 · 300GB · 800Mbps · 6 台设备）</strong>：折算每 GB 降至 <strong>¥0.127</strong>，带宽上限提高到 800Mbps、设备额度放宽至 6 台，能满足重度 4K 流媒体观看或多人家庭内部设备共享。</li>
+    </ul></div>
+              </div>
+              <div class="card">
+                <h3>3. 区域测速数据深度解读</h3>
+                <div><p>参考站 2026-11-26 晚高峰测速基准中，暮光网络各区域丢包率稳定控制在 <code>0.1% ~ 0.2%</code>：香港 HK 延迟 <code>15 ms</code>、峰值 <code>818 Mbps</code>（YT 4K <code>123,110 Kbps</code>）；日本 JP 表现尤为亮眼，延迟 <code>31 ms</code>、峰值 <code>779 Mbps</code>；新加坡 SG <code>39 ms</code> / <code>761 Mbps</code>；台湾 TW <code>18 ms</code> / <code>783 Mbps</code>。</p>
+    <p>欧美远端节点方面，美国 US <code>121 ms</code> / <code>714 Mbps</code>，德国/英国 EU <code>134 ms</code> / <code>713 Mbps</code>（YT 4K 仍达 <code>93,264 Kbps</code>），整体跨洲吞吐衰减小，适合需要稳定连接欧洲与北美服务器的场景。</p></div>
+              </div>
+              <div class="card">
+                <h3>4. 客户端选型与协议优化建议</h3>
+                <div><p>暮光网络提供 <strong>VLESS</strong>（包含 XTLS-Reality/Vision 现代支持能力）与 <strong>Shadowsocks</strong>（AEAD 2022/2020）：</p>
+    <ul>
+      <li>桌面与现代移动端建议首选 <code>VLESS</code> 节点，抗流量特征识别能力更强；</li>
+      <li>若使用路由器 OpenWrt（PassWall/OpenClash）或对客户端 CPU 算力敏感，可切到轻量低开销的 <code>Shadowsocks</code> 节点以提升转发效率。</li>
+    </ul></div>
+              </div>
+            </div>
+            <div class="grid grid-2">
+              <div class="card">
+                <h3>5. AI 工具与流媒体场景稳定性说明</h3>
+                <div><p>参考资料显示暮光网络支持 ChatGPT、Claude 与 Google Gemini，并覆盖 Netflix、Disney+ 与 YouTube Premium。鉴于其美国（121ms）与德国（134ms）节点峰值均超过 710 Mbps，若遇日本/新加坡出口偶尔触发 Cloudflare 验证时，切往欧美节点往往能获得更安静的出口环境。</p></div>
+              </div>
+              <div class="card">
+                <h3>6. 同梯队品牌横向对比定位</h3>
+                <div><p>同在 ¥20/月价位段内，暮光网络与 <a href="../kuajie/index.html">跨界</a>（¥20/120GB，SS+Trojan）、<a href="../quanqiuyun/index.html">全球云</a>（¥20/120GB，VLESS+Trojan）形成直接竞争：暮光网络的优势在于 <strong>VLESS + 德国节点</strong> 组合且日本/欧洲参考速率稳健；如果更看重 Hysteria2 协议或需要 8 台设备，则可对比加价 ¥4 的 <a href="../yinxingren/index.html">隐形人</a>。</p></div>
+              </div>
+            </div>
+          </section>
+
           <div class="card card-muted">
             <h3>相关操作</h3>
             <div style="display:flex; flex-wrap:wrap; gap:0.65rem;">

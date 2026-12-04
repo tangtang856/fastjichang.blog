@@ -305,6 +305,43 @@
             </div>
           </div>
 
+          <section style="margin-bottom:1.75rem;">
+            <h2>灵猫机场 工程级架构、套餐与测速深度拆解</h2>
+            <div class="grid grid-2" style="margin-bottom:1.25rem;">
+              <div class="card">
+                <h3>1. 线路架构与品牌定位分析</h3>
+                <div><p>灵猫是一家将主力配置对准<strong>“IPLC 高速专线 + 全节点原生流媒体/AI 解锁”</strong>的中高端机场。起步月付为行业标准专线档位 ¥25/月（150GB），进阶旗舰版直接给到千兆（1000Mbps）规格（¥48/350GB），协议采用稳健的 <code>V2Ray</code> 与 <code>Shadowsocks</code> 组合。</p></div>
+              </div>
+              <div class="card">
+                <h3>2. 套餐配比与成本精细测算</h3>
+                <div><p>灵猫两档月付方案定位边界清晰：</p>
+    <ul>
+      <li><strong>IPLC 专线版（¥25/月 · 150GB · 500Mbps · 4 台设备）</strong>：折算约 <strong>¥0.167/GB</strong>。150GB 流量比同档部分 100GB/125GB 竞品更为宽松，适合主力兼顾 AI 与日常 1080p/4K 视频的个人用户。</li>
+      <li><strong>旗舰大流量版（¥48/月 · 350GB · 1000Mbps · 6 台设备）</strong>：折算降至 <strong>¥0.137/GB</strong>，开启千兆带宽通道并扩充至 6 台设备，面向需要多终端长期挂机及高清流媒体的重度家庭用户。</li>
+    </ul></div>
+              </div>
+              <div class="card">
+                <h3>3. 区域测速数据深度解读</h3>
+                <div><p>在参考站 2026-11-26 测速表格中，灵猫的实测基准表现相当出色：香港 HK 延迟压低至 <code>12 ms</code>（抖动仅 <code>0.8 ms</code>），峰值速率达到 <code>879 Mbps</code>，YouTube 4K 码率高达 <code>131,858 Kbps</code>；台湾 TW <code>16 ms</code> / <code>844 Mbps</code>；日本 JP <code>33 ms</code> / <code>837 Mbps</code>；新加坡 SG <code>37 ms</code> / <code>832 Mbps</code>。</p>
+    <p>美国 US（<code>115 ms</code> / <code>764 Mbps</code>）与德国/英国 EU（<code>132 ms</code> / <code>749 Mbps</code>）同样维持在 750Mbps 左右水准，说明其落地机房与跨境链路承载充沛。</p></div>
+              </div>
+              <div class="card">
+                <h3>4. 客户端选型与协议优化建议</h3>
+                <div><p>灵猫提供 <strong>V2Ray</strong> 与 <strong>Shadowsocks</strong>。推荐在 Clash Verge Rev、v2rayN、Shadowrocket 或 OpenWrt PassWall 中导入订阅并开启 Rule 分流；V2Ray 节点可优先用于强特征敏感环境，Shadowsocks 节点适合追求极低延迟交互响应的场景。</p></div>
+              </div>
+            </div>
+            <div class="grid grid-2">
+              <div class="card">
+                <h3>5. AI 工具与流媒体场景稳定性说明</h3>
+                <div><p>参考资料中灵猫对标全节点原生 IP 优化，覆盖 ChatGPT、Claude 3.5 Sonnet、Google Gemini，以及 Netflix、Disney+ 与 YouTube 4K。使用 Gemini 与 Claude 时，建议固定绑定美国（115ms）或日本（33ms）节点避免跳转地区。</p></div>
+              </div>
+              <div class="card">
+                <h3>6. 同梯队品牌横向对比定位</h3>
+                <div><p>同在 ¥24–¥25 专线第一梯队中，灵猫（¥25/150GB，HK 879Mbps）与 <a href="../flashleap/index.html">闪跃 FlashLeap</a>（¥24/150GB，HK 960Mbps）、<a href="../yinxingren/index.html">隐形人</a>（¥24/144GB，HK 991Mbps，5–8 台设备）、<a href="../laddercloud/index.html">梯子云</a>（¥25/125GB）处于同一预算区间，灵猫胜在基础流量比梯子云多 25GB 且基准延迟极低（12ms），具体协议喜好可在对比工具中同屏挑选。</p></div>
+              </div>
+            </div>
+          </section>
+
           <div class="card card-muted">
             <h3>相关操作</h3>
             <div style="display:flex; flex-wrap:wrap; gap:0.65rem;">

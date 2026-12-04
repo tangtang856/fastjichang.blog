@@ -305,6 +305,43 @@
             </div>
           </div>
 
+          <section style="margin-bottom:1.75rem;">
+            <h2>无忧机场 工程级架构、套餐与测速深度拆解</h2>
+            <div class="grid grid-2" style="margin-bottom:1.25rem;">
+              <div class="card">
+                <h3>1. 线路架构与品牌定位分析</h3>
+                <div><p>无忧（部分资料亦称“无忧链接”）是一家主打<strong>纯正 IPLC 国际内网专线</strong>的稳定向机场服务。它的定价思路并不拼超低价大流量倾销，而是通过严格控制单节点并发负载，把月付起点定在 ¥19（100GB）与 ¥36（260GB），换取 IPLC 专线在晚高峰期间的路由确定性。</p></div>
+              </div>
+              <div class="card">
+                <h3>2. 套餐配比与成本精细测算</h3>
+                <div><p>无忧两档纯月付方案支持搭配参考优惠码 <code>wuyou666</code> 核验优惠：</p>
+    <ul>
+      <li><strong>无忧基础版（¥19/月 · 100GB · 400Mbps · 4 台设备）</strong>：标称每 GB 约 <strong>¥0.190</strong>。由于基础版将峰值带宽设定在 400Mbps 中等水平且流量为 100GB，明显面向以海外网页、AI 协作、远程办公为主而非长期挂机下载大文件的精致型用户。</li>
+      <li><strong>无忧进阶版（¥36/月 · 260GB · 800Mbps · 6 台设备）</strong>：单价降到 <strong>¥0.138/GB</strong>，同时解除基础版 400Mbps 限制升级至 800Mbps、6 台设备并发，适合需要兼顾 4K 影音的进阶用户。</li>
+    </ul></div>
+              </div>
+              <div class="card">
+                <h3>3. 区域测速数据深度解读</h3>
+                <div><p>参考站 2026-11-26 晚高峰测速数据显示，无忧虽然标称基础套餐上限 400Mbps，但在全量基准测速环境下香港 HK 延迟低至 <code>14 ms</code>、峰值 <code>802 Mbps</code>；日本 JP <code>33 ms</code> / <code>785 Mbps</code>；台湾 TW <code>19 ms</code> / <code>768 Mbps</code>；新加坡 SG <code>38 ms</code> / <code>754 Mbps</code>；美国与欧区分别达 <code>690 Mbps</code> 与 <code>675 Mbps</code>，丢包率为 <code>0.1% ~ 0.3%</code>。</p>
+    <p>提示：购买基础版时仍应留意实际套餐面板对单账号速率限制（400Mbps）已足够流畅播放 4K 视频，无需焦虑跑分数值。</p></div>
+              </div>
+              <div class="card">
+                <h3>4. 客户端选型与协议优化建议</h3>
+                <div><p>无忧主要提供 <strong>Shadowsocks</strong> 与 <strong>V2Ray</strong> 协议。由于国内 IPLC 专线入口本身承担了跨境抗干扰角色，Shadowsocks 在日常路由器（OpenWrt PassWall）和桌面客户端（Clash / v2rayN）上极低 CPU 占用且稳定；手机端建议直接配合 v2rayNG 或 Shadowrocket 开启 Rule 分流。</p></div>
+              </div>
+            </div>
+            <div class="grid grid-2">
+              <div class="card">
+                <h3>5. AI 工具与流媒体场景稳定性说明</h3>
+                <div><p>参考资料显示无忧支持 ChatGPT、Claude 及 Netflix、Disney+、YouTube HD。100GB 基础版若开启客户端 Rule 分流（国内业务不走代理），跑一个月的 AI 对话与日常高清视频通常绰绰有余。</p></div>
+              </div>
+              <div class="card">
+                <h3>6. 同梯队品牌横向对比定位</h3>
+                <div><p>在 ¥19–¥20 价位区间，无忧（¥19/100GB IPLC）与 <a href="../muguang/index.html">暮光网络</a>（¥20/120GB）、<a href="../lingdongcloud/index.html">灵动云</a>（¥20/100GB）接近。如果你对香港超低延迟（14ms 参考基准）和 IPLC 专线有明确偏好，且月流量在 100GB 内，无忧值得纳入对比表；若追求大流量，同价位下微风网络或全球云流量配额更宽裕。</p></div>
+              </div>
+            </div>
+          </section>
+
           <div class="card card-muted">
             <h3>相关操作</h3>
             <div style="display:flex; flex-wrap:wrap; gap:0.65rem;">

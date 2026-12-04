@@ -148,15 +148,18 @@
               <h3>评测目录</h3>
               <ul class="sidebar-list">
                 <li><a href="#verdict">1. 一句话结论</a></li>
-                <li><a href="#intro">2. 基本介绍与核验分级</a></li>
-                <li><a href="#pricing">3. 套餐价格与带宽表</a></li>
-                <li><a href="#nodes">4. 节点与参考测速表</a></li>
-                <li><a href="#clients">5. 客户端支持</a></li>
-                <li><a href="#ai-streaming">6. AI 与流媒体</a></li>
-                <li><a href="#pros">7. 优点分析</a></li>
-                <li><a href="#cons">8. 缺点分析</a></li>
-                <li><a href="#warnings">10. 购买前注意</a></li>
-                <li><a href="#sources">13. 数据来源</a></li>
+                <li><a href="#intro">2. 架构与透明度分级</a></li>
+                <li><a href="#pricing">3. 套餐配比与带宽表</a></li>
+                <li><a href="#nodes">4. 节点测速与区域解读</a></li>
+                <li><a href="#clients">5. 客户端与协议调优</a></li>
+                <li><a href="#ai-streaming">6. AI 与流媒体实战边界</a></li>
+                <li><a href="#pros">7. 核心优势分析</a></li>
+                <li><a href="#cons">8. 局限与短板分析</a></li>
+                <li><a href="#audience">9. 适合人群画像</a></li>
+                <li><a href="#warnings">10. 购买前风控清单</a></li>
+                <li><a href="#faq">11. 常见疑问 FAQ</a></li>
+                <li><a href="#compare-related">12. 同梯队横向对比</a></li>
+                <li><a href="#sources">13. 数据来源与核验</a></li>
               </ul>
             </div>
           </aside>
@@ -167,8 +170,9 @@
               <p style="margin-bottom:0;"><strong>核心结论：</strong>跨界定位全专线架构服务，支持 Shadowsocks/Trojan 协议与 4–6 台设备，起步参考 ¥20/月起，入门档标称约 ¥0.167/GB；参考站晚高峰香港基准延迟 15 ms、峰值 835 Mbps；适合偏好全专线架构且重视 Trojan 协议兼容性的用户，建议先选择低门槛月付在本地宽带实测确认。</p>
             </div>
 
-            <h2 id="intro">2. 机场基本介绍与信息透明度分级</h2>
+            <h2 id="intro">2. 机场基本介绍、架构定位与透明度分级</h2>
             <p>采用全专线架构的代理机场服务（部分页面称跨界云），支持 Shadowsocks 与 Trojan 协议，基础月付 ¥20/月含 120GB。</p>
+            <p>跨界（部分页面亦称“跨界云”）采用<strong>“全专线架构 + Shadowsocks / Trojan 经典双协议”</strong>设计，聚焦 ¥20/月主流专线市场，地区涵盖港、台、日、新、美及英德欧洲核心节点，整体风格偏向稳定务实。</p>
             <ul>
               <li><strong>参考站公开资料：</strong>全专线基础版 ¥20/月（120GB/4台）、旗舰版 ¥42/月（320GB/6台）；支持 Shadowsocks 与 Trojan 协议。</li>
               <li><strong>参考站测速基准：</strong>参考来源公开基准：2026-11-26 · 1000Mbps 对等宽带 · 20:30–22:30 晚高峰（本地三网独立复测：尚未核实）。</li>
@@ -176,7 +180,12 @@
               <li><strong>尚未核实资料：</strong>库存动态、实际倍率与本地三网延迟尚未核实。</li>
             </ul>
 
-            <h2 id="pricing">3. 套餐价格、流量与带宽表</h2>
+            <h2 id="pricing">3. 套餐价格、流量配比与深度测算</h2>
+            <p>跨界提供两档纯月付方案：</p>
+    <ul>
+      <li><strong>全专线基础版（¥20/月 · 120GB · 500Mbps · 4 台设备）</strong>：折算约 <strong>¥0.167/GB</strong>，配置与同价位专线主力齐平，适合日常跨区办公与流媒体兼顾的个人用户。</li>
+      <li><strong>全专线旗舰版（¥42/月 · 320GB · 1000Mbps · 6 台设备）</strong>：折算降至 <strong>¥0.131/GB</strong>，解锁千兆带宽通道与 6 台并发设备，定价略低于部分 ¥46–¥48 的旗舰档。</li>
+    </ul>
             <div class="table-wrap" style="margin-bottom:1.25rem;">
               <table>
                 <thead>
@@ -209,7 +218,7 @@
               </table>
             </div>
 
-            <h2 id="nodes">4. 节点覆盖与晚高峰参考测速基准</h2>
+            <h2 id="nodes">4. 节点覆盖、晚高峰参考测速与区域解读</h2>
             <p><strong>线路架构：</strong>全专线架构 · <strong>覆盖地区：</strong>香港、台湾、日本、新加坡、美国、英国、德国 · <strong>支持协议：</strong>Shadowsocks、Trojan</p>
             
     <div class="callout callout-info" style="margin-bottom:1rem;">
@@ -328,15 +337,19 @@
       </table>
     </div>
   
+            <div class="callout callout-info" style="margin-top:1rem;"><div class="callout-title">测速样本工程解读</div><p>参考站 2026-11-26 晚高峰测速基准表现稳健：香港 HK 延迟 <code>15 ms</code> / 峰值 <code>835 Mbps</code>（YT 4K <code>128,311 Kbps</code>）；日本 JP 表现十分突出，延迟低至 <code>30 ms</code>、峰值 <code>808 Mbps</code>（YT 4K <code>122,716 Kbps</code>）；台湾 TW <code>17 ms</code> / <code>784 Mbps</code>；新加坡 SG <code>38 ms</code> / <code>782 Mbps</code>。</p>
+    <p>美国 US（<code>120 ms</code> / <code>741 Mbps</code>）与欧洲 EU（<code>132 ms</code> / <code>704 Mbps</code>）同样维持 700Mbps+ 水平，丢包率控制在 <code>0.1% ~ 0.2%</code>。</p></div>
 
-            <h2 id="clients">5. 客户端支持与协议配置</h2>
+            <h2 id="clients">5. 客户端支持与协议选型建议</h2>
             <p>跨界 支持 Shadowsocks、Trojan 协议，可通过订阅链接无缝导入主流多平台客户端（Windows Clash Verge Rev / v2rayN、macOS、iOS Shadowrocket / Stash、Android Clash Meta / v2rayNG 等）。首次配置可参考：<a href="../../guides/subscription-setup/index.html">机场订阅链接配置教程</a>。</p>
+            <p>跨界专注 <strong>Shadowsocks</strong> 与 <strong>Trojan</strong>，这两项协议对所有桌面及移动客户端（包括老款固件与硬路由）拥有极佳兼容性，几乎不会出现客户端内核版本太旧导致节点报错的问题。</p>
 
-            <h2 id="ai-streaming">6. AI 与流媒体支持情况</h2>
+            <h2 id="ai-streaming">6. AI 与流媒体支持情况及实战建议</h2>
             <ul>
               <li><strong>AI 服务访问：</strong>参考资料显示支持 ChatGPT、Claude、Perplexity（实时风控尚未核实）</li>
               <li><strong>流媒体解锁：</strong>参考资料显示支持 Netflix、Disney+、YouTube 4K（实时解锁尚未核实）</li>
             </ul>
+            <p>参考资料显示跨界支持 ChatGPT、Claude、Perplexity 以及 Netflix、Disney+、YouTube 4K。搭配日本（30ms）和美国（120ms）专线基准，应对多平台 AI 与 4K 视频并发较从容。</p>
 
             <h2 id="pros">7. 优点分析</h2>
             <ul><li>全专线架构起步价 ¥20/月（120GB），同时支持 Shadowsocks 与 Trojan</li><li>覆盖亚太及英美欧常用节点区域</li></ul>
@@ -356,6 +369,14 @@
 
             <h2 id="faq">11. 常见疑问 FAQ</h2>
             <div class="faq-list" style="margin-bottom:1.5rem;">
+              <details class="faq-item" open>
+                <summary>跨界偶尔月付套餐售罄怎么办？</summary>
+                <p>由于专线资源控制并发总量，部分热门月付档期售罄后需等待官网补货，或者提前准备一家不限时机场作冷备。</p>
+              </details>
+              <details class="faq-item" open>
+                <summary>基础版 500Mbps 适合几个人用？</summary>
+                <p>支持 4 台设备，非常适合单人多端（手机+平板+两台电脑）使用。</p>
+              </details>
               <details class="faq-item">
                 <summary>跨界云机场 的参考测速数据代表我在家里一定能跑满同样速度吗？</summary>
                 <p>不一定。上表引用的是参考站在 1000Mbps 对等宽带下采集的公开基准样本；不同城市电信/联通/移动路由差异较大，个人真实体验请以低门槛月付自测为准（自测方法见<a href="../../guides/airport-speed-test-method/index.html">科学测速教程</a>）。</p>
@@ -370,8 +391,9 @@
               </details>
             </div>
 
-            <h2 id="compare-related">12. 相关机场比较</h2>
-            <p>你可以把 跨界 与以下同类型服务放在<a href="../../compare/index.html">横向比较工具</a>中同屏对照：</p>
+            <h2 id="compare-related">12. 同梯队横向比较与替代参考</h2>
+            <p>跨界基础版（¥20/120GB）与 <a href="../muguang/index.html">暮光网络</a>（¥20/120GB）参数极为接近：两者 HK 与日本延迟几乎一致（15ms / 30–31ms），区别在于暮光提供 VLESS 协议且进阶版为 ¥38/300GB，而跨界提供 Trojan 协议且旗舰版给到千兆上限与 320GB（¥42）。</p>
+            <p>你还可以将 跨界 与以下同类型服务放入<a href="../../compare/index.html">横向比较工具</a>中同屏对照：</p>
             <ul>
               <li><a href="../breezenet/index.html">微风网络如何？深度评测</a>（¥8/月起 · IEPL/IPLC 专线）</li><li><a href="../muguang/index.html">暮光网络如何？深度评测</a>（¥20/月起 · 专线节点）</li><li><a href="../feimaoyun/index.html">飞猫云如何？深度评测</a>（¥7/月起 · IEPL/IPLC / 优质中转）</li><li><a href="../wuyou/index.html">无忧机场如何？深度评测</a>（¥19/月起 · IPLC 专线）</li>
             </ul>

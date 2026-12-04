@@ -305,6 +305,43 @@
             </div>
           </div>
 
+          <section style="margin-bottom:1.75rem;">
+            <h2>萤火虫 Firefly 工程级架构、套餐与测速深度拆解</h2>
+            <div class="grid grid-2" style="margin-bottom:1.25rem;">
+              <div class="card">
+                <h3>1. 线路架构与品牌定位分析</h3>
+                <div><p>萤火虫（Firefly，部分页面亦标为 Firefly 机场）采用<strong>“VLESS + Trojan 现代抗干扰协议 + 轻量化优质线路”</strong>定位，不盲目堆砌高价专线，而是通过更现代轻便的传输协议为轻度及常规用户提供亲民价格入口。</p></div>
+              </div>
+              <div class="card">
+                <h3>2. 套餐配比与成本精细测算</h3>
+                <div><p>萤火虫提供两档差距较大的方案（参考优惠码 <code>firefly</code>）：</p>
+    <ul>
+      <li><strong>特惠年付折算（约 ¥8/月 · 年付约 ¥96 · 60GB/月 · 300Mbps · 3 台设备）</strong>：折算约 <strong>¥0.133/GB</strong>。注意每月仅有 <strong>60GB 流量且限 3 台设备</strong>，严格适合“几乎不看高清视频、只查网页/文字 AI/收发邮件”的轻度用户，且需按年预付。</li>
+      <li><strong>标准月付版（¥16/月 · 160GB/月 · 600Mbps · 5 台设备）</strong>：折算降至 <strong>¥0.100/GB</strong>，流量几乎翻三倍、带宽上限翻倍到 600Mbps、设备扩展至 5 台，并支持纯月付，性价比和实用弹性远高于入门年付档。</li>
+    </ul></div>
+              </div>
+              <div class="card">
+                <h3>3. 区域测速数据深度解读</h3>
+                <div><p>参考站 2026-11-26 基准测速反映出其“轻量优质线路”的真实定位：香港 HK <code>19 ms</code> / 峰值 <code>546 Mbps</code>；台湾 TW <code>31 ms</code> / <code>519 Mbps</code>；日本 JP <code>49 ms</code> / <code>537 Mbps</code>；新加坡 SG <code>59 ms</code> / <code>518 Mbps</code>；美国 US <code>143 ms</code> / <code>483 Mbps</code>；欧洲 EU <code>172 ms</code> / <code>450 Mbps</code>，全区域丢包率在 <code>0.4% ~ 0.8%</code> 区间。</p>
+    <p>虽然跑分不像千兆 IEPL 纯专线那样飙到 900Mbps+，但 450–546Mbps 峰值依然足够流畅看 4K YouTube（参考码率 60,529–80,481 Kbps），定位非常坦诚务实。</p></div>
+              </div>
+              <div class="card">
+                <h3>4. 客户端选型与协议优化建议</h3>
+                <div><p>萤火虫采用 <strong>VLESS</strong> 与 <strong>Trojan</strong> 双现代协议组合，抛弃了老旧协议特征，在 Clash Verge Rev（Mihomo）、v2rayN、Shadowrocket 与 Clash Meta for Android 下均具备良好的 TLS 伪装与连接稳定性。</p></div>
+              </div>
+            </div>
+            <div class="grid grid-2">
+              <div class="card">
+                <h3>5. AI 工具与流媒体场景稳定性说明</h3>
+                <div><p>参考资料显示萤火虫支持 ChatGPT、Claude 及 Netflix、YouTube Premium。若购买的是 60GB 档，请务必开启 Rule 分流模式并慎用 4K 高码率连续挂机播放，把有限流量留给 AI 和关键查询。</p></div>
+              </div>
+              <div class="card">
+                <h3>6. 同梯队品牌横向对比定位</h3>
+                <div><p>与同样主打低门槛的 <a href="../feimaoyun/index.html">飞猫云</a>（月付 ¥16/350GB）和 <a href="../breezenet/index.html">微风网络</a>（月付 ¥8/200GB）对比：萤火虫在单位流量价格上不占绝对优势，适合偏好 VLESS/Trojan 纯净轻量配置、用量不大且希望用现代协议的新手用户。</p></div>
+              </div>
+            </div>
+          </section>
+
           <div class="card card-muted">
             <h3>相关操作</h3>
             <div style="display:flex; flex-wrap:wrap; gap:0.65rem;">

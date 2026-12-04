@@ -305,6 +305,43 @@
             </div>
           </div>
 
+          <section style="margin-bottom:1.75rem;">
+            <h2>飞V机场 工程级架构、套餐与测速深度拆解</h2>
+            <div class="grid grid-2" style="margin-bottom:1.25rem;">
+              <div class="card">
+                <h3>1. 线路架构与品牌定位分析</h3>
+                <div><p>飞V 在 14 家服务商中扮演着非常独特的角色——它以 <strong>¥4.9/月极低入门价格</strong> 降低新手试错成本，同时提供业内稀缺的 <strong>¥29 / 200GB 不限时（永久不清零）</strong>套餐，是搭建“主力机场 + 冷备应急机场”双保险架构的理想拼图。</p></div>
+              </div>
+              <div class="card">
+                <h3>2. 套餐配比与成本精细测算</h3>
+                <div><p>飞V 两档套餐分别服务于完全不同的用户群：</p>
+    <ul>
+      <li><strong>轻量入门版（¥4.9/月 · 100GB · 300Mbps · 3 台设备）</strong>：折算约 <strong>¥0.049/GB</strong>，不到一杯奶茶钱即可拥有 100GB 月度额度，专门用于初次上手体验、轻度网页浏览或短期应急。</li>
+      <li><strong>不限时海量版（¥29 一次性 · 200GB 不限时 · 500Mbps · 5 台设备）</strong>：流量永久不清零（一次性总价折合 ¥0.145/GB），设备上限扩充至 5 台、带宽升至 500Mbps。只要账户存续，哪怕每月只用 5GB 也能用上两年多，非常适合放在客户端 <code>fallback</code> 故障转移组里当备用节点。</li>
+    </ul></div>
+              </div>
+              <div class="card">
+                <h3>3. 区域测速数据深度解读</h3>
+                <div><p>参考站 2026-11-26 晚高峰测速坦诚反映出其高性价比轻量定位：香港 HK <code>22 ms</code> / 峰值 <code>625 Mbps</code>（YT 4K <code>98,952 Kbps</code>）；台湾 TW <code>29 ms</code> / <code>581 Mbps</code>；日本 JP <code>52 ms</code> / <code>595 Mbps</code>；新加坡 SG <code>53 ms</code> / <code>588 Mbps</code>；美国 US <code>140 ms</code> / <code>540 Mbps</code>；欧洲 EU <code>166 ms</code> / <code>534 Mbps</code>，丢包率在 <code>0.4% ~ 0.8%</code> 之间。</p>
+    <p>结合其“晚高峰带宽有一定限制、节点数量偏精简”的公开注意事项，飞V 并非面向极客千兆跑分的专线机场，而是立足轻量化与应急备份。</p></div>
+              </div>
+              <div class="card">
+                <h3>4. 客户端选型与协议优化建议</h3>
+                <div><p>飞V 支持 <strong>Trojan</strong> 与 <strong>V2Ray</strong> 协议，兼容性广泛。建议搭配客户端多机场聚合功能（见<a href="../../guides/multi-airport-failover-guide/index.html">多机场故障转移教程</a>），把主力专线机场设为首选、飞V 不限时包设为第二备用顺位。</p></div>
+              </div>
+            </div>
+            <div class="grid grid-2">
+              <div class="card">
+                <h3>5. AI 工具与流媒体场景稳定性说明</h3>
+                <div><p>参考资料表明飞V 支持 ChatGPT、Claude 及 YouTube HD、Bilibili 港澳台。对于重度 Netflix 4K 跨区解锁需求并非其强项，定位更偏向基础查阅与轻量应急。</p></div>
+              </div>
+              <div class="card">
+                <h3>6. 同梯队品牌横向对比定位</h3>
+                <div><p>对比同在 ¥10 以内纯月付的 <a href="../breezenet/index.html">微风网络 Breezenet</a>（¥8/200GB IEPL/IPLC）：预算能多出 ¥3 时微风网络的专线配置与 831Mbps 峰值上限明显更强；而飞V 真正的不可替代优势在于 <strong>¥29/200GB 不限时永久不清零备用包</strong>。</p></div>
+              </div>
+            </div>
+          </section>
+
           <div class="card card-muted">
             <h3>相关操作</h3>
             <div style="display:flex; flex-wrap:wrap; gap:0.65rem;">

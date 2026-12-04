@@ -148,15 +148,18 @@
               <h3>评测目录</h3>
               <ul class="sidebar-list">
                 <li><a href="#verdict">1. 一句话结论</a></li>
-                <li><a href="#intro">2. 基本介绍与核验分级</a></li>
-                <li><a href="#pricing">3. 套餐价格与带宽表</a></li>
-                <li><a href="#nodes">4. 节点与参考测速表</a></li>
-                <li><a href="#clients">5. 客户端支持</a></li>
-                <li><a href="#ai-streaming">6. AI 与流媒体</a></li>
-                <li><a href="#pros">7. 优点分析</a></li>
-                <li><a href="#cons">8. 缺点分析</a></li>
-                <li><a href="#warnings">10. 购买前注意</a></li>
-                <li><a href="#sources">13. 数据来源</a></li>
+                <li><a href="#intro">2. 架构与透明度分级</a></li>
+                <li><a href="#pricing">3. 套餐配比与带宽表</a></li>
+                <li><a href="#nodes">4. 节点测速与区域解读</a></li>
+                <li><a href="#clients">5. 客户端与协议调优</a></li>
+                <li><a href="#ai-streaming">6. AI 与流媒体实战边界</a></li>
+                <li><a href="#pros">7. 核心优势分析</a></li>
+                <li><a href="#cons">8. 局限与短板分析</a></li>
+                <li><a href="#audience">9. 适合人群画像</a></li>
+                <li><a href="#warnings">10. 购买前风控清单</a></li>
+                <li><a href="#faq">11. 常见疑问 FAQ</a></li>
+                <li><a href="#compare-related">12. 同梯队横向对比</a></li>
+                <li><a href="#sources">13. 数据来源与核验</a></li>
               </ul>
             </div>
           </aside>
@@ -167,8 +170,9 @@
               <p style="margin-bottom:0;"><strong>核心结论：</strong>全球云定位中转优化服务，支持 VLESS/Trojan 协议与 4–6 台设备，起步参考 ¥20/月起，入门档标称约 ¥0.167/GB；参考站晚高峰香港基准延迟 12 ms、峰值 848 Mbps；适合对延迟极值不敏感、注重 VLESS/Trojan 稳定中转体验的用户，建议先选择低门槛月付在本地宽带实测确认。</p>
             </div>
 
-            <h2 id="intro">2. 机场基本介绍与信息透明度分级</h2>
+            <h2 id="intro">2. 机场基本介绍、架构定位与透明度分级</h2>
             <p>采用经典中转优化架构并支持 VLESS / Trojan 双协议的机场服务，月付约 ¥20/月起含 120GB 流量，提供优惠码 tt88。</p>
+            <p>全球云采用<strong>“经典中转优化架构 + VLESS / Trojan 双现代协议”</strong>设计。正如参考资料中实事求是提到的：它相比全内网 IPLC 专线延迟大约高出 20ms 左右，但换来的是更友好的带宽给付与优惠码（<code>tt88</code>）叠加空间。</p>
             <ul>
               <li><strong>参考站公开资料：</strong>中转经典版 ¥20/月（120GB/4台）、中转海量版 ¥38/月（300GB/6台）；优惠码 tt88，支持 VLESS 与 Trojan。</li>
               <li><strong>参考站测速基准：</strong>参考来源公开基准：2026-11-26 · 1000Mbps 对等宽带 · 20:30–22:30 晚高峰（本地三网独立复测：尚未核实）。</li>
@@ -176,7 +180,12 @@
               <li><strong>尚未核实资料：</strong>各节点具体倍率与本地宽带实测吞吐尚未核实。</li>
             </ul>
 
-            <h2 id="pricing">3. 套餐价格、流量与带宽表</h2>
+            <h2 id="pricing">3. 套餐价格、流量配比与深度测算</h2>
+            <p>全球云提供两档中转月付方案：</p>
+    <ul>
+      <li><strong>中转经典版（约 ¥20/月 · 120GB · 500Mbps · 4 台设备）</strong>：折算约 <strong>¥0.167/GB</strong>，支持优惠码 <code>tt88</code>，满足标准办公与常规观影。</li>
+      <li><strong>中转海量版（¥38/月 · 300GB · 800Mbps · 6 台设备）</strong>：折算降至 <strong>¥0.127/GB</strong>，给到 300GB 月度额度与 800Mbps 上限，单位单价较具竞争力。</li>
+    </ul>
             <div class="table-wrap" style="margin-bottom:1.25rem;">
               <table>
                 <thead>
@@ -209,7 +218,7 @@
               </table>
             </div>
 
-            <h2 id="nodes">4. 节点覆盖与晚高峰参考测速基准</h2>
+            <h2 id="nodes">4. 节点覆盖、晚高峰参考测速与区域解读</h2>
             <p><strong>线路架构：</strong>中转优化 · <strong>覆盖地区：</strong>香港、台湾、日本、新加坡、美国、德国/英国 · <strong>支持协议：</strong>VLESS、Trojan</p>
             
     <div class="callout callout-info" style="margin-bottom:1rem;">
@@ -328,15 +337,19 @@
       </table>
     </div>
   
+            <div class="callout callout-info" style="margin-top:1rem;"><div class="callout-title">测速样本工程解读</div><p>观察参考站 2026-11-26 晚高峰测速基准很有意思：全球云虽然是中转架构，延迟比全内网专线稍微高一点（日本 <code>47 ms</code>、台湾 <code>30 ms</code>、新加坡 <code>59 ms</code>、美国 <code>146 ms</code>），但香港 HK 延迟依然低至 <code>12 ms</code>，且全亚太及欧美<strong>峰值吞吐非常强劲</strong>——香港达 <code>848 Mbps</code>、日本 <code>839 Mbps</code>、台湾 <code>819 Mbps</code>、新加坡 <code>781 Mbps</code>、美国 <code>744 Mbps</code>，丢包率仅 <code>0.1% ~ 0.2%</code>！</p>
+    <p>这印证了“延迟高 20ms 并不影响大带宽吞吐”的工程规律，看 4K 视频、拉取大包和常规浏览依然十分流畅。</p></div>
 
-            <h2 id="clients">5. 客户端支持与协议配置</h2>
+            <h2 id="clients">5. 客户端支持与协议选型建议</h2>
             <p>全球云 支持 VLESS、Trojan 协议，可通过订阅链接无缝导入主流多平台客户端（Windows Clash Verge Rev / v2rayN、macOS、iOS Shadowrocket / Stash、Android Clash Meta / v2rayNG 等）。首次配置可参考：<a href="../../guides/subscription-setup/index.html">机场订阅链接配置教程</a>。</p>
+            <p>全球云仅保留 <strong>VLESS</strong> 与 <strong>Trojan</strong> 两大现代主流 TLS/抗特征协议，在安全性与防干扰方面结构简洁现代，适配 Clash Verge Rev、v2rayN、Shadowrocket、Stash 与 Clash Meta 等客户端。</p>
 
-            <h2 id="ai-streaming">6. AI 与流媒体支持情况</h2>
+            <h2 id="ai-streaming">6. AI 与流媒体支持情况及实战建议</h2>
             <ul>
               <li><strong>AI 服务访问：</strong>参考资料显示支持 ChatGPT、Claude（实时风控尚未核实）</li>
               <li><strong>流媒体解锁：</strong>参考资料显示支持 Netflix、Disney+、YouTube 4K（实时解锁尚未核实）</li>
             </ul>
+            <p>参考资料显示全球云支持 ChatGPT、Claude 以及 Netflix、Disney+、YouTube 4K。搭配其 719–848Mbps 的各区参考吞吐和 0.1%~0.2% 低丢包，无论 4K 流媒体还是 AI 网页使用均可胜任（注意为 AI 固定非香港地区节点）。</p>
 
             <h2 id="pros">7. 优点分析</h2>
             <ul><li>同时提供 VLESS 与 Trojan 现代加密协议，中转海量版折合 ¥0.127/GB</li><li>支持参考优惠码 tt88 降低入手成本</li></ul>
@@ -356,6 +369,14 @@
 
             <h2 id="faq">11. 常见疑问 FAQ</h2>
             <div class="faq-list" style="margin-bottom:1.5rem;">
+              <details class="faq-item" open>
+                <summary>中转机场比 IPLC 专线多出来的 20ms 延迟平时能感觉到吗？</summary>
+                <p>在看视频、浏览网页、使用 ChatGPT/Claude 对话或 Git 拉代码时几乎完全感觉不到 20ms 差异；只有极少数对 RTT 极为敏感的实时 SSH 或竞技互动才会有所察觉。</p>
+              </details>
+              <details class="faq-item" open>
+                <summary>优惠码 tt88 怎么用？</summary>
+                <p>在官网购买套餐结账时输入 tt88 检查是否适用当前账单周期。</p>
+              </details>
               <details class="faq-item">
                 <summary>全球云 的参考测速数据代表我在家里一定能跑满同样速度吗？</summary>
                 <p>不一定。上表引用的是参考站在 1000Mbps 对等宽带下采集的公开基准样本；不同城市电信/联通/移动路由差异较大，个人真实体验请以低门槛月付自测为准（自测方法见<a href="../../guides/airport-speed-test-method/index.html">科学测速教程</a>）。</p>
@@ -370,8 +391,9 @@
               </details>
             </div>
 
-            <h2 id="compare-related">12. 相关机场比较</h2>
-            <p>你可以把 全球云 与以下同类型服务放在<a href="../../compare/index.html">横向比较工具</a>中同屏对照：</p>
+            <h2 id="compare-related">12. 同梯队横向比较与替代参考</h2>
+            <p>对比同价位 ¥20/120GB 的 <a href="../muguang/index.html">暮光网络</a> 与 <a href="../kuajie/index.html">跨界</a>：全球云提供 VLESS+Trojan 双现代协议且优惠码 <code>tt88</code> 可用、香港峰值 848Mbps 略高一点；若对日/新物理延迟有极限游戏级要求，再考虑 <a href="../flashleap/index.html">闪跃</a> 或 <a href="../yinxingren/index.html">隐形人</a> 等纯专线。</p>
+            <p>你还可以将 全球云 与以下同类型服务放入<a href="../../compare/index.html">横向比较工具</a>中同屏对照：</p>
             <ul>
               <li><a href="../breezenet/index.html">微风网络如何？深度评测</a>（¥8/月起 · IEPL/IPLC 专线）</li><li><a href="../muguang/index.html">暮光网络如何？深度评测</a>（¥20/月起 · 专线节点）</li><li><a href="../feimaoyun/index.html">飞猫云如何？深度评测</a>（¥7/月起 · IEPL/IPLC / 优质中转）</li><li><a href="../wuyou/index.html">无忧机场如何？深度评测</a>（¥19/月起 · IPLC 专线）</li>
             </ul>
