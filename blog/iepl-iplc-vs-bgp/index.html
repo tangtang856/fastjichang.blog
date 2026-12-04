@@ -103,44 +103,45 @@
     </nav></div>
     
         <section class="page-banner"><div class="container">
+          <div style="margin-bottom:0.5rem;"><span class="badge badge-official">线路与运营商</span></div>
           <h1>机场中转、BGP 线路与 IPLC / IEPL 专线原理解析</h1>
           <p>在机场节点列表中经常能看到“直连”“BGP 中转”“IPLC/IEPL 专线”等术语。理解这些线路背后的传输链路，有助于判断套餐定价是否合理。</p>
           <p style="font-size:0.86rem; color:var(--text-muted); margin-bottom:0;">发布日期：2026-12-04 · 最后更新：2026-12-04</p>
         </div></section>
         <div class="container article-layout">
           <article class="article-body">
-            <h2 id="line1">一、直连线路（Direct）</h2>
-<p>用户本地宽带直接连接海外 VPS（如美国、日本普通机房）。成本最低，但在跨网国际出口拥堵时段（通常为晚间 20:00–23:00）丢包率和抖动都会显著升高。</p>
+            <h2 id="line1">一、直连线路 vs 国内 BGP 多线中转</h2>
+<p>直连节点是本地宽带直接访问海外机房，跨网出口拥堵时段抖动较大；而国内 BGP 中转则通过多线机房接入后再转发海外落地，有效改善电信/联通/移动三网绕路问题。</p>
 
-<h2 id="line2">二、国内 BGP 多线中转（Relay）</h2>
-<p>流量先经由国内多线 BGP 机房服务器接收，再通过运营商优化链路转发至海外落地机。由于国内到多线机房接入质量更均衡，通常能缓解跨运营商绕路问题。</p>
-
-<h2 id="line3">三、IPLC / IEPL 专线</h2>
-<p>IPLC/IEPL 指国际以太网/租用点对点内网专线，不走公共互联网国际出口拥堵路由，因此延迟稳定且受公网波动影响较小；但由于跨境专线带宽租赁成本高昂，这类节点通常单价较高或带有较高倍率。遇到“超低价无限流量 IEPL 专线”宣传时应保持警惕。</p>
-            
+<h2 id="line2">二、IPLC / IEPL 内网专线特点</h2>
+<p>IPLC/IEPL 指国际点对点内网专线，不走公共互联网国际出口拥堵路由，因此延迟稳定且抗波动能力强；但专线带宽成本高，产品定价一般集中在 ¥19–¥48/月区间，遇到“几块钱不限流量 IEPL”宣传应保持警惕。</p>
+            <h2 id="faq">常见问题 FAQ</h2>
+       <div class="faq-list">
+         <details class="faq-item"><summary>普通中转机场日常够用吗？</summary><p>对于日常网页浏览、AI 文字对话与常规 1080p 视频，优质 BGP 中转即可胜任；追求低延迟与晚高峰高稳定时专线更具优势。</p></details>
+       </div>
             <h2 id="references">延伸阅读与内部关联</h2>
             <ul>
-              <li><a href="../../recommend/stable/index.html">稳定机场节点专题</a></li>
-              <li><a href="../../recommend/premium/index.html">高规格隐私与专线指南</a></li>
+              <li><a href="../cn2-gia-vs-iepl-differences/index.html">CN2 GIA 与 IEPL 深度对比</a></li>
+              <li><a href="../../recommend/premium/index.html">高端专线机场专题</a></li>
             </ul>
           </article>
           <aside class="article-sidebar">
             <div class="sidebar-box">
               <h3>文章目录</h3>
               <ul class="sidebar-list">
-                <li><a href="#line1">一、直连线路（Direct）</a></li>
-                <li><a href="#line2">二、国内 BGP 多线中转（Relay）</a></li>
-                <li><a href="#line3">三、IPLC / IEPL 专线</a></li>
-                
+                <li><a href="#line1">一、直连线路 vs 国内 BGP 多线中转</a></li>
+                <li><a href="#line2">二、IPLC / IEPL 内网专线特点</a></li>
+                <li><a href="#faq">常见问题 FAQ</a></li>
               </ul>
             </div>
             <div class="sidebar-box">
               <h3>相关专题与工具</h3>
               <ul class="sidebar-list">
-                <li><a href="../../recommend/beginner/index.html">新手入门推荐</a></li>
+                <li><a href="../../recommend/index.html">场景推荐专题</a></li>
                 <li><a href="../../ranking/value/index.html">性价比排行榜</a></li>
                 <li><a href="../../compare/index.html">横向比较工具</a></li>
-                <li><a href="../../glossary/index.html">网络知识百科</a></li>
+                <li><a href="../../guides/index.html">30 篇客户端教程</a></li>
+                <li><a href="../../blog/index.html">返回 100 篇文章列表</a></li>
               </ul>
             </div>
           </aside>

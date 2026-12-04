@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Windows 电脑端 VPN 与代理客户端安装配置教程（2026） | FastJichang</title>
-  <meta name="description" content="详解 Windows 10/11 安装官方 VPN 客户端及第三方规则代理软件的步骤、TUN 模式说明与常见连接报错排查。">
+  <meta name="description" content="详解 Windows 10/11 安装代理客户端、系统代理与 TUN 虚拟网卡模式区别及常见连接报错排查。">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://fastjichang.blog/guides/windows/">
   <link rel="icon" type="image/svg+xml" href="../../images/favicon.svg">
@@ -12,18 +12,18 @@
   <meta property="og:site_name" content="FastJichang.blog">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:title" content="Windows 电脑端 VPN 与代理客户端安装配置教程（2026） | FastJichang">
-  <meta property="og:description" content="详解 Windows 10/11 安装官方 VPN 客户端及第三方规则代理软件的步骤、TUN 模式说明与常见连接报错排查。">
+  <meta property="og:description" content="详解 Windows 10/11 安装代理客户端、系统代理与 TUN 虚拟网卡模式区别及常见连接报错排查。">
   <meta property="og:url" content="https://fastjichang.blog/guides/windows/">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Windows 电脑端 VPN 与代理客户端安装配置教程（2026） | FastJichang">
-  <meta name="twitter:description" content="详解 Windows 10/11 安装官方 VPN 客户端及第三方规则代理软件的步骤、TUN 模式说明与常见连接报错排查。">
+  <meta name="twitter:description" content="详解 Windows 10/11 安装代理客户端、系统代理与 TUN 虚拟网卡模式区别及常见连接报错排查。">
   <link rel="stylesheet" href="../../css/style.css">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Windows 端 VPN 与机场客户端配置教程",
-  "description": "详解 Windows 10/11 安装官方 VPN 客户端及第三方规则代理软件的步骤、TUN 模式说明与常见连接报错排查。",
+  "description": "详解 Windows 10/11 安装代理客户端、系统代理与 TUN 虚拟网卡模式区别及常见连接报错排查。",
   "datePublished": "2026-12-04",
   "dateModified": "2026-12-04",
   "author": {
@@ -103,60 +103,66 @@
     </nav></div>
     
         <section class="page-banner"><div class="container">
+          <div style="margin-bottom:0.5rem;"><span class="badge badge-official">基础入门</span></div>
           <h1>Windows 端 VPN 与机场客户端配置教程</h1>
-          <p>在 Windows 10/11 上使用 VPN 或代理机场节点，核心在于区分“官方 VPN 客户端”与“规则代理客户端（系统代理 / TUN 虚拟网卡模式）”。本文提供从安装前准备到连接验证的完整操作步骤。</p>
+          <p>在 Windows 10/11 上使用代理机场节点，核心在于区分“系统 HTTP/SOCKS 代理”与“TUN 虚拟网卡模式”。本文提供从软件校验到连接验证的完整操作步骤。</p>
           <p style="font-size:0.86rem; color:var(--text-muted); margin-bottom:0;">发布日期：2026-12-04 · 最后更新：2026-12-04</p>
         </div></section>
         <div class="container article-layout">
           <article class="article-body">
-            <h2 id="step1">一、安装前检查与软件选择</h2>
-<p>如果你使用的是基于 Shadowsocks / Trojan / VLESS / Hysteria2 协议的代理机场（如 <a href="../../review/breezenet/index.html">微风网络 Breezenet</a>、<a href="../../review/yinxingren/index.html">隐形人</a> 或 <a href="../../review/feimaoyun/index.html">飞猫云</a>），一般需要在桌面代理客户端（如 Clash Verge Rev、v2rayN 等）中导入服务商后台提供的订阅链接，具体导入规则可参考<a href="../subscription-setup/index.html">机场订阅链接配置教程</a>。</p>
-               <p>部分服务商（如 <a href="../../review/wavenet/index.html">浪网 WaveNet</a>）亦提供自有封装客户端，直接登录账户即可拉取节点列表。</p>
+            <h2 id="prep">一、准备条件与注意事项</h2>
+            <p>准备一条有效机场订阅链接，并确认从开源项目官方 Release 获取 Windows 安装包（建议核对 SHA256），同时关闭其他残留网游加速器的虚拟网卡以免路由冲突。</p>
 
-<h2 id="step2">二、官方 VPN 客户端连接步骤</h2>
-<ol>
-                 <li>完成安装后，使用注册账户或账户编号登录客户端。</li>
-                 <li>进入设置菜单，在协议选项中优先选择 <strong>WireGuard</strong>（兼顾延迟与吞吐）；若当前网络阻断 UDP 流量，可切换至 Stealth/OpenVPN TCP 模式。</li>
-                 <li>开启 <strong>Kill Switch（网络锁）</strong> 与内置 DNS 防泄露选项，防止意外断线时真实 IP 暴露。</li>
-                 <li>选择延迟较低的邻近地区节点点击连接，随后验证出口 IP 与 DNS 状态。</li>
-               </ol>
+            <h2 id="steps">二、详细配置步骤</h2>
+            <ol>
+              <li>安装桌面端代理软件（如 Clash Verge Rev 或 v2rayN）并右键以常规用户或管理员权限启动。</li>
+              <li>进入“订阅 / Profiles”标签页粘贴服务商后台复制的订阅 URL 并拉取配置文件，确认系统时间误差在 90 秒以内。</li>
+              <li>将出站模式设为 <strong>Rule（规则分流）</strong>，日常网页浏览可直接开启“系统代理”。</li>
+              <li>若命令行（Git、npm、PowerShell）或桌面应用不走系统代理，请开启 <strong>TUN 模式</strong> 并检查内置 DNS 防泄露选项。</li>
+            </ol>
 
-<h2 id="step3">三、系统代理 vs TUN 虚拟网卡模式</h2>
-<p>使用代理类客户端时，Windows 默认“系统代理”仅接管浏览器等遵循 HTTP/SOCKS 系统设置的程序；命令行工具（Git、npm、PowerShell）、部分桌面游戏及 UWP 应用往往不走系统代理。</p>
-               <p>此时需在客户端内开启 <strong>TUN 模式（虚拟网卡）</strong> 并以管理员权限运行，即可接管全局 UDP/TCP 流量。开启前建议关闭其他残留加速器的虚拟网卡驱动，避免路由冲突。</p>
+            <h2 id="verify">三、验证配置是否生效</h2>
+            <p>连上节点后访问海外技术站点确认通畅，同时访问国内站点验证规则分流直连未出现明显减速，必要时对照 DNS 泄露词条复查。</p>
 
-<h2 id="step4">四、连接后必做的 DNS 泄露与连通检查</h2>
-<p>连上节点却打不开特定站点，最常见的原因是本地 DNS 缓存污染或浏览器开启了私有 DoH 覆盖代理设置。请阅读<a href="../../glossary/dns-leak/index.html">什么是 DNS 泄露与 WebRTC 泄露</a>按步骤排查。</p>
+            <h2 id="pitfalls">四、常见踩坑提醒</h2>
+            <div class="callout callout-warn">
+              <ul style="margin-bottom:0;">
+                <li>切勿同时开启两个以上的系统代理工具或 VPN 软件，否则 127.0.0.1 监听端口与虚拟网卡路由会互相抢占。</li>
+                <li>从不明第三方网盘下载的“汉化整合包”可能植入劫持规则，务必从官方仓库下载。</li>
+              </ul>
+            </div>
+
             <h2 id="faq">常见问题 FAQ</h2>
-         <div class="faq-list">
-           <details class="faq-item"><summary>为什么连上后浏览器能打开网页，但终端（Git / curl）还是超时？</summary><p>因为终端默认不读取 Windows 系统 HTTP 代理，需要开启 TUN 模式或在终端中设置 HTTP_PROXY / HTTPS_PROXY 环境变量。</p></details>
-           <details class="faq-item"><summary>杀毒软件提示虚拟网卡驱动风险怎么办？</summary><p>务必只从官方发布页或开源项目正规 Release 下载安装包并核对 SHA256 校验值，切勿使用来源不明的汉化打包版。</p></details>
-         </div>
-            <h2 id="references">延伸阅读与内部关联</h2>
+       <div class="faq-list">
+         <details class="faq-item"><summary>为什么连上后浏览器能打开网页，但终端（Git / curl）还是超时？</summary><p>因为终端默认不读取 Windows 系统 HTTP 代理，需要开启 TUN 模式或在终端中设置 HTTP_PROXY / HTTPS_PROXY 环境变量。</p></details>
+         <details class="faq-item"><summary>杀毒软件提示虚拟网卡驱动风险怎么办？</summary><p>确认安装包来自官方 GitHub Release 后再放行 TUN 驱动安装，否则普通系统代理模式无需虚拟网卡。</p></details>
+       </div>
+
+            <h2 id="references">延伸阅读与相关入口</h2>
             <ul>
-              <li><a href="../subscription-setup/index.html">机场订阅链接使用与分流教程</a></li>
-              <li><a href="../../glossary/wireguard/index.html">WireGuard 协议原理百科</a></li>
-              <li><a href="../../glossary/dns-leak/index.html">DNS 泄露排查指南</a></li>
+              <li><a href="../clash-verge-rev-guide/index.html">Clash Verge Rev 详细配置教程</a></li>
+              <li><a href="../v2rayn-windows-guide/index.html">v2rayN Windows 客户端教程</a></li>
+              <li><a href="../subscription-setup/index.html">机场订阅链接配置基础</a></li>
             </ul>
           </article>
           <aside class="article-sidebar">
             <div class="sidebar-box">
-              <h3>文章目录</h3>
+              <h3>教程目录</h3>
               <ul class="sidebar-list">
-                <li><a href="#step1">一、安装前检查与软件选择</a></li>
-                <li><a href="#step2">二、官方 VPN 客户端连接步骤</a></li>
-                <li><a href="#step3">三、系统代理 vs TUN 虚拟网卡模式</a></li>
-                <li><a href="#step4">四、连接后必做的 DNS 泄露与连通检查</a></li>
+                <li><a href="#prep">一、准备条件</a></li>
+                <li><a href="#steps">二、详细配置步骤</a></li>
+                <li><a href="#verify">三、验证配置生效</a></li>
+                <li><a href="#pitfalls">四、常见踩坑提醒</a></li>
                 <li><a href="#faq">常见问题 FAQ</a></li>
               </ul>
             </div>
             <div class="sidebar-box">
-              <h3>相关专题与工具</h3>
+              <h3>选型与工具</h3>
               <ul class="sidebar-list">
                 <li><a href="../../recommend/beginner/index.html">新手入门推荐</a></li>
                 <li><a href="../../ranking/value/index.html">性价比排行榜</a></li>
                 <li><a href="../../compare/index.html">横向比较工具</a></li>
-                <li><a href="../../glossary/index.html">网络知识百科</a></li>
+                <li><a href="../../guides/index.html">返回 30 篇教程目录</a></li>
               </ul>
             </div>
           </aside>

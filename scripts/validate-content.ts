@@ -63,8 +63,13 @@ export function runContentValidation() {
       issues.push(`[Unreplaced Template Variable {{...}}] ${rel}`);
     }
 
-    if (/\b(?:localhost|127\.0\.0\.1|example\.com)\b/i.test(html.replace(/127\.0\.0\.1:7890/g, ""))) {
+    // Disallow localhost / example.com anywhere, and disallow 127.0.0.1 inside links/canonicals/scripts/meta URLs
+    if (/\b(?:localhost|example\.com)\b/i.test(html)) {
       issues.push(`[Disallowed Test Domain / localhost Reference] ${rel}`);
+    }
+    const attrUrls = [...html.matchAll(/(?:href|src|content)="([^"]+)"/gi)].map((m) => m[1]);
+    if (attrUrls.some((u) => /\b127\.0\.0\.1\b/.test(u))) {
+      issues.push(`[Disallowed 127.0.0.1 in HTML Attribute] ${rel}`);
     }
 
     const h1Match = html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i);

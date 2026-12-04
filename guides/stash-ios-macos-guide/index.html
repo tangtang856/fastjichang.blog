@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stash 客户端配置文件导入、Rule-Set 与策略组教程 | FastJichang</title>
+  <meta name="description" content="讲解在 iPhone、iPad 与 Mac 上使用 Stash 完整加载 Clash YAML 订阅、配置策略组与苹果生态 iCloud 同步。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://fastjichang.blog/guides/stash-ios-macos-guide/">
+  <link rel="icon" type="image/svg+xml" href="../../images/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FastJichang.blog">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="Stash 客户端配置文件导入、Rule-Set 与策略组教程 | FastJichang">
+  <meta property="og:description" content="讲解在 iPhone、iPad 与 Mac 上使用 Stash 完整加载 Clash YAML 订阅、配置策略组与苹果生态 iCloud 同步。">
+  <meta property="og:url" content="https://fastjichang.blog/guides/stash-ios-macos-guide/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Stash 客户端配置文件导入、Rule-Set 与策略组教程 | FastJichang">
+  <meta name="twitter:description" content="讲解在 iPhone、iPad 与 Mac 上使用 Stash 完整加载 Clash YAML 订阅、配置策略组与苹果生态 iCloud 同步。">
+  <link rel="stylesheet" href="../../css/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Stash 客户端配置文件导入、Rule-Set 与策略组教程",
+  "description": "讲解在 iPhone、iPad 与 Mac 上使用 Stash 完整加载 Clash YAML 订阅、配置策略组与苹果生态 iCloud 同步。",
+  "datePublished": "2026-12-04",
+  "dateModified": "2026-12-04",
+  "author": {
+    "@type": "Organization",
+    "name": "FastJichang.blog"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "FastJichang.blog"
+  },
+  "mainEntityOfPage": "https://fastjichang.blog/guides/stash-ios-macos-guide/"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首页",
+      "item": "https://fastjichang.blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "使用教程",
+      "item": "https://fastjichang.blog/guides/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Stash 客户端配置文件导入、Rule-Set 与策略组教程",
+      "item": "https://fastjichang.blog/guides/stash-ios-macos-guide/"
+    }
+  ]
+}
+  </script>
+</head>
+<body data-base-prefix="../../">
+  <a class="skip-link" href="#main-content">跳至主要内容</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-logo" href="../../index.html">
+        <span class="logo-mark" aria-hidden="true">FJ</span>
+        <span>FastJichang.blog</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="主导航">
+        <a href="../../index.html">首页</a>
+          <a href="../../recommend/index.html">机场推荐</a>
+          <a href="../../ranking/overall/index.html">机场排行</a>
+          <a href="../../review/index.html">机场评测</a>
+          <a href="../../compare/index.html">机场对比</a>
+          <a href="../../guides/index.html" class="is-active" aria-current="page">使用教程</a>
+          <a href="../../blog/index.html">博客文章</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-icon" id="search-open-btn" aria-label="站内搜索">
+          搜索
+        </button>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="展开菜单">
+          菜单
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container" style="padding-top: 1.25rem;"><nav class="breadcrumb" aria-label="面包屑导航">
+      <a href="../../index.html">首页</a> <span aria-hidden="true">/</span>
+      <a href="../../guides/index.html">使用教程</a> <span aria-hidden="true">/</span>
+      <span aria-current="page">Stash 客户端配置文件导入、Rule-Set 与策略组教程</span>
+    </nav></div>
+    
+        <section class="page-banner"><div class="container">
+          <div style="margin-bottom:0.5rem;"><span class="badge badge-official">移动客户端</span></div>
+          <h1>Stash 客户端配置文件导入、Rule-Set 与策略组教程</h1>
+          <p>Stash 是专为苹果生态（iOS / iPadOS / macOS / tvOS）打造且兼容 Clash 规则语法的客户端，适合希望跨多台苹果设备同步订阅与分流规则的用户。</p>
+          <p style="font-size:0.86rem; color:var(--text-muted); margin-bottom:0;">发布日期：2026-12-04 · 最后更新：2026-12-04</p>
+        </div></section>
+        <div class="container article-layout">
+          <article class="article-body">
+            <h2 id="prep">一、准备条件与注意事项</h2>
+            <p>准备机场提供的 Clash YAML 订阅链接及苹果设备环境。</p>
+
+            <h2 id="steps">二、详细配置步骤</h2>
+            <ol>
+              <li>打开 Stash，在配置文件界面点击“从 URL 下载配置”，粘贴机场 Clash 订阅 URL。</li>
+              <li>下载激活后，可在首页直接看到各策略组（如默认代理、流媒体、AI 服务）的选点卡片。</li>
+              <li>确认出站模式设置为 <strong>规则（Rule）</strong>；如需 iPhone 与 Mac 同步规则，开启 iCloud 同步选项。</li>
+              <li>通过“网络诊断 / 请求列表”实时检查单个域名的规则命中情况与 DNS 解析来源。</li>
+            </ol>
+
+            <h2 id="verify">三、验证配置是否生效</h2>
+            <p>打开“请求”监控窗口，访问目标海外站点确认其命中的正是策略组预期的国家节点。</p>
+
+            <h2 id="pitfalls">四、常见踩坑提醒</h2>
+            <div class="callout callout-warn">
+              <ul style="margin-bottom:0;">
+                <li>部分极旧版本的 Clash 语法在严格校验下会报错，可联系服务商切换新版 Clash Meta 订阅链接。</li>
+                <li>在苹果设备上同时开启系统“iCloud 专用代理（Private Relay）”可能与第三方规则代理产生冲突。</li>
+              </ul>
+            </div>
+
+            <h2 id="faq">常见问题 FAQ</h2>
+       <div class="faq-list">
+         <details class="faq-item"><summary>Stash 和 Shadowrocket 主要区别是什么？</summary><p>Stash 完整原生兼容 Clash YAML 配置与策略组体系，更适合桌面 Clash 用户在苹果设备无缝衔接；Shadowrocket 更轻量直观。</p></details>
+         <details class="faq-item"><summary>可以搭配机场提供的覆写（Override）使用吗？</summary><p>可以，Stash 内置覆写与 Rule-Set 机制，适合做精细化分流。</p></details>
+       </div>
+
+            <h2 id="references">延伸阅读与相关入口</h2>
+            <ul>
+              <li><a href="../ios/index.html">iOS 通用配置教程</a></li>
+              <li><a href="../apple-tv-proxy-guide/index.html">Apple TV 代理组网教程</a></li>
+            </ul>
+          </article>
+          <aside class="article-sidebar">
+            <div class="sidebar-box">
+              <h3>教程目录</h3>
+              <ul class="sidebar-list">
+                <li><a href="#prep">一、准备条件</a></li>
+                <li><a href="#steps">二、详细配置步骤</a></li>
+                <li><a href="#verify">三、验证配置生效</a></li>
+                <li><a href="#pitfalls">四、常见踩坑提醒</a></li>
+                <li><a href="#faq">常见问题 FAQ</a></li>
+              </ul>
+            </div>
+            <div class="sidebar-box">
+              <h3>选型与工具</h3>
+              <ul class="sidebar-list">
+                <li><a href="../../recommend/beginner/index.html">新手入门推荐</a></li>
+                <li><a href="../../ranking/value/index.html">性价比排行榜</a></li>
+                <li><a href="../../compare/index.html">横向比较工具</a></li>
+                <li><a href="../../guides/index.html">返回 30 篇教程目录</a></li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>FastJichang.blog</h4>
+          <p style="font-size: 0.9rem; color: #94a3b8;">
+            专注中文机场节点、VPN 资费核验、传输协议科普与客户端使用教程的独立信息门户。严格区分官方公开资料与尚未核实项，不虚构测速与评分。
+          </p>
+        </div>
+        <div>
+          <h4>核心导航</h4>
+          <ul class="footer-links">
+            <li><a href="../../index.html">首页总览</a></li>
+            <li><a href="../../recommend/index.html">机场推荐专题</a></li>
+            <li><a href="../../ranking/overall/index.html">综合排行榜</a></li>
+            <li><a href="../../ranking/value/index.html">性价比排行榜</a></li>
+            <li><a href="../../compare/index.html">横向比较工具</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>教程与百科</h4>
+          <ul class="footer-links">
+            <li><a href="../../guides/windows/index.html">Windows 教程</a></li>
+            <li><a href="../../guides/android/index.html">Android 教程</a></li>
+            <li><a href="../../guides/ios/index.html">iOS 教程</a></li>
+            <li><a href="../../guides/macos/index.html">macOS 教程</a></li>
+            <li><a href="../../glossary/index.html">网络知识百科</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>站点信息与合规</h4>
+          <ul class="footer-links">
+            <li><a href="../../editorial-policy/index.html">编辑政策与核验标准</a></li>
+            <li><a href="../../about/index.html">关于我们</a></li>
+            <li><a href="../../contact/index.html">联系方式</a></li>
+            <li><a href="../../privacy-policy/index.html">隐私政策</a></li>
+            <li><a href="../../disclaimer/index.html">免责声明</a></li>
+            <li><a href="../../sitemap-index.xml">Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 FastJichang.blog · 仅提供网络技术与公开资费资料参考</span>
+        <span>域名：fastjichang.blog</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="search-modal" id="search-modal" role="dialog" aria-modal="true" aria-labelledby="search-dialog-title">
+    <div class="search-dialog">
+      <div class="search-input-row">
+        <span id="search-dialog-title" style="font-weight: 700; font-size: 0.9rem;">站内搜索</span>
+        <input class="search-input" id="search-input" type="search" placeholder="输入关键词，如：机场推荐、性价比、WireGuard、教程..." autocomplete="off">
+        <button type="button" class="btn btn-secondary btn-sm" id="search-close-btn">关闭</button>
+      </div>
+      <div class="search-results" id="search-results"></div>
+    </div>
+  </div>
+
+  <script src="../../js/search-index.js"></script>
+  <script src="../../js/main.js"></script>
+</body>
+</html>

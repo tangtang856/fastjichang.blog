@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OpenWrt 软路由 PassWall 订阅接入、分流模式与 DNS 设置教程 | FastJichang</title>
+  <meta name="description" content="讲解在 OpenWrt 固件中配置 PassWall 节点订阅、中国列表分流模式、UDP 转发以及 DNS 防污染参数。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://fastjichang.blog/guides/openwrt-passwall-guide/">
+  <link rel="icon" type="image/svg+xml" href="../../images/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FastJichang.blog">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="OpenWrt 软路由 PassWall 订阅接入、分流模式与 DNS 设置教程 | FastJichang">
+  <meta property="og:description" content="讲解在 OpenWrt 固件中配置 PassWall 节点订阅、中国列表分流模式、UDP 转发以及 DNS 防污染参数。">
+  <meta property="og:url" content="https://fastjichang.blog/guides/openwrt-passwall-guide/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="OpenWrt 软路由 PassWall 订阅接入、分流模式与 DNS 设置教程 | FastJichang">
+  <meta name="twitter:description" content="讲解在 OpenWrt 固件中配置 PassWall 节点订阅、中国列表分流模式、UDP 转发以及 DNS 防污染参数。">
+  <link rel="stylesheet" href="../../css/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "OpenWrt 软路由 PassWall 订阅接入、分流模式与 DNS 设置教程",
+  "description": "讲解在 OpenWrt 固件中配置 PassWall 节点订阅、中国列表分流模式、UDP 转发以及 DNS 防污染参数。",
+  "datePublished": "2026-12-04",
+  "dateModified": "2026-12-04",
+  "author": {
+    "@type": "Organization",
+    "name": "FastJichang.blog"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "FastJichang.blog"
+  },
+  "mainEntityOfPage": "https://fastjichang.blog/guides/openwrt-passwall-guide/"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首页",
+      "item": "https://fastjichang.blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "使用教程",
+      "item": "https://fastjichang.blog/guides/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "OpenWrt 软路由 PassWall 订阅接入、分流模式与 DNS 设置教程",
+      "item": "https://fastjichang.blog/guides/openwrt-passwall-guide/"
+    }
+  ]
+}
+  </script>
+</head>
+<body data-base-prefix="../../">
+  <a class="skip-link" href="#main-content">跳至主要内容</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-logo" href="../../index.html">
+        <span class="logo-mark" aria-hidden="true">FJ</span>
+        <span>FastJichang.blog</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="主导航">
+        <a href="../../index.html">首页</a>
+          <a href="../../recommend/index.html">机场推荐</a>
+          <a href="../../ranking/overall/index.html">机场排行</a>
+          <a href="../../review/index.html">机场评测</a>
+          <a href="../../compare/index.html">机场对比</a>
+          <a href="../../guides/index.html" class="is-active" aria-current="page">使用教程</a>
+          <a href="../../blog/index.html">博客文章</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-icon" id="search-open-btn" aria-label="站内搜索">
+          搜索
+        </button>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="展开菜单">
+          菜单
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container" style="padding-top: 1.25rem;"><nav class="breadcrumb" aria-label="面包屑导航">
+      <a href="../../index.html">首页</a> <span aria-hidden="true">/</span>
+      <a href="../../guides/index.html">使用教程</a> <span aria-hidden="true">/</span>
+      <span aria-current="page">OpenWrt 软路由 PassWall 订阅接入、分流模式与 DNS 设置教程</span>
+    </nav></div>
+    
+        <section class="page-banner"><div class="container">
+          <div style="margin-bottom:0.5rem;"><span class="badge badge-official">路由器与旁路由</span></div>
+          <h1>OpenWrt 软路由 PassWall 订阅接入、分流模式与 DNS 设置教程</h1>
+          <p>在家庭软路由部署代理服务，可以让客厅电视、游戏机与所有手机电脑免装客户端直接实现局域网智能分流。PassWall 是 OpenWrt 生态中非常直观的插件之一。</p>
+          <p style="font-size:0.86rem; color:var(--text-muted); margin-bottom:0;">发布日期：2026-12-04 · 最后更新：2026-12-04</p>
+        </div></section>
+        <div class="container article-layout">
+          <article class="article-body">
+            <h2 id="prep">一、准备条件与注意事项</h2>
+            <p>已刷入包含 PassWall 插件的 OpenWrt 路由器，确认路由器系统时间已通过 NTP 准确校准。</p>
+
+            <h2 id="steps">二、详细配置步骤</h2>
+            <ol>
+              <li>登录 OpenWrt 管理后台，进入“服务 → PassWall → 节点订阅”，点击“添加”填入机场订阅 URL。</li>
+              <li>保存并点击“手动订阅”，在节点列表中确认各节点均已正常解析，同时检查硬件芯片算力是否足以支撑加密转发。</li>
+              <li>进入“基本设置”，将 TCP/UDP 默认节点设为稳定中转或专线节点，分流模式建议选 <strong>中国列表以外（GFWList / ChinaList 组合）</strong>。</li>
+              <li>在“DNS”页签选择安全的远程加密解析或 ChinaDNS-NG 组合，保存应用并观察运行状态指示灯全绿。</li>
+            </ol>
+
+            <h2 id="verify">三、验证配置是否生效</h2>
+            <p>在连接该路由器 Wi-Fi 的手机上不开启任何 App，直接访问国内外网站检查分流效果。</p>
+
+            <h2 id="pitfalls">四、常见踩坑提醒</h2>
+            <div class="callout callout-warn">
+              <ul style="margin-bottom:0;">
+                <li>老旧低端硬路由 CPU 没有 AES 硬件指令集或性能较弱时，跑 Hysteria2 或高带宽 TLS 加密会瞬间 CPU 100% 满载卡死。</li>
+                <li>若开启了 IPv6 穿透而机场节点不支持 IPv6，可能导致部分网站一直转圈等待 IPv6 超时。</li>
+              </ul>
+            </div>
+
+            <h2 id="faq">常见问题 FAQ</h2>
+       <div class="faq-list">
+         <details class="faq-item"><summary>PassWall 和 OpenClash 选哪个好？</summary><p>PassWall 界面参数直白、低内存路由器更轻量；OpenClash 与桌面 Clash YAML 规则生态完全同步，可玩性更高。</p></details>
+         <details class="faq-item"><summary>为什么软路由显示已运行但手机打不开网页？</summary><p>90% 原因是 DNS 转发端口设置错误、路由器本身没有设置正确 NTP 时间或防火墙/旁路由网关指向有误。</p></details>
+       </div>
+
+            <h2 id="references">延伸阅读与相关入口</h2>
+            <ul>
+              <li><a href="../openwrt-openclash-guide/index.html">OpenWrt OpenClash 模式教程</a></li>
+              <li><a href="../router-bypass-lan-guide/index.html">旁路由网关与 DNS 配置教程</a></li>
+            </ul>
+          </article>
+          <aside class="article-sidebar">
+            <div class="sidebar-box">
+              <h3>教程目录</h3>
+              <ul class="sidebar-list">
+                <li><a href="#prep">一、准备条件</a></li>
+                <li><a href="#steps">二、详细配置步骤</a></li>
+                <li><a href="#verify">三、验证配置生效</a></li>
+                <li><a href="#pitfalls">四、常见踩坑提醒</a></li>
+                <li><a href="#faq">常见问题 FAQ</a></li>
+              </ul>
+            </div>
+            <div class="sidebar-box">
+              <h3>选型与工具</h3>
+              <ul class="sidebar-list">
+                <li><a href="../../recommend/beginner/index.html">新手入门推荐</a></li>
+                <li><a href="../../ranking/value/index.html">性价比排行榜</a></li>
+                <li><a href="../../compare/index.html">横向比较工具</a></li>
+                <li><a href="../../guides/index.html">返回 30 篇教程目录</a></li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>FastJichang.blog</h4>
+          <p style="font-size: 0.9rem; color: #94a3b8;">
+            专注中文机场节点、VPN 资费核验、传输协议科普与客户端使用教程的独立信息门户。严格区分官方公开资料与尚未核实项，不虚构测速与评分。
+          </p>
+        </div>
+        <div>
+          <h4>核心导航</h4>
+          <ul class="footer-links">
+            <li><a href="../../index.html">首页总览</a></li>
+            <li><a href="../../recommend/index.html">机场推荐专题</a></li>
+            <li><a href="../../ranking/overall/index.html">综合排行榜</a></li>
+            <li><a href="../../ranking/value/index.html">性价比排行榜</a></li>
+            <li><a href="../../compare/index.html">横向比较工具</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>教程与百科</h4>
+          <ul class="footer-links">
+            <li><a href="../../guides/windows/index.html">Windows 教程</a></li>
+            <li><a href="../../guides/android/index.html">Android 教程</a></li>
+            <li><a href="../../guides/ios/index.html">iOS 教程</a></li>
+            <li><a href="../../guides/macos/index.html">macOS 教程</a></li>
+            <li><a href="../../glossary/index.html">网络知识百科</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>站点信息与合规</h4>
+          <ul class="footer-links">
+            <li><a href="../../editorial-policy/index.html">编辑政策与核验标准</a></li>
+            <li><a href="../../about/index.html">关于我们</a></li>
+            <li><a href="../../contact/index.html">联系方式</a></li>
+            <li><a href="../../privacy-policy/index.html">隐私政策</a></li>
+            <li><a href="../../disclaimer/index.html">免责声明</a></li>
+            <li><a href="../../sitemap-index.xml">Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 FastJichang.blog · 仅提供网络技术与公开资费资料参考</span>
+        <span>域名：fastjichang.blog</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="search-modal" id="search-modal" role="dialog" aria-modal="true" aria-labelledby="search-dialog-title">
+    <div class="search-dialog">
+      <div class="search-input-row">
+        <span id="search-dialog-title" style="font-weight: 700; font-size: 0.9rem;">站内搜索</span>
+        <input class="search-input" id="search-input" type="search" placeholder="输入关键词，如：机场推荐、性价比、WireGuard、教程..." autocomplete="off">
+        <button type="button" class="btn btn-secondary btn-sm" id="search-close-btn">关闭</button>
+      </div>
+      <div class="search-results" id="search-results"></div>
+    </div>
+  </div>
+
+  <script src="../../js/search-index.js"></script>
+  <script src="../../js/main.js"></script>
+</body>
+</html>

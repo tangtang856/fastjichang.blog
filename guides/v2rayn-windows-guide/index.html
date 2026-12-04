@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>v2rayN Windows 客户端配置、路由规则与内核切换教程 | FastJichang</title>
+  <meta name="description" content="图文思路讲解 v2rayN 在 Windows 下的订阅分组添加、Xray/sing-box 核心切换以及绕过大陆路由配置。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://fastjichang.blog/guides/v2rayn-windows-guide/">
+  <link rel="icon" type="image/svg+xml" href="../../images/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FastJichang.blog">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="v2rayN Windows 客户端配置、路由规则与内核切换教程 | FastJichang">
+  <meta property="og:description" content="图文思路讲解 v2rayN 在 Windows 下的订阅分组添加、Xray/sing-box 核心切换以及绕过大陆路由配置。">
+  <meta property="og:url" content="https://fastjichang.blog/guides/v2rayn-windows-guide/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="v2rayN Windows 客户端配置、路由规则与内核切换教程 | FastJichang">
+  <meta name="twitter:description" content="图文思路讲解 v2rayN 在 Windows 下的订阅分组添加、Xray/sing-box 核心切换以及绕过大陆路由配置。">
+  <link rel="stylesheet" href="../../css/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "v2rayN Windows 客户端配置、路由规则与内核切换教程",
+  "description": "图文思路讲解 v2rayN 在 Windows 下的订阅分组添加、Xray/sing-box 核心切换以及绕过大陆路由配置。",
+  "datePublished": "2026-12-04",
+  "dateModified": "2026-12-04",
+  "author": {
+    "@type": "Organization",
+    "name": "FastJichang.blog"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "FastJichang.blog"
+  },
+  "mainEntityOfPage": "https://fastjichang.blog/guides/v2rayn-windows-guide/"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首页",
+      "item": "https://fastjichang.blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "使用教程",
+      "item": "https://fastjichang.blog/guides/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "v2rayN Windows 客户端配置、路由规则与内核切换教程",
+      "item": "https://fastjichang.blog/guides/v2rayn-windows-guide/"
+    }
+  ]
+}
+  </script>
+</head>
+<body data-base-prefix="../../">
+  <a class="skip-link" href="#main-content">跳至主要内容</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-logo" href="../../index.html">
+        <span class="logo-mark" aria-hidden="true">FJ</span>
+        <span>FastJichang.blog</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="主导航">
+        <a href="../../index.html">首页</a>
+          <a href="../../recommend/index.html">机场推荐</a>
+          <a href="../../ranking/overall/index.html">机场排行</a>
+          <a href="../../review/index.html">机场评测</a>
+          <a href="../../compare/index.html">机场对比</a>
+          <a href="../../guides/index.html" class="is-active" aria-current="page">使用教程</a>
+          <a href="../../blog/index.html">博客文章</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-icon" id="search-open-btn" aria-label="站内搜索">
+          搜索
+        </button>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="展开菜单">
+          菜单
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container" style="padding-top: 1.25rem;"><nav class="breadcrumb" aria-label="面包屑导航">
+      <a href="../../index.html">首页</a> <span aria-hidden="true">/</span>
+      <a href="../../guides/index.html">使用教程</a> <span aria-hidden="true">/</span>
+      <span aria-current="page">v2rayN Windows 客户端配置、路由规则与内核切换教程</span>
+    </nav></div>
+    
+        <section class="page-banner"><div class="container">
+          <div style="margin-bottom:0.5rem;"><span class="badge badge-official">桌面客户端</span></div>
+          <h1>v2rayN Windows 客户端配置、路由规则与内核切换教程</h1>
+          <p>v2rayN 是 Windows 平台老牌且轻量的开源代理工具，支持同时挂载 Xray-core 与 sing-box 双内核，几乎通吃市面上所有 Shadowsocks、Trojan 与 VLESS 机场。</p>
+          <p style="font-size:0.86rem; color:var(--text-muted); margin-bottom:0;">发布日期：2026-12-04 · 最后更新：2026-12-04</p>
+        </div></section>
+        <div class="container article-layout">
+          <article class="article-body">
+            <h2 id="prep">一、准备条件与注意事项</h2>
+            <p>从官方 Release 下载含核心依赖的压缩包解压到纯英文路径文件夹（如 <code>D:\Tools\v2rayN</code>），避免中文路径引发权限异常。</p>
+
+            <h2 id="steps">二、详细配置步骤</h2>
+            <ol>
+              <li>运行 <code>v2rayN.exe</code>，点击顶部“订阅分组 → 订阅分组设置 → 添加”，填入备注名和机场订阅地址。</li>
+              <li>点击“订阅分组 → 更新全部订阅（不通过代理或通过代理）”，拉取完整节点列表。</li>
+              <li>在底部状态栏或“路由设置”中切换预置规则为 <strong>绕过大陆（Bypass mainland）</strong>，确保国内流量直连。</li>
+              <li>底部“系统代理”切换为“自动配置系统代理”，如遇个别节点不支持当前内核，可在“核心类型设置”里切换 Xray 或 sing-box。</li>
+            </ol>
+
+            <h2 id="verify">三、验证配置是否生效</h2>
+            <p>选中任意节点按回车设为活动服务器，观察状态栏速度提示及浏览器实际连通性。</p>
+
+            <h2 id="pitfalls">四、常见踩坑提醒</h2>
+            <div class="callout callout-warn">
+              <ul style="margin-bottom:0;">
+                <li>解压路径包含中文或放在受系统 UAC 严格保护的 <code>C:\Program Files</code> 下容易导致核心日志写入失败。</li>
+                <li>默认“清除系统代理”与“自动配置系统代理”务必分清，退出软件前应让软件正常清理系统代理。</li>
+              </ul>
+            </div>
+
+            <h2 id="faq">常见问题 FAQ</h2>
+       <div class="faq-list">
+         <details class="faq-item"><summary>为什么 v2rayN 更新订阅后节点列表是空的？</summary><p>检查机场提供的是否为 Clash YAML 专用链接；v2rayN 标准支持 Base64 通用订阅或支持解析的格式，请在后台复制对应格式订阅。</p></details>
+         <details class="faq-item"><summary>如何批量剔除超时节点？</summary><p>全选节点后按 Ctrl+R 执行真连接延迟测试（URL Test），可直观看到有效可用节点。</p></details>
+       </div>
+
+            <h2 id="references">延伸阅读与相关入口</h2>
+            <ul>
+              <li><a href="../clash-verge-rev-guide/index.html">Clash Verge Rev 配置教程</a></li>
+              <li><a href="../../glossary/ss-trojan-vless/index.html">SS / Trojan / VLESS 协议对比</a></li>
+            </ul>
+          </article>
+          <aside class="article-sidebar">
+            <div class="sidebar-box">
+              <h3>教程目录</h3>
+              <ul class="sidebar-list">
+                <li><a href="#prep">一、准备条件</a></li>
+                <li><a href="#steps">二、详细配置步骤</a></li>
+                <li><a href="#verify">三、验证配置生效</a></li>
+                <li><a href="#pitfalls">四、常见踩坑提醒</a></li>
+                <li><a href="#faq">常见问题 FAQ</a></li>
+              </ul>
+            </div>
+            <div class="sidebar-box">
+              <h3>选型与工具</h3>
+              <ul class="sidebar-list">
+                <li><a href="../../recommend/beginner/index.html">新手入门推荐</a></li>
+                <li><a href="../../ranking/value/index.html">性价比排行榜</a></li>
+                <li><a href="../../compare/index.html">横向比较工具</a></li>
+                <li><a href="../../guides/index.html">返回 30 篇教程目录</a></li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>FastJichang.blog</h4>
+          <p style="font-size: 0.9rem; color: #94a3b8;">
+            专注中文机场节点、VPN 资费核验、传输协议科普与客户端使用教程的独立信息门户。严格区分官方公开资料与尚未核实项，不虚构测速与评分。
+          </p>
+        </div>
+        <div>
+          <h4>核心导航</h4>
+          <ul class="footer-links">
+            <li><a href="../../index.html">首页总览</a></li>
+            <li><a href="../../recommend/index.html">机场推荐专题</a></li>
+            <li><a href="../../ranking/overall/index.html">综合排行榜</a></li>
+            <li><a href="../../ranking/value/index.html">性价比排行榜</a></li>
+            <li><a href="../../compare/index.html">横向比较工具</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>教程与百科</h4>
+          <ul class="footer-links">
+            <li><a href="../../guides/windows/index.html">Windows 教程</a></li>
+            <li><a href="../../guides/android/index.html">Android 教程</a></li>
+            <li><a href="../../guides/ios/index.html">iOS 教程</a></li>
+            <li><a href="../../guides/macos/index.html">macOS 教程</a></li>
+            <li><a href="../../glossary/index.html">网络知识百科</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>站点信息与合规</h4>
+          <ul class="footer-links">
+            <li><a href="../../editorial-policy/index.html">编辑政策与核验标准</a></li>
+            <li><a href="../../about/index.html">关于我们</a></li>
+            <li><a href="../../contact/index.html">联系方式</a></li>
+            <li><a href="../../privacy-policy/index.html">隐私政策</a></li>
+            <li><a href="../../disclaimer/index.html">免责声明</a></li>
+            <li><a href="../../sitemap-index.xml">Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 FastJichang.blog · 仅提供网络技术与公开资费资料参考</span>
+        <span>域名：fastjichang.blog</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="search-modal" id="search-modal" role="dialog" aria-modal="true" aria-labelledby="search-dialog-title">
+    <div class="search-dialog">
+      <div class="search-input-row">
+        <span id="search-dialog-title" style="font-weight: 700; font-size: 0.9rem;">站内搜索</span>
+        <input class="search-input" id="search-input" type="search" placeholder="输入关键词，如：机场推荐、性价比、WireGuard、教程..." autocomplete="off">
+        <button type="button" class="btn btn-secondary btn-sm" id="search-close-btn">关闭</button>
+      </div>
+      <div class="search-results" id="search-results"></div>
+    </div>
+  </div>
+
+  <script src="../../js/search-index.js"></script>
+  <script src="../../js/main.js"></script>
+</body>
+</html>

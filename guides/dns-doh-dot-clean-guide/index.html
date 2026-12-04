@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>客户端内置加密 DNS（DoH/DoT）防污染与防泄露设置教程 | FastJichang</title>
+  <meta name="description" content="详解如何在代理客户端中合理配置直连 DNS 与海外加密 DNS（DoH/DoT），避免解析错误和 ISP 污染。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://fastjichang.blog/guides/dns-doh-dot-clean-guide/">
+  <link rel="icon" type="image/svg+xml" href="../../images/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FastJichang.blog">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="客户端内置加密 DNS（DoH/DoT）防污染与防泄露设置教程 | FastJichang">
+  <meta property="og:description" content="详解如何在代理客户端中合理配置直连 DNS 与海外加密 DNS（DoH/DoT），避免解析错误和 ISP 污染。">
+  <meta property="og:url" content="https://fastjichang.blog/guides/dns-doh-dot-clean-guide/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="客户端内置加密 DNS（DoH/DoT）防污染与防泄露设置教程 | FastJichang">
+  <meta name="twitter:description" content="详解如何在代理客户端中合理配置直连 DNS 与海外加密 DNS（DoH/DoT），避免解析错误和 ISP 污染。">
+  <link rel="stylesheet" href="../../css/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "客户端内置加密 DNS（DoH/DoT）防污染与防泄露设置教程",
+  "description": "详解如何在代理客户端中合理配置直连 DNS 与海外加密 DNS（DoH/DoT），避免解析错误和 ISP 污染。",
+  "datePublished": "2026-12-04",
+  "dateModified": "2026-12-04",
+  "author": {
+    "@type": "Organization",
+    "name": "FastJichang.blog"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "FastJichang.blog"
+  },
+  "mainEntityOfPage": "https://fastjichang.blog/guides/dns-doh-dot-clean-guide/"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首页",
+      "item": "https://fastjichang.blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "使用教程",
+      "item": "https://fastjichang.blog/guides/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "客户端内置加密 DNS（DoH/DoT）防污染与防泄露设置教程",
+      "item": "https://fastjichang.blog/guides/dns-doh-dot-clean-guide/"
+    }
+  ]
+}
+  </script>
+</head>
+<body data-base-prefix="../../">
+  <a class="skip-link" href="#main-content">跳至主要内容</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-logo" href="../../index.html">
+        <span class="logo-mark" aria-hidden="true">FJ</span>
+        <span>FastJichang.blog</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="主导航">
+        <a href="../../index.html">首页</a>
+          <a href="../../recommend/index.html">机场推荐</a>
+          <a href="../../ranking/overall/index.html">机场排行</a>
+          <a href="../../review/index.html">机场评测</a>
+          <a href="../../compare/index.html">机场对比</a>
+          <a href="../../guides/index.html" class="is-active" aria-current="page">使用教程</a>
+          <a href="../../blog/index.html">博客文章</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-icon" id="search-open-btn" aria-label="站内搜索">
+          搜索
+        </button>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="展开菜单">
+          菜单
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container" style="padding-top: 1.25rem;"><nav class="breadcrumb" aria-label="面包屑导航">
+      <a href="../../index.html">首页</a> <span aria-hidden="true">/</span>
+      <a href="../../guides/index.html">使用教程</a> <span aria-hidden="true">/</span>
+      <span aria-current="page">客户端内置加密 DNS（DoH/DoT）防污染与防泄露设置教程</span>
+    </nav></div>
+    
+        <section class="page-banner"><div class="container">
+          <div style="margin-bottom:0.5rem;"><span class="badge badge-official">规则与排错</span></div>
+          <h1>客户端内置加密 DNS（DoH/DoT）防污染与防泄露设置教程</h1>
+          <p>代理连接畅通但网页打不开、图片加载不全或总被重定向到错误地址，背后往往是本地 DNS 解析出了岔子。理清“分流 DNS”的配置逻辑能根治绝大多数解析故障。</p>
+          <p style="font-size:0.86rem; color:var(--text-muted); margin-bottom:0;">发布日期：2026-12-04 · 最后更新：2026-12-04</p>
+        </div></section>
+        <div class="container article-layout">
+          <article class="article-body">
+            <h2 id="prep">一、准备条件与注意事项</h2>
+            <p>了解自己客户端使用的是 Clash 内核还是 sing-box，确认需要修改的覆写或自定义 DNS 位置。</p>
+
+            <h2 id="steps">二、详细配置步骤</h2>
+            <ol>
+              <li>区分两类解析需求：<strong>国内直连域名</strong>需交由国内公共 DNS（如 223.5.5.5 或 doh.pub）解析，保证就近 CDN 速度；<strong>海外域名</strong>交由远程代理通道或海外 DoH 解析。</li>
+              <li>在 Clash 配置的 <code>dns.enable: true</code> 下，将国内解析组填入 <code>default-nameserver</code> 与 <code>direct-nameserver</code>，海外加密 DNS（如 <code>https://dns.google/dns-query</code>）填入 <code>nameserver</code> 或 <code>proxy-server-nameserver</code>。</li>
+              <li>避免把海外 DoH 域名反过来当作机场服务器域名的解析器而产生鸡生蛋死循环（<code>proxy-server-nameserver</code> 必须用国内/直连可解析的地址）。</li>
+              <li>开启后关闭浏览器多余的自定义 DoH，统一由客户端接管解析。</li>
+            </ol>
+
+            <h2 id="verify">三、验证配置是否生效</h2>
+            <p>开启后访问国内外站点并执行在线 DNS 泄露检测，确认境外站点解析出口归属节点所在国家而非本地宽带 ISP。</p>
+
+            <h2 id="pitfalls">四、常见踩坑提醒</h2>
+            <div class="callout callout-warn">
+              <ul style="margin-bottom:0;">
+                <li>把未走代理的海外 DoH 地址设为唯一 DNS，在很多运营商网络下会被阻断，导致整个客户端卡死。</li>
+                <li>机场自带订阅一般已写好合理 DNS，新手无特殊故障不要随意删改原有 DNS 块。</li>
+              </ul>
+            </div>
+
+            <h2 id="faq">常见问题 FAQ</h2>
+       <div class="faq-list">
+         <details class="faq-item"><summary>DoH 和 DoT 选哪个更好？</summary><p>在客户端内部使用 DoH（HTTPS 443 端口）通常拥有最好的端口穿透兼容性和分流配合度。</p></details>
+         <details class="faq-item"><summary>为什么配了分流还是提示 DNS 泄露？</summary><p>检查浏览器是否开启了自带的“使用安全 DNS”绕过了系统/TUN 截获，关闭浏览器内置 DoH 或让系统走 TUN。</p></details>
+       </div>
+
+            <h2 id="references">延伸阅读与相关入口</h2>
+            <ul>
+              <li><a href="../../glossary/dns-leak/index.html">DNS 泄露与 WebRTC 泄露百科</a></li>
+              <li><a href="../../blog/doh-dot-doq-dns-comparison/index.html">DoH / DoT / DoQ 协议对比文章</a></li>
+            </ul>
+          </article>
+          <aside class="article-sidebar">
+            <div class="sidebar-box">
+              <h3>教程目录</h3>
+              <ul class="sidebar-list">
+                <li><a href="#prep">一、准备条件</a></li>
+                <li><a href="#steps">二、详细配置步骤</a></li>
+                <li><a href="#verify">三、验证配置生效</a></li>
+                <li><a href="#pitfalls">四、常见踩坑提醒</a></li>
+                <li><a href="#faq">常见问题 FAQ</a></li>
+              </ul>
+            </div>
+            <div class="sidebar-box">
+              <h3>选型与工具</h3>
+              <ul class="sidebar-list">
+                <li><a href="../../recommend/beginner/index.html">新手入门推荐</a></li>
+                <li><a href="../../ranking/value/index.html">性价比排行榜</a></li>
+                <li><a href="../../compare/index.html">横向比较工具</a></li>
+                <li><a href="../../guides/index.html">返回 30 篇教程目录</a></li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>FastJichang.blog</h4>
+          <p style="font-size: 0.9rem; color: #94a3b8;">
+            专注中文机场节点、VPN 资费核验、传输协议科普与客户端使用教程的独立信息门户。严格区分官方公开资料与尚未核实项，不虚构测速与评分。
+          </p>
+        </div>
+        <div>
+          <h4>核心导航</h4>
+          <ul class="footer-links">
+            <li><a href="../../index.html">首页总览</a></li>
+            <li><a href="../../recommend/index.html">机场推荐专题</a></li>
+            <li><a href="../../ranking/overall/index.html">综合排行榜</a></li>
+            <li><a href="../../ranking/value/index.html">性价比排行榜</a></li>
+            <li><a href="../../compare/index.html">横向比较工具</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>教程与百科</h4>
+          <ul class="footer-links">
+            <li><a href="../../guides/windows/index.html">Windows 教程</a></li>
+            <li><a href="../../guides/android/index.html">Android 教程</a></li>
+            <li><a href="../../guides/ios/index.html">iOS 教程</a></li>
+            <li><a href="../../guides/macos/index.html">macOS 教程</a></li>
+            <li><a href="../../glossary/index.html">网络知识百科</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>站点信息与合规</h4>
+          <ul class="footer-links">
+            <li><a href="../../editorial-policy/index.html">编辑政策与核验标准</a></li>
+            <li><a href="../../about/index.html">关于我们</a></li>
+            <li><a href="../../contact/index.html">联系方式</a></li>
+            <li><a href="../../privacy-policy/index.html">隐私政策</a></li>
+            <li><a href="../../disclaimer/index.html">免责声明</a></li>
+            <li><a href="../../sitemap-index.xml">Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 FastJichang.blog · 仅提供网络技术与公开资费资料参考</span>
+        <span>域名：fastjichang.blog</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="search-modal" id="search-modal" role="dialog" aria-modal="true" aria-labelledby="search-dialog-title">
+    <div class="search-dialog">
+      <div class="search-input-row">
+        <span id="search-dialog-title" style="font-weight: 700; font-size: 0.9rem;">站内搜索</span>
+        <input class="search-input" id="search-input" type="search" placeholder="输入关键词，如：机场推荐、性价比、WireGuard、教程..." autocomplete="off">
+        <button type="button" class="btn btn-secondary btn-sm" id="search-close-btn">关闭</button>
+      </div>
+      <div class="search-results" id="search-results"></div>
+    </div>
+  </div>
+
+  <script src="../../js/search-index.js"></script>
+  <script src="../../js/main.js"></script>
+</body>
+</html>

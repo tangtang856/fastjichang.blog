@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>代理分流中 Fake-IP 与 Redir-Host 模式切换与兼容排错教程 | FastJichang</title>
+  <meta name="description" content="用通俗易懂的语言对比 Fake-IP 与 Redir-Host 的工作流程，说明什么时候必须切换模式以及切换后的缓存清理方法。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://fastjichang.blog/guides/fake-ip-vs-redir-host/">
+  <link rel="icon" type="image/svg+xml" href="../../images/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FastJichang.blog">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="代理分流中 Fake-IP 与 Redir-Host 模式切换与兼容排错教程 | FastJichang">
+  <meta property="og:description" content="用通俗易懂的语言对比 Fake-IP 与 Redir-Host 的工作流程，说明什么时候必须切换模式以及切换后的缓存清理方法。">
+  <meta property="og:url" content="https://fastjichang.blog/guides/fake-ip-vs-redir-host/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="代理分流中 Fake-IP 与 Redir-Host 模式切换与兼容排错教程 | FastJichang">
+  <meta name="twitter:description" content="用通俗易懂的语言对比 Fake-IP 与 Redir-Host 的工作流程，说明什么时候必须切换模式以及切换后的缓存清理方法。">
+  <link rel="stylesheet" href="../../css/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "代理分流中 Fake-IP 与 Redir-Host 模式切换与兼容排错教程",
+  "description": "用通俗易懂的语言对比 Fake-IP 与 Redir-Host 的工作流程，说明什么时候必须切换模式以及切换后的缓存清理方法。",
+  "datePublished": "2026-12-04",
+  "dateModified": "2026-12-04",
+  "author": {
+    "@type": "Organization",
+    "name": "FastJichang.blog"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "FastJichang.blog"
+  },
+  "mainEntityOfPage": "https://fastjichang.blog/guides/fake-ip-vs-redir-host/"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首页",
+      "item": "https://fastjichang.blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "使用教程",
+      "item": "https://fastjichang.blog/guides/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "代理分流中 Fake-IP 与 Redir-Host 模式切换与兼容排错教程",
+      "item": "https://fastjichang.blog/guides/fake-ip-vs-redir-host/"
+    }
+  ]
+}
+  </script>
+</head>
+<body data-base-prefix="../../">
+  <a class="skip-link" href="#main-content">跳至主要内容</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-logo" href="../../index.html">
+        <span class="logo-mark" aria-hidden="true">FJ</span>
+        <span>FastJichang.blog</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="主导航">
+        <a href="../../index.html">首页</a>
+          <a href="../../recommend/index.html">机场推荐</a>
+          <a href="../../ranking/overall/index.html">机场排行</a>
+          <a href="../../review/index.html">机场评测</a>
+          <a href="../../compare/index.html">机场对比</a>
+          <a href="../../guides/index.html" class="is-active" aria-current="page">使用教程</a>
+          <a href="../../blog/index.html">博客文章</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-icon" id="search-open-btn" aria-label="站内搜索">
+          搜索
+        </button>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="展开菜单">
+          菜单
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container" style="padding-top: 1.25rem;"><nav class="breadcrumb" aria-label="面包屑导航">
+      <a href="../../index.html">首页</a> <span aria-hidden="true">/</span>
+      <a href="../../guides/index.html">使用教程</a> <span aria-hidden="true">/</span>
+      <span aria-current="page">代理分流中 Fake-IP 与 Redir-Host 模式切换与兼容排错教程</span>
+    </nav></div>
+    
+        <section class="page-banner"><div class="container">
+          <div style="margin-bottom:0.5rem;"><span class="badge badge-official">规则与排错</span></div>
+          <h1>代理分流中 Fake-IP 与 Redir-Host 模式切换与兼容排错教程</h1>
+          <p>几乎所有基于 Clash 的客户端都会在 DNS 设置里提供 <code>enhanced-mode: fake-ip</code> 和 <code>redir-host</code> 两个选项。选错模式或切换不清理缓存常导致莫名断网。</p>
+          <p style="font-size:0.86rem; color:var(--text-muted); margin-bottom:0;">发布日期：2026-12-04 · 最后更新：2026-12-04</p>
+        </div></section>
+        <div class="container article-layout">
+          <article class="article-body">
+            <h2 id="prep">一、准备条件与注意事项</h2>
+            <p>熟悉如何进入客户端的配置编辑或 DNS 设置面板。</p>
+
+            <h2 id="steps">二、详细配置步骤</h2>
+            <ol>
+              <li><strong>理解差异</strong>：<code>fake-ip</code> 接到域名请求立刻秒回一个虚拟保留 IP（198.18.x.x）并把域名直接传给远端节点解析，响应极快；<code>redir-host</code> 则先在本地等待真实 IP 解析完成再比对 IP 规则。</li>
+              <li><strong>日常默认选 Fake-IP</strong>：浏览器、视频、AI 网页浏览首选 Fake-IP，能明显降低首屏解析延迟并彻底避免本地 DNS 污染。</li>
+              <li><strong>遇到兼容问题切 Redir-Host</strong>：当某些内网客户端、企业 VPN 客户端或 P2P 工具不认识 198.18.x.x 假地址时，可在配置里改用 Redir-Host（或把特定域名加入 <code>fake-ip-filter</code>）。</li>
+              <li>切换模式保存后，务必在客户端清理 Fake-IP 缓存并重启浏览器，防止旧虚拟 IP 残留。</li>
+            </ol>
+
+            <h2 id="verify">三、验证配置是否生效</h2>
+            <p>在终端 <code>ping google.com</code> 时，Fake-IP 会返回 <code>198.18.0.x</code>，而 Redir-Host 会返回真实海外 IP，以此可验证当前生效模式。</p>
+
+            <h2 id="pitfalls">四、常见踩坑提醒</h2>
+            <div class="callout callout-warn">
+              <ul style="margin-bottom:0;">
+                <li>在 Fake-IP 模式下看到 ping 返回 198.18.x.x 就误以为配置坏了，其实这正是 Fake-IP 的正常工作特征。</li>
+                <li>把内网办公域名放入代理池且未加 <code>fake-ip-filter</code> 会导致内网连接失败。</li>
+              </ul>
+            </div>
+
+            <h2 id="faq">常见问题 FAQ</h2>
+       <div class="faq-list">
+         <details class="faq-item"><summary>为什么用 Fake-IP 后客户端里看到的连接很多是域名？</summary><p>Fake-IP 通过反向映射把假 IP 还原成原始域名进行规则匹配，因此规则命中率更高。</p></details>
+         <details class="faq-item"><summary>Mac 上切回 Redir-Host 突然打不开网页怎么办？</summary><p>在终端执行 sudo killall -HUP mDNSResponder 刷新 macOS DNS 缓存即可。</p></details>
+       </div>
+
+            <h2 id="references">延伸阅读与相关入口</h2>
+            <ul>
+              <li><a href="../../blog/fake-ip-dns-mechanism/index.html">Fake-IP 机制深度解析文章</a></li>
+              <li><a href="../openwrt-openclash-guide/index.html">OpenClash 模式配置教程</a></li>
+            </ul>
+          </article>
+          <aside class="article-sidebar">
+            <div class="sidebar-box">
+              <h3>教程目录</h3>
+              <ul class="sidebar-list">
+                <li><a href="#prep">一、准备条件</a></li>
+                <li><a href="#steps">二、详细配置步骤</a></li>
+                <li><a href="#verify">三、验证配置生效</a></li>
+                <li><a href="#pitfalls">四、常见踩坑提醒</a></li>
+                <li><a href="#faq">常见问题 FAQ</a></li>
+              </ul>
+            </div>
+            <div class="sidebar-box">
+              <h3>选型与工具</h3>
+              <ul class="sidebar-list">
+                <li><a href="../../recommend/beginner/index.html">新手入门推荐</a></li>
+                <li><a href="../../ranking/value/index.html">性价比排行榜</a></li>
+                <li><a href="../../compare/index.html">横向比较工具</a></li>
+                <li><a href="../../guides/index.html">返回 30 篇教程目录</a></li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>FastJichang.blog</h4>
+          <p style="font-size: 0.9rem; color: #94a3b8;">
+            专注中文机场节点、VPN 资费核验、传输协议科普与客户端使用教程的独立信息门户。严格区分官方公开资料与尚未核实项，不虚构测速与评分。
+          </p>
+        </div>
+        <div>
+          <h4>核心导航</h4>
+          <ul class="footer-links">
+            <li><a href="../../index.html">首页总览</a></li>
+            <li><a href="../../recommend/index.html">机场推荐专题</a></li>
+            <li><a href="../../ranking/overall/index.html">综合排行榜</a></li>
+            <li><a href="../../ranking/value/index.html">性价比排行榜</a></li>
+            <li><a href="../../compare/index.html">横向比较工具</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>教程与百科</h4>
+          <ul class="footer-links">
+            <li><a href="../../guides/windows/index.html">Windows 教程</a></li>
+            <li><a href="../../guides/android/index.html">Android 教程</a></li>
+            <li><a href="../../guides/ios/index.html">iOS 教程</a></li>
+            <li><a href="../../guides/macos/index.html">macOS 教程</a></li>
+            <li><a href="../../glossary/index.html">网络知识百科</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>站点信息与合规</h4>
+          <ul class="footer-links">
+            <li><a href="../../editorial-policy/index.html">编辑政策与核验标准</a></li>
+            <li><a href="../../about/index.html">关于我们</a></li>
+            <li><a href="../../contact/index.html">联系方式</a></li>
+            <li><a href="../../privacy-policy/index.html">隐私政策</a></li>
+            <li><a href="../../disclaimer/index.html">免责声明</a></li>
+            <li><a href="../../sitemap-index.xml">Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 FastJichang.blog · 仅提供网络技术与公开资费资料参考</span>
+        <span>域名：fastjichang.blog</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="search-modal" id="search-modal" role="dialog" aria-modal="true" aria-labelledby="search-dialog-title">
+    <div class="search-dialog">
+      <div class="search-input-row">
+        <span id="search-dialog-title" style="font-weight: 700; font-size: 0.9rem;">站内搜索</span>
+        <input class="search-input" id="search-input" type="search" placeholder="输入关键词，如：机场推荐、性价比、WireGuard、教程..." autocomplete="off">
+        <button type="button" class="btn btn-secondary btn-sm" id="search-close-btn">关闭</button>
+      </div>
+      <div class="search-results" id="search-results"></div>
+    </div>
+  </div>
+
+  <script src="../../js/search-index.js"></script>
+  <script src="../../js/main.js"></script>
+</body>
+</html>

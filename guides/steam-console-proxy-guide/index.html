@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Steam 商店加速、PlayStation / Switch 局域网共享代理配置教程 | FastJichang</title>
+  <meta name="description" content="讲解如何利用电脑客户端的“允许局域网连接（Allow LAN）”功能，让 Switch、PS5 等主机临时通过局域网 HTTP 代理下载更新。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://fastjichang.blog/guides/steam-console-proxy-guide/">
+  <link rel="icon" type="image/svg+xml" href="../../images/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FastJichang.blog">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="Steam 商店加速、PlayStation / Switch 局域网共享代理配置教程 | FastJichang">
+  <meta property="og:description" content="讲解如何利用电脑客户端的“允许局域网连接（Allow LAN）”功能，让 Switch、PS5 等主机临时通过局域网 HTTP 代理下载更新。">
+  <meta property="og:url" content="https://fastjichang.blog/guides/steam-console-proxy-guide/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Steam 商店加速、PlayStation / Switch 局域网共享代理配置教程 | FastJichang">
+  <meta name="twitter:description" content="讲解如何利用电脑客户端的“允许局域网连接（Allow LAN）”功能，让 Switch、PS5 等主机临时通过局域网 HTTP 代理下载更新。">
+  <link rel="stylesheet" href="../../css/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Steam 商店加速、PlayStation / Switch 局域网共享代理配置教程",
+  "description": "讲解如何利用电脑客户端的“允许局域网连接（Allow LAN）”功能，让 Switch、PS5 等主机临时通过局域网 HTTP 代理下载更新。",
+  "datePublished": "2026-12-04",
+  "dateModified": "2026-12-04",
+  "author": {
+    "@type": "Organization",
+    "name": "FastJichang.blog"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "FastJichang.blog"
+  },
+  "mainEntityOfPage": "https://fastjichang.blog/guides/steam-console-proxy-guide/"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首页",
+      "item": "https://fastjichang.blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "使用教程",
+      "item": "https://fastjichang.blog/guides/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Steam 商店加速、PlayStation / Switch 局域网共享代理配置教程",
+      "item": "https://fastjichang.blog/guides/steam-console-proxy-guide/"
+    }
+  ]
+}
+  </script>
+</head>
+<body data-base-prefix="../../">
+  <a class="skip-link" href="#main-content">跳至主要内容</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-logo" href="../../index.html">
+        <span class="logo-mark" aria-hidden="true">FJ</span>
+        <span>FastJichang.blog</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="主导航">
+        <a href="../../index.html">首页</a>
+          <a href="../../recommend/index.html">机场推荐</a>
+          <a href="../../ranking/overall/index.html">机场排行</a>
+          <a href="../../review/index.html">机场评测</a>
+          <a href="../../compare/index.html">机场对比</a>
+          <a href="../../guides/index.html" class="is-active" aria-current="page">使用教程</a>
+          <a href="../../blog/index.html">博客文章</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-icon" id="search-open-btn" aria-label="站内搜索">
+          搜索
+        </button>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="展开菜单">
+          菜单
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container" style="padding-top: 1.25rem;"><nav class="breadcrumb" aria-label="面包屑导航">
+      <a href="../../index.html">首页</a> <span aria-hidden="true">/</span>
+      <a href="../../guides/index.html">使用教程</a> <span aria-hidden="true">/</span>
+      <span aria-current="page">Steam 商店加速、PlayStation / Switch 局域网共享代理配置教程</span>
+    </nav></div>
+    
+        <section class="page-banner"><div class="container">
+          <div style="margin-bottom:0.5rem;"><span class="badge badge-official">开发者与设备</span></div>
+          <h1>Steam 商店加速、PlayStation / Switch 局域网共享代理配置教程</h1>
+          <p>游戏主机本身没有机场客户端，遇到商店打不开或系统固件更新慢时，除了软路由外，最简单零成本的方法就是用同一 Wi-Fi 下的电脑做临时局域网代理网关。</p>
+          <p style="font-size:0.86rem; color:var(--text-muted); margin-bottom:0;">发布日期：2026-12-04 · 最后更新：2026-12-04</p>
+        </div></section>
+        <div class="container article-layout">
+          <article class="article-body">
+            <h2 id="prep">一、准备条件与注意事项</h2>
+            <p>电脑和游戏主机连接到同一个家庭路由器 Wi-Fi，电脑运行支持“允许局域网”的桌面代理客户端。</p>
+
+            <h2 id="steps">二、详细配置步骤</h2>
+            <ol>
+              <li>在电脑代理客户端主设置中开启 <strong>允许局域网连接（Allow LAN）</strong>，记下客户端监听的 HTTP 端口（如 7890）。</li>
+              <li>在电脑命令行执行 <code>ipconfig</code>（Win）或 <code>ifconfig</code>（Mac），查看电脑当前的局域网 IP（例如 <code>192.168.1.105</code>）。</li>
+              <li>在 Switch 或 PS5 的“网络设置 → 编辑当前 Wi-Fi → 代理服务器”中选择“使用”，服务器填电脑 IP <code>192.168.1.105</code>、端口填 <code>7890</code>。</li>
+              <li>保存设置后进行主机网络测试；Steam 桌面客户端则在设置或电脑全局/规则分流下使用网页代理访问社区商店。</li>
+            </ol>
+
+            <h2 id="verify">三、验证配置是否生效</h2>
+            <p>打开主机 eShop / PS Store 确认商店页面图床能够正常加载；下载大游戏时建议分清流量消耗与节点倍率。</p>
+
+            <h2 id="pitfalls">四、常见踩坑提醒</h2>
+            <div class="callout callout-warn">
+              <ul style="margin-bottom:0;">
+                <li>部分主机 HTTP 代理仅接管商店浏览与部分游戏更新下载，并不完全等同于全 UDP 联机加速。</li>
+                <li>电脑关机或 IP 变化后，主机需改回“不使用代理”否则会无法联网。</li>
+              </ul>
+            </div>
+
+            <h2 id="faq">常见问题 FAQ</h2>
+       <div class="faq-list">
+         <details class="faq-item"><summary>为什么主机填了电脑 IP 却提示连接代理服务器失败？</summary><p>检查 Windows 防火墙是否拦截了对应端口的局域网入站请求，临时放行客户端程序私有网络权限即可。</p></details>
+         <details class="faq-item"><summary>机场下载 50GB 大游戏会不会瞬间耗光月套餐？</summary><p>会的。大型游戏更新建议确认节点倍率，或仅在加载商店/验证更新时开启代理。</p></details>
+       </div>
+
+            <h2 id="references">延伸阅读与相关入口</h2>
+            <ul>
+              <li><a href="../../blog/gaming-latency-vs-airport-proxy/index.html">游戏延迟与机场代理区别分析</a></li>
+              <li><a href="../router-bypass-lan-guide/index.html">旁路由家庭组网教程</a></li>
+            </ul>
+          </article>
+          <aside class="article-sidebar">
+            <div class="sidebar-box">
+              <h3>教程目录</h3>
+              <ul class="sidebar-list">
+                <li><a href="#prep">一、准备条件</a></li>
+                <li><a href="#steps">二、详细配置步骤</a></li>
+                <li><a href="#verify">三、验证配置生效</a></li>
+                <li><a href="#pitfalls">四、常见踩坑提醒</a></li>
+                <li><a href="#faq">常见问题 FAQ</a></li>
+              </ul>
+            </div>
+            <div class="sidebar-box">
+              <h3>选型与工具</h3>
+              <ul class="sidebar-list">
+                <li><a href="../../recommend/beginner/index.html">新手入门推荐</a></li>
+                <li><a href="../../ranking/value/index.html">性价比排行榜</a></li>
+                <li><a href="../../compare/index.html">横向比较工具</a></li>
+                <li><a href="../../guides/index.html">返回 30 篇教程目录</a></li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>FastJichang.blog</h4>
+          <p style="font-size: 0.9rem; color: #94a3b8;">
+            专注中文机场节点、VPN 资费核验、传输协议科普与客户端使用教程的独立信息门户。严格区分官方公开资料与尚未核实项，不虚构测速与评分。
+          </p>
+        </div>
+        <div>
+          <h4>核心导航</h4>
+          <ul class="footer-links">
+            <li><a href="../../index.html">首页总览</a></li>
+            <li><a href="../../recommend/index.html">机场推荐专题</a></li>
+            <li><a href="../../ranking/overall/index.html">综合排行榜</a></li>
+            <li><a href="../../ranking/value/index.html">性价比排行榜</a></li>
+            <li><a href="../../compare/index.html">横向比较工具</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>教程与百科</h4>
+          <ul class="footer-links">
+            <li><a href="../../guides/windows/index.html">Windows 教程</a></li>
+            <li><a href="../../guides/android/index.html">Android 教程</a></li>
+            <li><a href="../../guides/ios/index.html">iOS 教程</a></li>
+            <li><a href="../../guides/macos/index.html">macOS 教程</a></li>
+            <li><a href="../../glossary/index.html">网络知识百科</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>站点信息与合规</h4>
+          <ul class="footer-links">
+            <li><a href="../../editorial-policy/index.html">编辑政策与核验标准</a></li>
+            <li><a href="../../about/index.html">关于我们</a></li>
+            <li><a href="../../contact/index.html">联系方式</a></li>
+            <li><a href="../../privacy-policy/index.html">隐私政策</a></li>
+            <li><a href="../../disclaimer/index.html">免责声明</a></li>
+            <li><a href="../../sitemap-index.xml">Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 FastJichang.blog · 仅提供网络技术与公开资费资料参考</span>
+        <span>域名：fastjichang.blog</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="search-modal" id="search-modal" role="dialog" aria-modal="true" aria-labelledby="search-dialog-title">
+    <div class="search-dialog">
+      <div class="search-input-row">
+        <span id="search-dialog-title" style="font-weight: 700; font-size: 0.9rem;">站内搜索</span>
+        <input class="search-input" id="search-input" type="search" placeholder="输入关键词，如：机场推荐、性价比、WireGuard、教程..." autocomplete="off">
+        <button type="button" class="btn btn-secondary btn-sm" id="search-close-btn">关闭</button>
+      </div>
+      <div class="search-results" id="search-results"></div>
+    </div>
+  </div>
+
+  <script src="../../js/search-index.js"></script>
+  <script src="../../js/main.js"></script>
+</body>
+</html>

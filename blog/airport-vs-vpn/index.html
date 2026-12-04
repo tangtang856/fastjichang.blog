@@ -103,6 +103,7 @@
     </nav></div>
     
         <section class="page-banner"><div class="container">
+          <div style="margin-bottom:0.5rem;"><span class="badge badge-official">选型与品牌</span></div>
           <h1>机场和 VPN 有什么区别？原理、节点结构与选型对比</h1>
           <p>很多用户会把“机场推荐”和“VPN 推荐”混为一谈，甚至统称为“vpn机场”。事实上，这两种工具在技术协议、计费逻辑和适用场景上存在明显差异。</p>
           <p style="font-size:0.86rem; color:var(--text-muted); margin-bottom:0;">发布日期：2026-12-04 · 最后更新：2026-12-04</p>
@@ -110,15 +111,14 @@
         <div class="container article-layout">
           <article class="article-body">
             <h2 id="diff1">一、底层协议与抗检测思路不同</h2>
-<p><strong>传统商业 VPN</strong>工作在系统虚拟网卡层，常见协议为 <a href="../../glossary/wireguard/index.html">WireGuard</a> 与 OpenVPN，特点是全局加密、不需自己配规则。</p>
-               <p><strong>代理机场</strong>主要使用 <a href="../../glossary/ss-trojan-vless/index.html">Shadowsocks、Trojan、VLESS、Hysteria2</a> 等轻量级代理协议，结合国内中转或 IPLC/IEPL 专线入口，在复杂跨境链路上通常更容易做域名分流与协议伪装。</p>
+<p><strong>传统商业 VPN</strong>工作在系统虚拟网卡层，常见协议为 <a href="../../glossary/wireguard/index.html">WireGuard</a> 与 OpenVPN，特点是全局加密、不需自己配规则。</p><p><strong>代理机场</strong>主要使用 <a href="../../glossary/ss-trojan-vless/index.html">Shadowsocks、Trojan、VLESS、Hysteria2</a> 等轻量级代理协议，结合国内中转或 IPLC/IEPL 专线入口，在复杂跨境链路上通常更容易做域名分流与协议伪装。</p>
 
-<h2 id="diff2">二、计费模式与商业透明度差异</h2>
-<p>商业 VPN 几乎全员按月/年订阅且不限流量（少数免费版限 10GB），限制维度是“同时在线设备数”；机场则普遍按月度 GB 流量与节点倍率计费，同时限制在线 IP 数或带宽峰值。</p>
-
-<h2 id="diff3">三、如何根据自身需求做取舍？</h2>
-<p>如果你身处海外、需要严格无日志隐私审计或企业/科研合规保护，传统透明商业 VPN 更有保障；如果你主要需要精细化国内外域名分流与多地区轻量切换，理解规则分流后的客户端会更加灵活。</p>
-            
+<h2 id="diff2">二、计费模式与分流体验差异</h2>
+<p>商业 VPN 多按时间与设备数计费、默认全局隧道；代理机场则普遍按月度 GB 流量与节点倍率计费，并依托 Clash/sing-box 规则文件实现精细化“国内直连、海外代理”。</p>
+            <h2 id="faq">常见问题 FAQ</h2>
+       <div class="faq-list">
+         <details class="faq-item"><summary>一般国内日常使用选机场还是传统 VPN？</summary><p>如果希望国内网站不绕路、精准分流 AI 和流媒体，支持 Rule 分流的代理机场在客户端适配与线路选择上通常更灵活。</p></details>
+       </div>
             <h2 id="references">延伸阅读与内部关联</h2>
             <ul>
               <li><a href="../../ranking/stable/index.html">查看稳定性与协议对比榜</a></li>
@@ -130,18 +130,18 @@
               <h3>文章目录</h3>
               <ul class="sidebar-list">
                 <li><a href="#diff1">一、底层协议与抗检测思路不同</a></li>
-                <li><a href="#diff2">二、计费模式与商业透明度差异</a></li>
-                <li><a href="#diff3">三、如何根据自身需求做取舍？</a></li>
-                
+                <li><a href="#diff2">二、计费模式与分流体验差异</a></li>
+                <li><a href="#faq">常见问题 FAQ</a></li>
               </ul>
             </div>
             <div class="sidebar-box">
               <h3>相关专题与工具</h3>
               <ul class="sidebar-list">
-                <li><a href="../../recommend/beginner/index.html">新手入门推荐</a></li>
+                <li><a href="../../recommend/index.html">场景推荐专题</a></li>
                 <li><a href="../../ranking/value/index.html">性价比排行榜</a></li>
                 <li><a href="../../compare/index.html">横向比较工具</a></li>
-                <li><a href="../../glossary/index.html">网络知识百科</a></li>
+                <li><a href="../../guides/index.html">30 篇客户端教程</a></li>
+                <li><a href="../../blog/index.html">返回 100 篇文章列表</a></li>
               </ul>
             </div>
           </aside>

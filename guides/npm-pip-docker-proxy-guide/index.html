@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Node.js（npm）、Python（pip）与 Docker 终端代理设置教程 | FastJichang</title>
+  <meta name="description" content="汇总前端 npm/pnpm、Python pip 以及 Docker Desktop/Daemon 拉取海外包和镜像时正确设置 HTTP 代理的方法。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://fastjichang.blog/guides/npm-pip-docker-proxy-guide/">
+  <link rel="icon" type="image/svg+xml" href="../../images/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FastJichang.blog">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="Node.js（npm）、Python（pip）与 Docker 终端代理设置教程 | FastJichang">
+  <meta property="og:description" content="汇总前端 npm/pnpm、Python pip 以及 Docker Desktop/Daemon 拉取海外包和镜像时正确设置 HTTP 代理的方法。">
+  <meta property="og:url" content="https://fastjichang.blog/guides/npm-pip-docker-proxy-guide/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Node.js（npm）、Python（pip）与 Docker 终端代理设置教程 | FastJichang">
+  <meta name="twitter:description" content="汇总前端 npm/pnpm、Python pip 以及 Docker Desktop/Daemon 拉取海外包和镜像时正确设置 HTTP 代理的方法。">
+  <link rel="stylesheet" href="../../css/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Node.js（npm）、Python（pip）与 Docker 终端代理设置教程",
+  "description": "汇总前端 npm/pnpm、Python pip 以及 Docker Desktop/Daemon 拉取海外包和镜像时正确设置 HTTP 代理的方法。",
+  "datePublished": "2026-12-04",
+  "dateModified": "2026-12-04",
+  "author": {
+    "@type": "Organization",
+    "name": "FastJichang.blog"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "FastJichang.blog"
+  },
+  "mainEntityOfPage": "https://fastjichang.blog/guides/npm-pip-docker-proxy-guide/"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首页",
+      "item": "https://fastjichang.blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "使用教程",
+      "item": "https://fastjichang.blog/guides/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Node.js（npm）、Python（pip）与 Docker 终端代理设置教程",
+      "item": "https://fastjichang.blog/guides/npm-pip-docker-proxy-guide/"
+    }
+  ]
+}
+  </script>
+</head>
+<body data-base-prefix="../../">
+  <a class="skip-link" href="#main-content">跳至主要内容</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-logo" href="../../index.html">
+        <span class="logo-mark" aria-hidden="true">FJ</span>
+        <span>FastJichang.blog</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="主导航">
+        <a href="../../index.html">首页</a>
+          <a href="../../recommend/index.html">机场推荐</a>
+          <a href="../../ranking/overall/index.html">机场排行</a>
+          <a href="../../review/index.html">机场评测</a>
+          <a href="../../compare/index.html">机场对比</a>
+          <a href="../../guides/index.html" class="is-active" aria-current="page">使用教程</a>
+          <a href="../../blog/index.html">博客文章</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-icon" id="search-open-btn" aria-label="站内搜索">
+          搜索
+        </button>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="展开菜单">
+          菜单
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container" style="padding-top: 1.25rem;"><nav class="breadcrumb" aria-label="面包屑导航">
+      <a href="../../index.html">首页</a> <span aria-hidden="true">/</span>
+      <a href="../../guides/index.html">使用教程</a> <span aria-hidden="true">/</span>
+      <span aria-current="page">Node.js（npm）、Python（pip）与 Docker 终端代理设置教程</span>
+    </nav></div>
+    
+        <section class="page-banner"><div class="container">
+          <div style="margin-bottom:0.5rem;"><span class="badge badge-official">开发者与设备</span></div>
+          <h1>Node.js（npm）、Python（pip）与 Docker 终端代理设置教程</h1>
+          <p>开发环境中常见包管理器超时问题，很多时候不是节点坏了，而是工具没有读取或不支持客户端的局部代理方式。</p>
+          <p style="font-size:0.86rem; color:var(--text-muted); margin-bottom:0;">发布日期：2026-12-04 · 最后更新：2026-12-04</p>
+        </div></section>
+        <div class="container article-layout">
+          <article class="article-body">
+            <h2 id="prep">一、准备条件与注意事项</h2>
+            <p>明确本地客户端的混合代理端口号（例如 `127.0.0.1:7890`），并注意区分原生工具与虚拟机/守护进程。</p>
+
+            <h2 id="steps">二、详细配置步骤</h2>
+            <ol>
+              <li><strong>Node.js (npm / pnpm)</strong>：临时使用时可在命令前传环境变量 <code>HTTPS_PROXY=http://127.0.0.1:7890 npm install</code>，也可写入局部项目 <code>.npmrc</code>。</li>
+              <li><strong>Python (pip)</strong>：支持单次传入参数 <code>pip install 包名 --proxy http://127.0.0.1:7890</code>，无需污染全局。</li>
+              <li><strong>Docker Desktop (Win/Mac)</strong>：打开图形设置 Settings → Resources → Proxies，填入客户端地址即可。</li>
+              <li><strong>Linux Docker Daemon</strong>：Docker pull 由后台 <code>dockerd</code> 执行，不读用户 shell 环境变量，需在 <code>/etc/systemd/system/docker.service.d/http-proxy.conf</code> 配置后执行 <code>systemctl daemon-reload && systemctl restart docker</code>。</li>
+            </ol>
+
+            <h2 id="verify">三、验证配置是否生效</h2>
+            <p>执行 <code>docker pull hello-world</code> 或安装一个测试依赖包观察下载耗时。</p>
+
+            <h2 id="pitfalls">四、常见踩坑提醒</h2>
+            <div class="callout callout-warn">
+              <ul style="margin-bottom:0;">
+                <li>在终端设置 <code>export http_proxy</code> 后直接运行 <code>docker pull</code> 不会生效，因为执行拉取的是系统后台守护进程。</li>
+                <li>若同时配置了国内镜像源加速，注意不要把无效的失效镜像站点与代理混用。</li>
+              </ul>
+            </div>
+
+            <h2 id="faq">常见问题 FAQ</h2>
+       <div class="faq-list">
+         <details class="faq-item"><summary>PowerShell 里怎么临时设代理？</summary><p>在 PowerShell 执行 $env:HTTPS_PROXY='http://127.0.0.1:7890'（仅在当前终端窗口有效，关闭即失效）。</p></details>
+         <details class="faq-item"><summary>出现 SSL Certificate verify failed 报错怎么办？</summary><p>检查代理 URL 协议头是否误把 https:// 写进了 proxy 地址，本地监听地址一般均为 http://127.0.0.1:端口。</p></details>
+       </div>
+
+            <h2 id="references">延伸阅读与相关入口</h2>
+            <ul>
+              <li><a href="../../blog/docker-hub-pull-proxy-config/index.html">Docker 守护进程代理深度文章</a></li>
+              <li><a href="../wsl2-proxy-bridge-guide/index.html">Windows WSL2 代理桥接教程</a></li>
+            </ul>
+          </article>
+          <aside class="article-sidebar">
+            <div class="sidebar-box">
+              <h3>教程目录</h3>
+              <ul class="sidebar-list">
+                <li><a href="#prep">一、准备条件</a></li>
+                <li><a href="#steps">二、详细配置步骤</a></li>
+                <li><a href="#verify">三、验证配置生效</a></li>
+                <li><a href="#pitfalls">四、常见踩坑提醒</a></li>
+                <li><a href="#faq">常见问题 FAQ</a></li>
+              </ul>
+            </div>
+            <div class="sidebar-box">
+              <h3>选型与工具</h3>
+              <ul class="sidebar-list">
+                <li><a href="../../recommend/beginner/index.html">新手入门推荐</a></li>
+                <li><a href="../../ranking/value/index.html">性价比排行榜</a></li>
+                <li><a href="../../compare/index.html">横向比较工具</a></li>
+                <li><a href="../../guides/index.html">返回 30 篇教程目录</a></li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>FastJichang.blog</h4>
+          <p style="font-size: 0.9rem; color: #94a3b8;">
+            专注中文机场节点、VPN 资费核验、传输协议科普与客户端使用教程的独立信息门户。严格区分官方公开资料与尚未核实项，不虚构测速与评分。
+          </p>
+        </div>
+        <div>
+          <h4>核心导航</h4>
+          <ul class="footer-links">
+            <li><a href="../../index.html">首页总览</a></li>
+            <li><a href="../../recommend/index.html">机场推荐专题</a></li>
+            <li><a href="../../ranking/overall/index.html">综合排行榜</a></li>
+            <li><a href="../../ranking/value/index.html">性价比排行榜</a></li>
+            <li><a href="../../compare/index.html">横向比较工具</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>教程与百科</h4>
+          <ul class="footer-links">
+            <li><a href="../../guides/windows/index.html">Windows 教程</a></li>
+            <li><a href="../../guides/android/index.html">Android 教程</a></li>
+            <li><a href="../../guides/ios/index.html">iOS 教程</a></li>
+            <li><a href="../../guides/macos/index.html">macOS 教程</a></li>
+            <li><a href="../../glossary/index.html">网络知识百科</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>站点信息与合规</h4>
+          <ul class="footer-links">
+            <li><a href="../../editorial-policy/index.html">编辑政策与核验标准</a></li>
+            <li><a href="../../about/index.html">关于我们</a></li>
+            <li><a href="../../contact/index.html">联系方式</a></li>
+            <li><a href="../../privacy-policy/index.html">隐私政策</a></li>
+            <li><a href="../../disclaimer/index.html">免责声明</a></li>
+            <li><a href="../../sitemap-index.xml">Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 FastJichang.blog · 仅提供网络技术与公开资费资料参考</span>
+        <span>域名：fastjichang.blog</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="search-modal" id="search-modal" role="dialog" aria-modal="true" aria-labelledby="search-dialog-title">
+    <div class="search-dialog">
+      <div class="search-input-row">
+        <span id="search-dialog-title" style="font-weight: 700; font-size: 0.9rem;">站内搜索</span>
+        <input class="search-input" id="search-input" type="search" placeholder="输入关键词，如：机场推荐、性价比、WireGuard、教程..." autocomplete="off">
+        <button type="button" class="btn btn-secondary btn-sm" id="search-close-btn">关闭</button>
+      </div>
+      <div class="search-results" id="search-results"></div>
+    </div>
+  </div>
+
+  <script src="../../js/search-index.js"></script>
+  <script src="../../js/main.js"></script>
+</body>
+</html>

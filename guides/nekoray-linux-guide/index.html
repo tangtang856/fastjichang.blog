@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Linux 桌面端（Ubuntu/Debian/Arch）代理客户端与系统代理配置教程 | FastJichang</title>
+  <meta name="description" content="讲解 Ubuntu、Debian 与 Arch Linux 桌面环境下配置 GUI 代理客户端、GNOME/KDE 系统代理与 TUN 模式授权。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://fastjichang.blog/guides/nekoray-linux-guide/">
+  <link rel="icon" type="image/svg+xml" href="../../images/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FastJichang.blog">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="Linux 桌面端（Ubuntu/Debian/Arch）代理客户端与系统代理配置教程 | FastJichang">
+  <meta property="og:description" content="讲解 Ubuntu、Debian 与 Arch Linux 桌面环境下配置 GUI 代理客户端、GNOME/KDE 系统代理与 TUN 模式授权。">
+  <meta property="og:url" content="https://fastjichang.blog/guides/nekoray-linux-guide/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Linux 桌面端（Ubuntu/Debian/Arch）代理客户端与系统代理配置教程 | FastJichang">
+  <meta name="twitter:description" content="讲解 Ubuntu、Debian 与 Arch Linux 桌面环境下配置 GUI 代理客户端、GNOME/KDE 系统代理与 TUN 模式授权。">
+  <link rel="stylesheet" href="../../css/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Linux 桌面端（Ubuntu/Debian/Arch）代理客户端与系统代理配置教程",
+  "description": "讲解 Ubuntu、Debian 与 Arch Linux 桌面环境下配置 GUI 代理客户端、GNOME/KDE 系统代理与 TUN 模式授权。",
+  "datePublished": "2026-12-04",
+  "dateModified": "2026-12-04",
+  "author": {
+    "@type": "Organization",
+    "name": "FastJichang.blog"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "FastJichang.blog"
+  },
+  "mainEntityOfPage": "https://fastjichang.blog/guides/nekoray-linux-guide/"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首页",
+      "item": "https://fastjichang.blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "使用教程",
+      "item": "https://fastjichang.blog/guides/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Linux 桌面端（Ubuntu/Debian/Arch）代理客户端与系统代理配置教程",
+      "item": "https://fastjichang.blog/guides/nekoray-linux-guide/"
+    }
+  ]
+}
+  </script>
+</head>
+<body data-base-prefix="../../">
+  <a class="skip-link" href="#main-content">跳至主要内容</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-logo" href="../../index.html">
+        <span class="logo-mark" aria-hidden="true">FJ</span>
+        <span>FastJichang.blog</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="主导航">
+        <a href="../../index.html">首页</a>
+          <a href="../../recommend/index.html">机场推荐</a>
+          <a href="../../ranking/overall/index.html">机场排行</a>
+          <a href="../../review/index.html">机场评测</a>
+          <a href="../../compare/index.html">机场对比</a>
+          <a href="../../guides/index.html" class="is-active" aria-current="page">使用教程</a>
+          <a href="../../blog/index.html">博客文章</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-icon" id="search-open-btn" aria-label="站内搜索">
+          搜索
+        </button>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="展开菜单">
+          菜单
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container" style="padding-top: 1.25rem;"><nav class="breadcrumb" aria-label="面包屑导航">
+      <a href="../../index.html">首页</a> <span aria-hidden="true">/</span>
+      <a href="../../guides/index.html">使用教程</a> <span aria-hidden="true">/</span>
+      <span aria-current="page">Linux 桌面端（Ubuntu/Debian/Arch）代理客户端与系统代理配置教程</span>
+    </nav></div>
+    
+        <section class="page-banner"><div class="container">
+          <div style="margin-bottom:0.5rem;"><span class="badge badge-official">桌面客户端</span></div>
+          <h1>Linux 桌面端（Ubuntu/Debian/Arch）代理客户端与系统代理配置教程</h1>
+          <p>Linux 开发者日常需要拉取源码、镜像与包管理器依赖。本文说明如何在 Ubuntu/Arch 等桌面发行版中稳定配置图形化代理与虚拟网卡模式。</p>
+          <p style="font-size:0.86rem; color:var(--text-muted); margin-bottom:0;">发布日期：2026-12-04 · 最后更新：2026-12-04</p>
+        </div></section>
+        <div class="container article-layout">
+          <article class="article-body">
+            <h2 id="prep">一、准备条件与注意事项</h2>
+            <p>确认发行版桌面环境（GNOME / KDE Plasma / Wayland），准备开源 Linux 客户端 AppImage 或包管理器安装源。</p>
+
+            <h2 id="steps">二、详细配置步骤</h2>
+            <ol>
+              <li>安装支持 Linux 桌面的客户端（如 Clash Verge Rev Linux 版或 NekoRay），赋予可执行权限或通过发行版软件仓库安装。</li>
+              <li>导入机场订阅并切换为 Rule 模式，在 GNOME“设置 → 网络 → 网络代理”查看是否已自动填入 127.0.0.1 端口。</li>
+              <li>如需接管全部终端命令与容器流量，开启 TUN 模式（Linux 下通常需要输入 sudo 密码授予 <code>cap_net_admin</code> 权限）。</li>
+              <li>若仅给终端临时走代理，可在 <code>~/.bashrc</code> 或 <code>~/.zshrc</code> 添加别名函数按需开关环境变量。</li>
+            </ol>
+
+            <h2 id="verify">三、验证配置是否生效</h2>
+            <p>在终端执行 <code>curl -I https://github.com</code> 验证连接状态，并运行 <code>ip addr</code> 查看 <code>utun</code>/<code>Meta</code> 虚拟接口。</p>
+
+            <h2 id="pitfalls">四、常见踩坑提醒</h2>
+            <div class="callout callout-warn">
+              <ul style="margin-bottom:0;">
+                <li>在 systemd-resolved 托管 DNS 的 Ubuntu 上开启 TUN 时，注意防止本地 127.0.0.53 解析回环。</li>
+                <li>AppImage 无法双击启动时，记得检查是否缺少 <code>libfuse2</code> 依赖。</li>
+              </ul>
+            </div>
+
+            <h2 id="faq">常见问题 FAQ</h2>
+       <div class="faq-list">
+         <details class="faq-item"><summary>Wayland 会影响 Linux 代理客户端托盘图标吗？</summary><p>部分桌面需启用 AppIndicator 扩展才能正常显示系统托盘图标。</p></details>
+         <details class="faq-item"><summary>无桌面纯服务器版 Linux 怎么用？</summary><p>可参考《Linux 终端环境代理开关》文章直接通过环境变量或核心服务配置。</p></details>
+       </div>
+
+            <h2 id="references">延伸阅读与相关入口</h2>
+            <ul>
+              <li><a href="../../blog/linux-server-terminal-proxy/index.html">Linux 服务器终端代理配置</a></li>
+              <li><a href="../git-github-proxy-guide/index.html">Git / GitHub 代理配置教程</a></li>
+            </ul>
+          </article>
+          <aside class="article-sidebar">
+            <div class="sidebar-box">
+              <h3>教程目录</h3>
+              <ul class="sidebar-list">
+                <li><a href="#prep">一、准备条件</a></li>
+                <li><a href="#steps">二、详细配置步骤</a></li>
+                <li><a href="#verify">三、验证配置生效</a></li>
+                <li><a href="#pitfalls">四、常见踩坑提醒</a></li>
+                <li><a href="#faq">常见问题 FAQ</a></li>
+              </ul>
+            </div>
+            <div class="sidebar-box">
+              <h3>选型与工具</h3>
+              <ul class="sidebar-list">
+                <li><a href="../../recommend/beginner/index.html">新手入门推荐</a></li>
+                <li><a href="../../ranking/value/index.html">性价比排行榜</a></li>
+                <li><a href="../../compare/index.html">横向比较工具</a></li>
+                <li><a href="../../guides/index.html">返回 30 篇教程目录</a></li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>FastJichang.blog</h4>
+          <p style="font-size: 0.9rem; color: #94a3b8;">
+            专注中文机场节点、VPN 资费核验、传输协议科普与客户端使用教程的独立信息门户。严格区分官方公开资料与尚未核实项，不虚构测速与评分。
+          </p>
+        </div>
+        <div>
+          <h4>核心导航</h4>
+          <ul class="footer-links">
+            <li><a href="../../index.html">首页总览</a></li>
+            <li><a href="../../recommend/index.html">机场推荐专题</a></li>
+            <li><a href="../../ranking/overall/index.html">综合排行榜</a></li>
+            <li><a href="../../ranking/value/index.html">性价比排行榜</a></li>
+            <li><a href="../../compare/index.html">横向比较工具</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>教程与百科</h4>
+          <ul class="footer-links">
+            <li><a href="../../guides/windows/index.html">Windows 教程</a></li>
+            <li><a href="../../guides/android/index.html">Android 教程</a></li>
+            <li><a href="../../guides/ios/index.html">iOS 教程</a></li>
+            <li><a href="../../guides/macos/index.html">macOS 教程</a></li>
+            <li><a href="../../glossary/index.html">网络知识百科</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>站点信息与合规</h4>
+          <ul class="footer-links">
+            <li><a href="../../editorial-policy/index.html">编辑政策与核验标准</a></li>
+            <li><a href="../../about/index.html">关于我们</a></li>
+            <li><a href="../../contact/index.html">联系方式</a></li>
+            <li><a href="../../privacy-policy/index.html">隐私政策</a></li>
+            <li><a href="../../disclaimer/index.html">免责声明</a></li>
+            <li><a href="../../sitemap-index.xml">Sitemap</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 FastJichang.blog · 仅提供网络技术与公开资费资料参考</span>
+        <span>域名：fastjichang.blog</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="search-modal" id="search-modal" role="dialog" aria-modal="true" aria-labelledby="search-dialog-title">
+    <div class="search-dialog">
+      <div class="search-input-row">
+        <span id="search-dialog-title" style="font-weight: 700; font-size: 0.9rem;">站内搜索</span>
+        <input class="search-input" id="search-input" type="search" placeholder="输入关键词，如：机场推荐、性价比、WireGuard、教程..." autocomplete="off">
+        <button type="button" class="btn btn-secondary btn-sm" id="search-close-btn">关闭</button>
+      </div>
+      <div class="search-results" id="search-results"></div>
+    </div>
+  </div>
+
+  <script src="../../js/search-index.js"></script>
+  <script src="../../js/main.js"></script>
+</body>
+</html>
