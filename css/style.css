@@ -40,7 +40,9 @@ html {
 body {
   margin: 0;
   font-family: var(--font-sans);
-  background: var(--bg-page);
+  background: linear-gradient(180deg, rgba(239, 246, 255, 0.28) 0%, rgba(246, 245, 242, 0.36) 100%),
+    url("../images/site-bg.jpg") center center / cover no-repeat fixed;
+  background-color: #dbeafe;
   color: var(--text-primary);
   line-height: 1.72;
   overflow-x: hidden;
@@ -404,8 +406,8 @@ code {
 /* 3-Column Bento Dashboard Hero */
 .hero-dashboard {
   padding: 1.65rem 0 2rem;
-  background: var(--bg-page);
-  border-bottom: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.14);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.45);
 }
 
 .hero-bento {
@@ -520,13 +522,15 @@ code {
 }
 
 .section-surface {
-  background: #ffffff;
-  border-top: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(8px);
+  border-top: 1px solid rgba(228, 228, 231, 0.85);
+  border-bottom: 1px solid rgba(228, 228, 231, 0.85);
 }
 
 .section-dark {
-  background: var(--bg-charcoal);
+  background: rgba(24, 24, 27, 0.86);
+  backdrop-filter: blur(8px);
   color: #f4f4f5;
 }
 
@@ -546,12 +550,18 @@ code {
   justify-content: space-between;
   gap: 0.75rem;
   margin-bottom: 1.35rem;
-  padding-bottom: 0.6rem;
+  padding: 0.85rem 1.15rem;
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(228, 228, 231, 0.9);
   border-bottom: 2px solid var(--border-strong);
+  border-radius: var(--radius-md);
 }
 
 .section-dark .section-head {
-  border-bottom-color: #3f3f46;
+  background: rgba(24, 24, 27, 0.75);
+  border-color: #3f3f46;
+  border-bottom-color: #52525b;
 }
 
 .section-head p {
