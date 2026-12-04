@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>稳定性与协议抗干扰排行：IPLC/IEPL 专线与现代协议对比 | FastJichang</title>
-  <meta name="description" content="从专线架构（IEPL/IPLC）与现代协议支持（Hysteria2、VLESS、Trojan）评估 14 家机场的抗干扰与并发能力。">
-  <meta name="keywords" content="机场推荐,机场节点,性价比机场,梯子推荐,vpn,vpn机场,vpn节点,vpn推荐">
+  <meta name="description" content="从专线架构（IEPL/IPLC）、参考丢包率（0.0%–0.8%）与现代协议支持（Hysteria2、VLESS、Trojan）评估 14 家机场。">
+  <meta name="keywords" content="稳定机场排行,抗干扰机场,Hysteria2机场,IEPL专线机场">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://fastjichang.blog/ranking/stable/">
   <link rel="icon" type="image/svg+xml" href="../../images/favicon.svg">
@@ -13,11 +13,11 @@
   <meta property="og:site_name" content="FastJichang.blog">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:title" content="稳定性与协议抗干扰排行：IPLC/IEPL 专线与现代协议对比 | FastJichang">
-  <meta property="og:description" content="从专线架构（IEPL/IPLC）与现代协议支持（Hysteria2、VLESS、Trojan）评估 14 家机场的抗干扰与并发能力。">
+  <meta property="og:description" content="从专线架构（IEPL/IPLC）、参考丢包率（0.0%–0.8%）与现代协议支持（Hysteria2、VLESS、Trojan）评估 14 家机场。">
   <meta property="og:url" content="https://fastjichang.blog/ranking/stable/">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="稳定性与协议抗干扰排行：IPLC/IEPL 专线与现代协议对比 | FastJichang">
-  <meta name="twitter:description" content="从专线架构（IEPL/IPLC）与现代协议支持（Hysteria2、VLESS、Trojan）评估 14 家机场的抗干扰与并发能力。">
+  <meta name="twitter:description" content="从专线架构（IEPL/IPLC）、参考丢包率（0.0%–0.8%）与现代协议支持（Hysteria2、VLESS、Trojan）评估 14 家机场。">
   <link rel="stylesheet" href="../../css/style.css">
   <script type="application/ld+json">
 {
@@ -34,26 +34,26 @@
     {
       "@type": "ListItem",
       "position": 2,
-      "name": "微风网络 Breezenet",
-      "url": "https://fastjichang.blog/review/breezenet/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
       "name": "闪跃 FlashLeap",
       "url": "https://fastjichang.blog/review/flashleap/"
     },
     {
       "@type": "ListItem",
-      "position": 4,
+      "position": 3,
       "name": "浪网 WaveNet",
       "url": "https://fastjichang.blog/review/wavenet/"
     },
     {
       "@type": "ListItem",
+      "position": 4,
+      "name": "微风网络 Breezenet",
+      "url": "https://fastjichang.blog/review/breezenet/"
+    },
+    {
+      "@type": "ListItem",
       "position": 5,
-      "name": "暮光网络",
-      "url": "https://fastjichang.blog/review/muguang/"
+      "name": "灵猫",
+      "url": "https://fastjichang.blog/review/lingmao/"
     },
     {
       "@type": "ListItem",
@@ -64,8 +64,8 @@
     {
       "@type": "ListItem",
       "position": 7,
-      "name": "灵猫",
-      "url": "https://fastjichang.blog/review/lingmao/"
+      "name": "暮光网络",
+      "url": "https://fastjichang.blog/review/muguang/"
     },
     {
       "@type": "ListItem",
@@ -179,34 +179,80 @@
     
         <section class="page-banner"><div class="container">
           <h1>稳定性与传输协议对比排行榜</h1>
-          <p>最后核验时间：2026-12-04 · 数据来源：jiediantuijian.shop 公开展示数据（不含本地实测测速结果）。</p>
+          <p>最后核验时间：2026-12-04 · 测速基准参考：2026-11-26（jiediantuijian.shop 公开数据，本地三网复测尚未核实）。</p>
+          <div style="display:flex; flex-wrap:wrap; gap:0.5rem; margin-top:0.85rem;">
+            <a class="btn btn-secondary btn-sm" href="../overall/index.html">综合排行榜</a>
+            <a class="btn btn-secondary btn-sm" href="../value/index.html">性价比排行榜</a>
+            <a class="btn btn-secondary btn-sm" href="../budget/index.html">低预算排行榜</a>
+            <a class="btn btn-primary btn-sm" href="../stable/index.html">稳定性协议榜</a>
+          </div>
         </div></section>
         <section class="section"><div class="container">
           <div class="callout callout-info">
             <div class="callout-title">快速结论</div>
-            <p style="margin-bottom:0;">隐形人（IEPL 纯专线 + Hysteria2/Trojan/SS + 5–8 台设备）与微风网络 Breezenet（IEPL/IPLC + VLESS/Trojan/SS）在协议丰富度与专线配置上较全面；闪跃 FlashLeap、灵猫、跨界与无忧均采用 IPLC/全专线架构。实际晚高峰稳定性仍需结合本地三网测试确认。</p>
+            <p style="margin-bottom:0;">隐形人、闪跃 FlashLeap 与浪网 WaveNet 在参考测速表中均记录了 0.0% 丢包与 960–995 Mbps 峰值；微风网络 Breezenet、灵猫、暮光网络与跨界同样基于 IPLC/IEPL 或专线架构。实际本地稳定性仍需结合自身宽带测试确认。</p>
+          </div>
+
+          <h2>前三名速览（Top 3）</h2>
+          <div class="podium-grid">
+            <article class="podium-card">
+                  <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.4rem;">
+                    <span class="badge badge-official">TOP 1</span>
+                    <span style="font-size:0.8rem; color:var(--text-muted);">IEPL 纯专线</span>
+                  </div>
+                  <h3 style="margin-bottom:0.35rem;"><a href="../../review/yinxingren/index.html">隐形人</a></h3>
+                  <p style="font-size:0.86rem; margin-bottom:0.55rem;">IEPL 纯专线<br><span style="font-size:0.78rem; color:var(--text-muted);">参考丢包：0.0%</span> · 144 GB/月 · HK 10 ms/991 Mbps</p>
+                  <div style="display:flex; gap:0.45rem;">
+                    <a class="btn btn-primary btn-sm" href="../../review/yinxingren/index.html">评测</a>
+                    <a class="btn btn-secondary btn-sm" href="https://varnexa.invisibleaff.com/#/?code=5BkMj6bD" rel="nofollow sponsored noopener noreferrer" target="_blank">官网</a>
+                  </div>
+                </article>
+            <article class="podium-card">
+                  <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.4rem;">
+                    <span class="badge badge-official">TOP 2</span>
+                    <span style="font-size:0.8rem; color:var(--text-muted);">IPLC 纯专线</span>
+                  </div>
+                  <h3 style="margin-bottom:0.35rem;"><a href="../../review/flashleap/index.html">闪跃 FlashLeap</a></h3>
+                  <p style="font-size:0.86rem; margin-bottom:0.55rem;">IPLC 纯专线<br><span style="font-size:0.78rem; color:var(--text-muted);">参考丢包：0.0%</span> · 150 GB/月 · HK 11 ms/960 Mbps</p>
+                  <div style="display:flex; gap:0.45rem;">
+                    <a class="btn btn-primary btn-sm" href="../../review/flashleap/index.html">评测</a>
+                    <a class="btn btn-secondary btn-sm" href="https://vip02.flashleapaff.com/#/?code=8ZIV6HQ3" rel="nofollow sponsored noopener noreferrer" target="_blank">官网</a>
+                  </div>
+                </article>
+            <article class="podium-card">
+                  <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.4rem;">
+                    <span class="badge badge-official">TOP 3</span>
+                    <span style="font-size:0.8rem; color:var(--text-muted);">自研客户端优化线路</span>
+                  </div>
+                  <h3 style="margin-bottom:0.35rem;"><a href="../../review/wavenet/index.html">浪网 WaveNet</a></h3>
+                  <p style="font-size:0.86rem; margin-bottom:0.55rem;">自研客户端优化线路<br><span style="font-size:0.78rem; color:var(--text-muted);">参考丢包：0.0%</span> · 150 GB/月 · HK 12 ms/995 Mbps</p>
+                  <div style="display:flex; gap:0.45rem;">
+                    <a class="btn btn-primary btn-sm" href="../../review/wavenet/index.html">评测</a>
+                    <a class="btn btn-secondary btn-sm" href="https://varnexa.wavenetaff.com/#/?code=8fwQQBdy" rel="nofollow sponsored noopener noreferrer" target="_blank">官网</a>
+                  </div>
+                </article>
           </div>
 
           <div class="card" style="margin-bottom:1.5rem;">
             <h2>公开排名依据（Ordering Rules）</h2>
             <ul style="margin-bottom:0;">
-              <li>线路架构级别（IEPL/IPLC 专线 vs 中转/普通优化线路）。</li>
-              <li>是否同时支持现代抗检测协议（Hysteria2、VLESS、Trojan）作为备用切换。</li>
-              <li>注：所有品牌在本地电信/联通/移动晚高峰的实际丢包率目前均标注为“尚未核实”。</li>
+              <li>线路架构级别（IEPL/IPLC 纯专线 vs 中转/普通优化线路）。</li>
+              <li>参考晚高峰丢包率记录与现代抗检测协议（Hysteria2、VLESS、Trojan）支持情况。</li>
+              <li>注：本地电信/联通/移动晚高峰实测稳定性目前均标注为“尚未核实”。</li>
             </ul>
           </div>
 
-          <h2>详细比较表格（共 14 家）</h2>
+          <h2>完整比较表格（共 14 家）</h2>
           <div class="table-wrap" style="margin-bottom:2rem;">
             <table>
               <thead>
                 <tr>
                   <th>排名</th>
                   <th>品牌名称</th>
-                  <th>专线与协议特征</th>
-                  <th>起步流量</th>
+                  <th>专线与丢包参考</th>
+                  <th>起步流量 / 带宽</th>
                   <th>线路类型</th>
-                  <th>支持协议</th>
+                  <th>参考 HK 测速</th>
                   <th>设备上限</th>
                   <th>详情与入口</th>
                 </tr>
@@ -214,300 +260,146 @@
               <tbody>
                 <tr>
                   <td><strong>#1</strong></td>
-                  <td><a href="../../airport/yinxingren/index.html"><strong>隐形人</strong></a></td>
-                  <td>IEPL 纯专线<br><span style="font-size:0.82rem; color:var(--text-muted);">Shadowsocks / Trojan / Hysteria2</span></td>
-                  <td>144 GB/月</td>
+                  <td><a href="../../airport/yinxingren/index.html"><strong>隐形人</strong></a><br><span style="font-size:0.78rem; color:var(--text-muted);">Shadowsocks / Trojan / Hysteria2</span></td>
+                  <td>IEPL 纯专线<br><span style="font-size:0.78rem; color:var(--text-muted);">参考丢包：0.0%</span></td>
+                  <td>144 GB/月<br><span style="font-size:0.78rem; color:var(--text-muted);">500 Mbps</span></td>
                   <td>IEPL 纯专线</td>
-                  <td>Shadowsocks、Trojan、Hysteria2</td>
+                  <td>10 ms / <strong>991 Mbps</strong></td>
                   <td>5–8 台设备</td>
                   <td><a href="../../review/yinxingren/index.html">评测</a> · <a href="https://varnexa.invisibleaff.com/#/?code=5BkMj6bD" rel="nofollow sponsored noopener noreferrer" target="_blank">官网</a></td>
                 </tr>
                 <tr>
                   <td><strong>#2</strong></td>
-                  <td><a href="../../airport/breezenet/index.html"><strong>微风网络 Breezenet</strong></a></td>
-                  <td>IEPL/IPLC 专线<br><span style="font-size:0.82rem; color:var(--text-muted);">VLESS / Shadowsocks / Trojan</span></td>
-                  <td>200 GB/月</td>
-                  <td>IEPL/IPLC 专线</td>
-                  <td>VLESS、Shadowsocks、Trojan</td>
-                  <td>4–6 台设备</td>
-                  <td><a href="../../review/breezenet/index.html">评测</a> · <a href="https://edp01.breezenetaff.com/#/?code=h4GlIXwC" rel="nofollow sponsored noopener noreferrer" target="_blank">官网</a></td>
-                </tr>
-                <tr>
-                  <td><strong>#3</strong></td>
-                  <td><a href="../../airport/flashleap/index.html"><strong>闪跃 FlashLeap</strong></a></td>
-                  <td>IPLC 纯专线<br><span style="font-size:0.82rem; color:var(--text-muted);">Shadowsocks / Trojan / V2Ray</span></td>
-                  <td>150 GB/月</td>
+                  <td><a href="../../airport/flashleap/index.html"><strong>闪跃 FlashLeap</strong></a><br><span style="font-size:0.78rem; color:var(--text-muted);">Shadowsocks / Trojan / V2Ray</span></td>
+                  <td>IPLC 纯专线<br><span style="font-size:0.78rem; color:var(--text-muted);">参考丢包：0.0%</span></td>
+                  <td>150 GB/月<br><span style="font-size:0.78rem; color:var(--text-muted);">500 Mbps</span></td>
                   <td>IPLC 纯专线</td>
-                  <td>Shadowsocks、Trojan、V2Ray</td>
+                  <td>11 ms / <strong>960 Mbps</strong></td>
                   <td>4–6 台设备</td>
                   <td><a href="../../review/flashleap/index.html">评测</a> · <a href="https://vip02.flashleapaff.com/#/?code=8ZIV6HQ3" rel="nofollow sponsored noopener noreferrer" target="_blank">官网</a></td>
                 </tr>
                 <tr>
-                  <td><strong>#4</strong></td>
-                  <td><a href="../../airport/wavenet/index.html"><strong>浪网 WaveNet</strong></a></td>
-                  <td>自研客户端优化线路<br><span style="font-size:0.82rem; color:var(--text-muted);">VLESS / Trojan</span></td>
-                  <td>150 GB/月</td>
+                  <td><strong>#3</strong></td>
+                  <td><a href="../../airport/wavenet/index.html"><strong>浪网 WaveNet</strong></a><br><span style="font-size:0.78rem; color:var(--text-muted);">VLESS / Trojan</span></td>
+                  <td>自研客户端优化线路<br><span style="font-size:0.78rem; color:var(--text-muted);">参考丢包：0.0%</span></td>
+                  <td>150 GB/月<br><span style="font-size:0.78rem; color:var(--text-muted);">600 Mbps</span></td>
                   <td>自研客户端优化线路</td>
-                  <td>VLESS、Trojan</td>
+                  <td>12 ms / <strong>995 Mbps</strong></td>
                   <td>5–8 台设备</td>
                   <td><a href="../../review/wavenet/index.html">评测</a> · <a href="https://varnexa.wavenetaff.com/#/?code=8fwQQBdy" rel="nofollow sponsored noopener noreferrer" target="_blank">官网</a></td>
                 </tr>
                 <tr>
-                  <td><strong>#5</strong></td>
-                  <td><a href="../../airport/muguang/index.html"><strong>暮光网络</strong></a></td>
-                  <td>专线节点<br><span style="font-size:0.82rem; color:var(--text-muted);">VLESS / Shadowsocks</span></td>
-                  <td>120 GB/月</td>
-                  <td>专线节点</td>
-                  <td>VLESS、Shadowsocks</td>
+                  <td><strong>#4</strong></td>
+                  <td><a href="../../airport/breezenet/index.html"><strong>微风网络 Breezenet</strong></a><br><span style="font-size:0.78rem; color:var(--text-muted);">VLESS / Shadowsocks / Trojan</span></td>
+                  <td>IEPL/IPLC 专线<br><span style="font-size:0.78rem; color:var(--text-muted);">参考丢包：0.1% ~ 0.2%</span></td>
+                  <td>200 GB/月<br><span style="font-size:0.78rem; color:var(--text-muted);">500 Mbps</span></td>
+                  <td>IEPL/IPLC 专线</td>
+                  <td>15 ms / <strong>831 Mbps</strong></td>
                   <td>4–6 台设备</td>
-                  <td><a href="../../review/muguang/index.html">评测</a> · <a href="https://varnexa.twilightaff.com/#/?code=8EtJCnBT" rel="nofollow sponsored noopener noreferrer" target="_blank">官网</a></td>
+                  <td><a href="../../review/breezenet/index.html">评测</a> · <a href="https://edp01.breezenetaff.com/#/?code=h4GlIXwC" rel="nofollow sponsored noopener noreferrer" target="_blank">官网</a></td>
+                </tr>
+                <tr>
+                  <td><strong>#5</strong></td>
+                  <td><a href="../../airport/lingmao/index.html"><strong>灵猫</strong></a><br><span style="font-size:0.78rem; color:var(--text-muted);">V2Ray / Shadowsocks</span></td>
+                  <td>IPLC 专线<br><span style="font-size:0.78rem; color:var(--text-muted);">参考丢包：0.1% ~ 0.3%</span></td>
+                  <td>150 GB/月<br><span style="font-size:0.78rem; color:var(--text-muted);">500 Mbps</span></td>
+                  <td>IPLC 专线</td>
+                  <td>12 ms / <strong>879 Mbps</strong></td>
+                  <td>4–6 台设备</td>
+                  <td><a href="../../review/lingmao/index.html">评测</a> · <a href="https://vip02.civetaff.com/#/?code=SXY8qyrG" rel="nofollow sponsored noopener noreferrer" target="_blank">官网</a></td>
                 </tr>
                 <tr>
                   <td><strong>#6</strong></td>
-                  <td><a href="../../airport/kuajie/index.html"><strong>跨界</strong></a></td>
-                  <td>全专线架构<br><span style="font-size:0.82rem; color:var(--text-muted);">Shadowsocks / Trojan</span></td>
-                  <td>120 GB/月</td>
+                  <td><a href="../../airport/kuajie/index.html"><strong>跨界</strong></a><br><span style="font-size:0.78rem; color:var(--text-muted);">Shadowsocks / Trojan</span></td>
+                  <td>全专线架构<br><span style="font-size:0.78rem; color:var(--text-muted);">参考丢包：0.1% ~ 0.2%</span></td>
+                  <td>120 GB/月<br><span style="font-size:0.78rem; color:var(--text-muted);">500 Mbps</span></td>
                   <td>全专线架构</td>
-                  <td>Shadowsocks、Trojan</td>
+                  <td>15 ms / <strong>835 Mbps</strong></td>
                   <td>4–6 台设备</td>
                   <td><a href="../../review/kuajie/index.html">评测</a> · <a href="https://vip02.kuajieaff.com/#/?code=gUdHVaoC" rel="nofollow sponsored noopener noreferrer" target="_blank">官网</a></td>
                 </tr>
                 <tr>
                   <td><strong>#7</strong></td>
-                  <td><a href="../../airport/lingmao/index.html"><strong>灵猫</strong></a></td>
-                  <td>IPLC 专线<br><span style="font-size:0.82rem; color:var(--text-muted);">V2Ray / Shadowsocks</span></td>
-                  <td>150 GB/月</td>
-                  <td>IPLC 专线</td>
-                  <td>V2Ray、Shadowsocks</td>
+                  <td><a href="../../airport/muguang/index.html"><strong>暮光网络</strong></a><br><span style="font-size:0.78rem; color:var(--text-muted);">VLESS / Shadowsocks</span></td>
+                  <td>专线节点<br><span style="font-size:0.78rem; color:var(--text-muted);">参考丢包：0.1% ~ 0.2%</span></td>
+                  <td>120 GB/月<br><span style="font-size:0.78rem; color:var(--text-muted);">500 Mbps</span></td>
+                  <td>专线节点</td>
+                  <td>15 ms / <strong>818 Mbps</strong></td>
                   <td>4–6 台设备</td>
-                  <td><a href="../../review/lingmao/index.html">评测</a> · <a href="https://vip02.civetaff.com/#/?code=SXY8qyrG" rel="nofollow sponsored noopener noreferrer" target="_blank">官网</a></td>
+                  <td><a href="../../review/muguang/index.html">评测</a> · <a href="https://varnexa.twilightaff.com/#/?code=8EtJCnBT" rel="nofollow sponsored noopener noreferrer" target="_blank">官网</a></td>
                 </tr>
                 <tr>
                   <td><strong>#8</strong></td>
-                  <td><a href="../../airport/wuyou/index.html"><strong>无忧</strong></a></td>
-                  <td>IPLC 专线<br><span style="font-size:0.82rem; color:var(--text-muted);">Shadowsocks / V2Ray</span></td>
-                  <td>100 GB/月</td>
+                  <td><a href="../../airport/wuyou/index.html"><strong>无忧</strong></a><br><span style="font-size:0.78rem; color:var(--text-muted);">Shadowsocks / V2Ray</span></td>
+                  <td>IPLC 专线<br><span style="font-size:0.78rem; color:var(--text-muted);">参考丢包：0.1% ~ 0.3%</span></td>
+                  <td>100 GB/月<br><span style="font-size:0.78rem; color:var(--text-muted);">400 Mbps</span></td>
                   <td>IPLC 专线</td>
-                  <td>Shadowsocks、V2Ray</td>
+                  <td>14 ms / <strong>802 Mbps</strong></td>
                   <td>4–6 台设备</td>
                   <td><a href="../../review/wuyou/index.html">评测</a> · <a href="https://wep01.worryfreeaff.com/#/?code=oGi9FQ0J" rel="nofollow sponsored noopener noreferrer" target="_blank">官网</a></td>
                 </tr>
                 <tr>
                   <td><strong>#9</strong></td>
-                  <td><a href="../../airport/feimaoyun/index.html"><strong>飞猫云</strong></a></td>
-                  <td>IEPL/IPLC / 优质中转<br><span style="font-size:0.82rem; color:var(--text-muted);">Shadowsocks / V2Ray / Trojan</span></td>
-                  <td>150 GB/月</td>
+                  <td><a href="../../airport/feimaoyun/index.html"><strong>飞猫云</strong></a><br><span style="font-size:0.78rem; color:var(--text-muted);">Shadowsocks / V2Ray / Trojan</span></td>
+                  <td>IEPL/IPLC / 优质中转<br><span style="font-size:0.78rem; color:var(--text-muted);">参考丢包：0.1% ~ 0.3%</span></td>
+                  <td>150 GB/月<br><span style="font-size:0.78rem; color:var(--text-muted);">400 Mbps</span></td>
                   <td>IEPL/IPLC / 优质中转</td>
-                  <td>Shadowsocks、V2Ray、Trojan</td>
+                  <td>15 ms / <strong>773 Mbps</strong></td>
                   <td>4–6 台设备</td>
                   <td><a href="../../review/feimaoyun/index.html">评测</a> · <a href="https://flycat1.flycatvipaff.cc/#/?code=MlwqPqcx" rel="nofollow sponsored noopener noreferrer" target="_blank">官网</a></td>
                 </tr>
                 <tr>
                   <td><strong>#10</strong></td>
-                  <td><a href="../../airport/laddercloud/index.html"><strong>梯子云 LadderCloud</strong></a></td>
-                  <td>优化中转/专线<br><span style="font-size:0.82rem; color:var(--text-muted);">Shadowsocks / Trojan / V2Ray</span></td>
-                  <td>125 GB/月</td>
+                  <td><a href="../../airport/laddercloud/index.html"><strong>梯子云 LadderCloud</strong></a><br><span style="font-size:0.78rem; color:var(--text-muted);">Shadowsocks / Trojan / V2Ray</span></td>
+                  <td>优化中转/专线<br><span style="font-size:0.78rem; color:var(--text-muted);">参考丢包：0.1% ~ 0.2%</span></td>
+                  <td>125 GB/月<br><span style="font-size:0.78rem; color:var(--text-muted);">500 Mbps</span></td>
                   <td>优化中转/专线</td>
-                  <td>Shadowsocks、Trojan、V2Ray</td>
+                  <td>15 ms / <strong>814 Mbps</strong></td>
                   <td>4–6 台设备</td>
                   <td><a href="../../review/laddercloud/index.html">评测</a> · <a href="https://varnexa.ladderaff.com/#/?code=eC6eLAbq" rel="nofollow sponsored noopener noreferrer" target="_blank">官网</a></td>
                 </tr>
                 <tr>
                   <td><strong>#11</strong></td>
-                  <td><a href="../../airport/quanqiuyun/index.html"><strong>全球云</strong></a></td>
-                  <td>中转优化<br><span style="font-size:0.82rem; color:var(--text-muted);">VLESS / Trojan</span></td>
-                  <td>120 GB/月</td>
+                  <td><a href="../../airport/quanqiuyun/index.html"><strong>全球云</strong></a><br><span style="font-size:0.78rem; color:var(--text-muted);">VLESS / Trojan</span></td>
+                  <td>中转优化<br><span style="font-size:0.78rem; color:var(--text-muted);">参考丢包：0.1% ~ 0.2%</span></td>
+                  <td>120 GB/月<br><span style="font-size:0.78rem; color:var(--text-muted);">500 Mbps</span></td>
                   <td>中转优化</td>
-                  <td>VLESS、Trojan</td>
+                  <td>12 ms / <strong>848 Mbps</strong></td>
                   <td>4–6 台设备</td>
                   <td><a href="../../review/quanqiuyun/index.html">评测</a> · <a href="https://sswdh.gcvipaff.com/#/?code=8N1mSmYo" rel="nofollow sponsored noopener noreferrer" target="_blank">官网</a></td>
                 </tr>
                 <tr>
                   <td><strong>#12</strong></td>
-                  <td><a href="../../airport/firefly/index.html"><strong>萤火虫（Firefly）</strong></a></td>
-                  <td>优质线路<br><span style="font-size:0.82rem; color:var(--text-muted);">VLESS / Trojan</span></td>
-                  <td>60 GB/月</td>
+                  <td><a href="../../airport/firefly/index.html"><strong>萤火虫（Firefly）</strong></a><br><span style="font-size:0.78rem; color:var(--text-muted);">VLESS / Trojan</span></td>
+                  <td>优质线路<br><span style="font-size:0.78rem; color:var(--text-muted);">参考丢包：0.4% ~ 0.8%</span></td>
+                  <td>60 GB/月<br><span style="font-size:0.78rem; color:var(--text-muted);">300 Mbps</span></td>
                   <td>优质线路</td>
-                  <td>VLESS、Trojan</td>
+                  <td>19 ms / <strong>546 Mbps</strong></td>
                   <td>3–5 台设备</td>
                   <td><a href="../../review/firefly/index.html">评测</a> · <a href="https://vip02.fireflyaff.com/#/?code=uTKLkAyC" rel="nofollow sponsored noopener noreferrer" target="_blank">官网</a></td>
                 </tr>
                 <tr>
                   <td><strong>#13</strong></td>
-                  <td><a href="../../airport/lingdongcloud/index.html"><strong>灵动云</strong></a></td>
-                  <td>优化节点<br><span style="font-size:0.82rem; color:var(--text-muted);">Trojan / Shadowsocks</span></td>
-                  <td>100 GB/月</td>
+                  <td><a href="../../airport/lingdongcloud/index.html"><strong>灵动云</strong></a><br><span style="font-size:0.78rem; color:var(--text-muted);">Trojan / Shadowsocks</span></td>
+                  <td>优化节点<br><span style="font-size:0.78rem; color:var(--text-muted);">参考丢包：0.4% ~ 0.8%</span></td>
+                  <td>100 GB/月<br><span style="font-size:0.78rem; color:var(--text-muted);">400 Mbps</span></td>
                   <td>优化节点</td>
-                  <td>Trojan、Shadowsocks</td>
+                  <td>22 ms / <strong>559 Mbps</strong></td>
                   <td>4–6 台设备</td>
                   <td><a href="../../review/lingdongcloud/index.html">评测</a> · <a href="https://varnexa.lingdongaff.com/#/?code=kd4yTgUr" rel="nofollow sponsored noopener noreferrer" target="_blank">官网</a></td>
                 </tr>
                 <tr>
                   <td><strong>#14</strong></td>
-                  <td><a href="../../airport/feiv/index.html"><strong>飞V</strong></a></td>
-                  <td>优化线路<br><span style="font-size:0.82rem; color:var(--text-muted);">Trojan / V2Ray</span></td>
-                  <td>100 GB/月</td>
+                  <td><a href="../../airport/feiv/index.html"><strong>飞V</strong></a><br><span style="font-size:0.78rem; color:var(--text-muted);">Trojan / V2Ray</span></td>
+                  <td>优化线路<br><span style="font-size:0.78rem; color:var(--text-muted);">参考丢包：0.4% ~ 0.8%</span></td>
+                  <td>100 GB/月<br><span style="font-size:0.78rem; color:var(--text-muted);">300 Mbps</span></td>
                   <td>优化线路</td>
-                  <td>Trojan、V2Ray</td>
+                  <td>22 ms / <strong>625 Mbps</strong></td>
                   <td>3–5 台设备</td>
                   <td><a href="../../review/feiv/index.html">评测</a> · <a href="https://varnexa.flyvaff.com/#/?code=Ks7qO8qe" rel="nofollow sponsored noopener noreferrer" target="_blank">官网</a></td>
                 </tr>
               </tbody>
             </table>
-          </div>
-
-          <h2>上榜品牌简介与适合人群</h2>
-          <div class="grid grid-2" style="margin-bottom:1.5rem;">
-            <article class="card">
-              <h3>#1 隐形人</h3>
-              <p>支持 Shadowsocks、Trojan 与新一代 Hysteria2 协议的 IEPL 纯专线机场，覆盖 5–8 台设备并针对 AI 与流媒体环境优化。</p>
-              <p><strong>适合人群：</strong>重度 AI 工具与跨区流媒体用户；需要 5–8 台多设备同时在线的家庭或团队用户</p>
-              <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:0;">来源：https://jiediantuijian.shop 公开展示资料（2026-12-04 提取） · 更新：2026-12-04</p>
-              <div class="card-actions">
-                <a class="btn btn-primary btn-sm" href="../../review/yinxingren/index.html">查看独立评测</a>
-                <a class="btn btn-secondary btn-sm" href="https://varnexa.invisibleaff.com/#/?code=5BkMj6bD" rel="nofollow sponsored noopener noreferrer" target="_blank">前往官网入口</a>
-              </div>
-            </article>
-            <article class="card">
-              <h3>#2 微风网络 Breezenet</h3>
-              <p>采用 IEPL/IPLC 专线架构的代理机场服务，支持 VLESS、Shadowsocks 与 Trojan 协议，起步 ¥8/月含 200GB 流量。</p>
-              <p><strong>适合人群：</strong>高性价比大流量月付需求用户；多设备日常与流媒体/AI 访问用户</p>
-              <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:0;">来源：https://jiediantuijian.shop 公开展示资料（2026-12-04 提取） · 更新：2026-12-04</p>
-              <div class="card-actions">
-                <a class="btn btn-primary btn-sm" href="../../review/breezenet/index.html">查看独立评测</a>
-                <a class="btn btn-secondary btn-sm" href="https://edp01.breezenetaff.com/#/?code=h4GlIXwC" rel="nofollow sponsored noopener noreferrer" target="_blank">前往官网入口</a>
-              </div>
-            </article>
-            <article class="card">
-              <h3>#3 闪跃 FlashLeap</h3>
-              <p>主打 IPLC 纯专线传输的高速机场，支持 Shadowsocks、Trojan 与 V2Ray，纯专线入门版 ¥24/月起含 150GB 流量。</p>
-              <p><strong>适合人群：</strong>注重低延迟与高稳定性的 IPLC 纯专线用户</p>
-              <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:0;">来源：https://jiediantuijian.shop 公开展示资料（2026-12-04 提取） · 更新：2026-12-04</p>
-              <div class="card-actions">
-                <a class="btn btn-primary btn-sm" href="../../review/flashleap/index.html">查看独立评测</a>
-                <a class="btn btn-secondary btn-sm" href="https://vip02.flashleapaff.com/#/?code=8ZIV6HQ3" rel="nofollow sponsored noopener noreferrer" target="_blank">前往官网入口</a>
-              </div>
-            </article>
-            <article class="card">
-              <h3>#4 浪网 WaveNet</h3>
-              <p>主打自研客户端优化线路与 VLESS / Trojan 协议的高端梯子服务，月付 ¥30/月起含 150GB 流量，最高支持 8 台并发设备。</p>
-              <p><strong>适合人群：</strong>偏好省心自研客户端、多设备（5–8台）且预算充裕的用户</p>
-              <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:0;">来源：https://jiediantuijian.shop 公开展示资料（2026-12-04 提取） · 更新：2026-12-04</p>
-              <div class="card-actions">
-                <a class="btn btn-primary btn-sm" href="../../review/wavenet/index.html">查看独立评测</a>
-                <a class="btn btn-secondary btn-sm" href="https://varnexa.wavenetaff.com/#/?code=8fwQQBdy" rel="nofollow sponsored noopener noreferrer" target="_blank">前往官网入口</a>
-              </div>
-            </article>
-            <article class="card">
-              <h3>#5 暮光网络</h3>
-              <p>采用专线节点与 VLESS / Shadowsocks 协议的稳定型机场，月付 ¥20/月起含 120GB 流量，覆盖亚太与欧美主要地区。</p>
-              <p><strong>适合人群：</strong>有欧洲（德国/英国）节点需求及常规 AI/流媒体用户</p>
-              <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:0;">来源：https://jiediantuijian.shop 公开展示资料（2026-12-04 提取） · 更新：2026-12-04</p>
-              <div class="card-actions">
-                <a class="btn btn-primary btn-sm" href="../../review/muguang/index.html">查看独立评测</a>
-                <a class="btn btn-secondary btn-sm" href="https://varnexa.twilightaff.com/#/?code=8EtJCnBT" rel="nofollow sponsored noopener noreferrer" target="_blank">前往官网入口</a>
-              </div>
-            </article>
-            <article class="card">
-              <h3>#6 跨界</h3>
-              <p>采用全专线架构的代理机场服务（部分页面称跨界云），支持 Shadowsocks 与 Trojan 协议，基础月付 ¥20/月含 120GB。</p>
-              <p><strong>适合人群：</strong>偏好全专线架构且重视 Trojan 协议兼容性的用户</p>
-              <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:0;">来源：https://jiediantuijian.shop 公开展示资料（2026-12-04 提取） · 更新：2026-12-04</p>
-              <div class="card-actions">
-                <a class="btn btn-primary btn-sm" href="../../review/kuajie/index.html">查看独立评测</a>
-                <a class="btn btn-secondary btn-sm" href="https://vip02.kuajieaff.com/#/?code=gUdHVaoC" rel="nofollow sponsored noopener noreferrer" target="_blank">前往官网入口</a>
-              </div>
-            </article>
-            <article class="card">
-              <h3>#7 灵猫</h3>
-              <p>面向流媒体与 AI 场景的 IPLC 专线机场，提供 ¥25/月（150GB）与 ¥48/月（350GB）两档月付方案，支持 V2Ray 与 Shadowsocks。</p>
-              <p><strong>适合人群：</strong>预算在 ¥25–¥48/月、需要标准 IPLC 专线体验的用户</p>
-              <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:0;">来源：https://jiediantuijian.shop 公开展示资料（2026-12-04 提取） · 更新：2026-12-04</p>
-              <div class="card-actions">
-                <a class="btn btn-primary btn-sm" href="../../review/lingmao/index.html">查看独立评测</a>
-                <a class="btn btn-secondary btn-sm" href="https://vip02.civetaff.com/#/?code=SXY8qyrG" rel="nofollow sponsored noopener noreferrer" target="_blank">前往官网入口</a>
-              </div>
-            </article>
-            <article class="card">
-              <h3>#8 无忧</h3>
-              <p>专注于 IPLC 专线接入的代理机场（部分渠道称无忧链接），基础月付 ¥19/月含 100GB 流量，支持 Shadowsocks 与 V2Ray。</p>
-              <p><strong>适合人群：</strong>看重 IPLC 专线架构且预算在 ¥20/月左右的用户</p>
-              <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:0;">来源：https://jiediantuijian.shop 公开展示资料（2026-12-04 提取） · 更新：2026-12-04</p>
-              <div class="card-actions">
-                <a class="btn btn-primary btn-sm" href="../../review/wuyou/index.html">查看独立评测</a>
-                <a class="btn btn-secondary btn-sm" href="https://wep01.worryfreeaff.com/#/?code=oGi9FQ0J" rel="nofollow sponsored noopener noreferrer" target="_blank">前往官网入口</a>
-              </div>
-            </article>
-            <article class="card">
-              <h3>#9 飞猫云</h3>
-              <p>提供 IEPL/IPLC 与优质中转双线调度的机场服务，年付折算约 ¥7/月起（150GB），纯月付畅享版 ¥16/月含 350GB 流量。</p>
-              <p><strong>适合人群：</strong>注重单 GB 低成本的常规用户；需要韩国/亚太主流节点的新手用户</p>
-              <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:0;">来源：https://jiediantuijian.shop 公开展示资料（2026-12-04 提取） · 更新：2026-12-04</p>
-              <div class="card-actions">
-                <a class="btn btn-primary btn-sm" href="../../review/feimaoyun/index.html">查看独立评测</a>
-                <a class="btn btn-secondary btn-sm" href="https://flycat1.flycatvipaff.cc/#/?code=MlwqPqcx" rel="nofollow sponsored noopener noreferrer" target="_blank">前往官网入口</a>
-              </div>
-            </article>
-            <article class="card">
-              <h3>#10 梯子云 LadderCloud</h3>
-              <p>提供优化中转与专线方案的多协议机场服务，支持 Shadowsocks、Trojan 与 V2Ray，起步 ¥25/月含 125GB 流量。</p>
-              <p><strong>适合人群：</strong>习惯使用 SS/Trojan/V2Ray 多协议备份的中重度用户</p>
-              <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:0;">来源：https://jiediantuijian.shop 公开展示资料（2026-12-04 提取） · 更新：2026-12-04</p>
-              <div class="card-actions">
-                <a class="btn btn-primary btn-sm" href="../../review/laddercloud/index.html">查看独立评测</a>
-                <a class="btn btn-secondary btn-sm" href="https://varnexa.ladderaff.com/#/?code=eC6eLAbq" rel="nofollow sponsored noopener noreferrer" target="_blank">前往官网入口</a>
-              </div>
-            </article>
-            <article class="card">
-              <h3>#11 全球云</h3>
-              <p>采用经典中转优化架构并支持 VLESS / Trojan 双协议的机场服务，月付约 ¥20/月起含 120GB 流量，提供优惠码 tt88。</p>
-              <p><strong>适合人群：</strong>对延迟极值不敏感、注重 VLESS/Trojan 稳定中转体验的用户</p>
-              <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:0;">来源：https://jiediantuijian.shop 公开展示资料（2026-12-04 提取） · 更新：2026-12-04</p>
-              <div class="card-actions">
-                <a class="btn btn-primary btn-sm" href="../../review/quanqiuyun/index.html">查看独立评测</a>
-                <a class="btn btn-secondary btn-sm" href="https://sswdh.gcvipaff.com/#/?code=8N1mSmYo" rel="nofollow sponsored noopener noreferrer" target="_blank">前往官网入口</a>
-              </div>
-            </article>
-            <article class="card">
-              <h3>#12 萤火虫（Firefly）</h3>
-              <p>支持 VLESS 与 Trojan 协议的轻量优质线路机场（部分页面亦称 Firefly机场），年付折算 ¥8/月起，标准月付 ¥16/月含 160GB。</p>
-              <p><strong>适合人群：</strong>轻度日常浏览与文字办公用户；偏好 VLESS/Trojan 协议的用户</p>
-              <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:0;">来源：https://jiediantuijian.shop 公开展示资料（2026-12-04 提取） · 更新：2026-12-04</p>
-              <div class="card-actions">
-                <a class="btn btn-primary btn-sm" href="../../review/firefly/index.html">查看独立评测</a>
-                <a class="btn btn-secondary btn-sm" href="https://vip02.fireflyaff.com/#/?code=uTKLkAyC" rel="nofollow sponsored noopener noreferrer" target="_blank">前往官网入口</a>
-              </div>
-            </article>
-            <article class="card">
-              <h3>#13 灵动云</h3>
-              <p>主打 Trojan 与 Shadowsocks 均衡配置的优化节点机场，月付 ¥20/月起含 100GB 流量，畅享月付 ¥36/月含 260GB。</p>
-              <p><strong>适合人群：</strong>追求稳定常规配置、不折腾复杂协议的新手与进阶用户</p>
-              <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:0;">来源：https://jiediantuijian.shop 公开展示资料（2026-12-04 提取） · 更新：2026-12-04</p>
-              <div class="card-actions">
-                <a class="btn btn-primary btn-sm" href="../../review/lingdongcloud/index.html">查看独立评测</a>
-                <a class="btn btn-secondary btn-sm" href="https://varnexa.lingdongaff.com/#/?code=kd4yTgUr" rel="nofollow sponsored noopener noreferrer" target="_blank">前往官网入口</a>
-              </div>
-            </article>
-            <article class="card">
-              <h3>#14 飞V</h3>
-              <p>主打超低门槛入门与不限时流量包的优化线路机场，轻量月付仅 ¥4.9/月（100GB），另提供 ¥29 不限时 200GB 备用方案。</p>
-              <p><strong>适合人群：</strong>极低预算入门用户；需要不限时流量包作为应急备用节点的用户</p>
-              <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:0;">来源：https://jiediantuijian.shop 公开展示资料（2026-12-04 提取） · 更新：2026-12-04</p>
-              <div class="card-actions">
-                <a class="btn btn-primary btn-sm" href="../../review/feiv/index.html">查看独立评测</a>
-                <a class="btn btn-secondary btn-sm" href="https://varnexa.flyvaff.com/#/?code=Ks7qO8qe" rel="nofollow sponsored noopener noreferrer" target="_blank">前往官网入口</a>
-              </div>
-            </article>
-          </div>
-
-          <div class="card card-muted">
-            <h3>切换其他维度榜单</h3>
-            <div style="display:flex; flex-wrap:wrap; gap:0.6rem;">
-              <a class="btn btn-secondary btn-sm" href="../overall/index.html">综合排行榜</a>
-              <a class="btn btn-secondary btn-sm" href="../value/index.html">性价比排行榜</a>
-              <a class="btn btn-secondary btn-sm" href="../budget/index.html">低预算排行榜</a>
-              <a class="btn btn-secondary btn-sm" href="../stable/index.html">稳定性协议榜</a>
-            </div>
           </div>
         </div></section>
       

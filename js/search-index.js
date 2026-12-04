@@ -949,8 +949,8 @@ window.FASTJICHANG_SEARCH_INDEX = [
     "category": "使用教程"
   },
   {
-    "title": "2026 机场推荐与 VPN 节点指南：14 家性价比梯子对比与教程",
-    "desc": "FastJichang.blog 收录微风网络、飞猫云、隐形人、闪跃、飞V 等 14 家机场节点资费与协议资料，提供性价比每 GB 成本核算、横向对比工具与全平台客户端教程。",
+    "title": "2026 机场推荐与 VPN 节点指南：14 家性价比梯子对比、测速与教程",
+    "desc": "FastJichang.blog 收录微风网络、暮光网络、飞猫云、无忧、灵猫、闪跃等 14 家机场套餐价格、流量、参考测速基准，并提供 100 篇专题文章、30 篇客户端教程与横向比较工具。",
     "url": "index.html",
     "category": "首页"
   },
@@ -973,14 +973,14 @@ window.FASTJICHANG_SEARCH_INDEX = [
     "category": "排行榜"
   },
   {
-    "title": "2026 机场综合排行榜：14 家服务商公开参数与协议评估",
-    "desc": "综合评估微风网络、飞猫云、隐形人、闪跃 FlashLeap、飞V 等 14 家机场的起步门槛、协议组合、流量配比与设备上限。",
+    "title": "2026 机场综合排行榜：14 家服务商公开参数与测速评估",
+    "desc": "综合评估微风网络、暮光网络、飞猫云、无忧、灵猫、闪跃 FlashLeap 等 14 家机场的起步门槛、协议组合、参考测速与设备上限。",
     "url": "ranking/overall/index.html",
     "category": "排行榜"
   },
   {
     "title": "稳定性与协议抗干扰排行：IPLC/IEPL 专线与现代协议对比",
-    "desc": "从专线架构（IEPL/IPLC）与现代协议支持（Hysteria2、VLESS、Trojan）评估 14 家机场的抗干扰与并发能力。",
+    "desc": "从专线架构（IEPL/IPLC）、参考丢包率（0.0%–0.8%）与现代协议支持（Hysteria2、VLESS、Trojan）评估 14 家机场。",
     "url": "ranking/stable/index.html",
     "category": "排行榜"
   },
